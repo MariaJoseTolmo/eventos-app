@@ -3,6 +3,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useAuth } from '../hooks/useAuth';
 import { useNetworkStatus } from '../hooks/useNetworkStatus';
 import * as repository from '../services/eventsRepository';
+import { cancelReminder } from '../services/reminderService';
 import { applyEventInput, toOptimisticEvent, type EventInput, type EventItem } from '../types/event';
 import { newId } from '../utils/uuid';
 
@@ -80,9 +81,8 @@ export const EventsProvider: React.FC<{ children: React.ReactNode }> = ({ childr
   }, [userId]);
 
   const create = useCallback(
-    async (input: EventInput) => {
+    async (input: EventInput, id: string = newId()) => {
       if (!userId) throw new Error('Sesión no disponible.');
-      const id = newId();
       setEvents((current) => [...current, toOptimisticEvent(userId, id, input)]);
       try {
         const result = await repository.createEvent(userId, input, id);
@@ -118,6 +118,7 @@ export const EventsProvider: React.FC<{ children: React.ReactNode }> = ({ childr
       setEvents((current) => current.filter((e) => e.id !== id));
       try {
         await repository.removeEvent(userId, id);
+        await cancelReminder(id);
         await reloadLocal();
       } catch (e) {
         await reloadLocal();

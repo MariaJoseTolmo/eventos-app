@@ -1,0 +1,7 @@
+BUG-017 - Jest: "ReferenceError: TextEncoder is not defined" (jest-environment-jsdom 30)
+
+  ● exportEventIcs › on a device writes the file to the cache and shares its URI
+      Received promise rejected instead of resolved
+      Rejected to value: [ReferenceError: TextEncoder is not defined]
+  Before the fix: 13 failed, 193 passed (icsService.foldLine uses TextEncoder to count octets).
+  After adding the polyfill in test/setupTests.ts: 206 passed.

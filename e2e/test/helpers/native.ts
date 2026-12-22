@@ -135,3 +135,17 @@ export async function capturePhotoFlow(): Promise<void> {
   await chooseTakePicture();
   await shootAndConfirm();
 }
+
+/** Local "YYYY-MM-DDTHH:mm:00" for `minutesFromNow`, computed on the device clock the app uses. */
+export async function deviceLocalTime(minutesFromNow: number): Promise<string> {
+  return browser.execute(function (minutes: number) {
+    var d = new Date(Date.now() + minutes * 60000);
+    function pad(n: number) {
+      return n < 10 ? '0' + n : String(n);
+    }
+    return (
+      d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()) +
+      'T' + pad(d.getHours()) + ':' + pad(d.getMinutes()) + ':00'
+    );
+  }, minutesFromNow);
+}

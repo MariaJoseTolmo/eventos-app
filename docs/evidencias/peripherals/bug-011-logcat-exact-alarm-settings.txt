@@ -1,0 +1,5 @@
+12-22 17:48:56.605  9826  9826 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 79330662, pluginId: LocalNotifications, methodName: schedule
+12-22 17:48:56.607  9826  9826 V Capacitor: callback: 79330662, pluginId: LocalNotifications, methodName: schedule, methodData: {"notifications":[{"id":1944425296,"title":"Uno","body":"Comienza en 30 minutos","channelId":"reminders","schedule":{"at":"2035-06-15T13:30:00.000Z","allowWhileIdle":true},
+12-22 17:48:56.648   552  1877 I ActivityTaskManager: START u0 {act=android.settings.REQUEST_SCHEDULE_EXACT_ALARM dat=package: cmp=com.android.settings/.Settings$AlarmsAndRemindersAppActivity} with LAUNCH_MULTIPLE from uid 10196 (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+12-22 17:48:56.662  9826  9826 D Capacitor: App paused
+12-22 17:48:57.393  9826  9826 D Capacitor: App stopped

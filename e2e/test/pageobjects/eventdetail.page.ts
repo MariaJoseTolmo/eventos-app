@@ -1,4 +1,4 @@
-import { byTestId, tap, waitForOverlayClosed } from '../helpers/ionic';
+import { byTestId, tap, textOf, waitForOverlayClosed } from '../helpers/ionic';
 import { clickWhenReady, waitForVisible } from '../helpers/visibility';
 
 /** Event detail with edit and delete (confirmation alert lives outside the page). */
@@ -11,6 +11,49 @@ class EventDetailPage {
     const selector = byTestId(`event-detail-${testId}`);
     await waitForVisible(selector);
     return (await $(selector)).getText();
+  }
+
+  async coordinates(): Promise<string> {
+    const selector = byTestId('event-detail-coordinates');
+    await waitForVisible(selector);
+    return (await $(selector)).getText();
+  }
+
+  async mapLinkHref(): Promise<string> {
+    const selector = byTestId('event-detail-map-link');
+    await waitForVisible(selector);
+    return (await $(selector)).getAttribute('href');
+  }
+
+  async share(): Promise<void> {
+    await tap('event-share');
+  }
+
+  async exportIcs(): Promise<void> {
+    await tap('event-export-ics');
+  }
+
+  async status(): Promise<string> {
+    return textOf('event-detail-status');
+  }
+
+  async waitForStatus(expected: RegExp, timeout = 20000): Promise<string> {
+    let last = '';
+    await browser.waitUntil(
+      async () => {
+        last = await this.status();
+        return expected.test(last);
+      },
+      { timeout, timeoutMsg: `Detail status never matched ${expected} (last: "${last}")` },
+    );
+    return last;
+  }
+
+  async hasPhoto(): Promise<boolean> {
+    return waitForVisible(byTestId('event-detail-photo'), { timeout: 20000 }).then(
+      () => true,
+      () => false,
+    );
   }
 
   async edit(): Promise<void> {

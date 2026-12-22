@@ -69,7 +69,9 @@ export const config: WebdriverIO.Config = {
     if (!passed && error) {
       const dir = path.join(REPORTS_DIR, 'failures');
       mkdirSync(dir, { recursive: true });
-      const name = `${test.parent} - ${test.title}`.replace(/[^\w-]+/g, '_').slice(0, 120);
+      // Timestamp in the name: a rerun must never overwrite the evidence of an earlier failure.
+      const stamp = new Date().toISOString().replace(/[-:]/g, '').replace(/\..+/, '');
+      const name = `${stamp}_${test.parent} - ${test.title}`.replace(/[^\w-]+/g, '_').slice(0, 140);
       try {
         const png = execFileSync(ADB, ['-s', UDID, 'exec-out', 'screencap', '-p']);
         writeFileSync(path.join(dir, `${name}.png`), png);

@@ -1,0 +1,16 @@
+BUG-012 - the "Nuevo evento" form comes back stale after a save (Pixel_7_API_34, Ionic React 9.0)
+
+Temporary probe spec (two consecutive creations, notification permission pre-granted with `pm grant`,
+so no dialog is involved). Output of the run, build without the fix:
+
+DBG Uno after FAB: path=/app/events/new pages=events-page(hidden),event-form-page btn=Guardar evento
+DBG Uno back on list: path=/app/events pages=events-page,event-form-page btn=Guardando…
+DBG Uno list +2s: path=/app/events pages=events-page,event-form-page(hidden) btn=Guardando…
+DBG Dos after FAB: path=/app/events/new pages=events-page(hidden),event-form-page btn=Guardando…
+
+The form page of the first visit is still in the DOM (only hidden) after going back, and the second
+tap on "+" reuses it: same React state, button stuck on "Guardando…".
+
+Cause (node_modules/@ionic/react-router/dist/index.js, isViewItemPreservableOnPop): a popped page whose
+route path has no ":param" is kept mounted so its state survives a forward round-trip.
+"/app/events/new" has no param; "/app/events/:id/edit" has one and is destroyed normally.

@@ -1,0 +1,27 @@
+
+Execution of 1 workers started at 2026-12-22T21:11:54.140Z
+
+[0-0] RUNNING in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/peripherals.e2e.ts
+[0-0] 2026-12-22T21:13:02.601Z WARN webdriver: Request encountered a stale element - terminating request
+[0-0] 2026-12-22T21:13:13.854Z WARN webdriver: Request encountered a stale element - terminating request
+[0-0] PASSED in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/peripherals.e2e.ts
+
+ "spec" Reporter:
+------------------------------------------------------------------
+[app-debug.apk Android #0-0] Running: app-debug.apk on Android
+[app-debug.apk Android #0-0] Session ID: 3ef5ce19-6ba4-4323-acee-0ec2209b85c5
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] » test/specs/peripherals.e2e.ts
+[app-debug.apk Android #0-0] Peripherals
+[app-debug.apk Android #0-0]     Local reminders
+[app-debug.apk Android #0-0]        ✓ saves the event and explains the problem when the notification permission is denied
+[app-debug.apk Android #0-0]        ✓ schedules the reminder once the permission is granted
+[app-debug.apk Android #0-0]        ✓ reschedules (does not duplicate) the reminder when the event is edited
+[app-debug.apk Android #0-0]        ✓ cancels the reminder when the event is deleted
+[app-debug.apk Android #0-0]        ✓ delivers the notification and opens the event when it is tapped
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] 5 passing (2m 56.2s)
+
+
+Spec Files:	 1 passed, 1 total (100% completed) in 00:03:08  
+

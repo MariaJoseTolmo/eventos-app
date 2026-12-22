@@ -6,16 +6,23 @@ import {
   IonButtons,
   IonContent,
   IonHeader,
+  IonIcon,
   IonPage,
   IonSpinner,
   IonTitle,
   IonToolbar,
   useIonRouter,
 } from '@ionic/react';
+import { calendarOutline, shareSocialOutline } from 'ionicons/icons';
 import { useState } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
 
 import { useEvents } from '../hooks/useEvents';
+import { useSignedImageUrl } from '../hooks/useSignedImageUrl';
+import { deleteEventImage } from '../services/eventImageService';
+import { buildMapUrl, formatCoordinates } from '../services/geolocationService';
+import { exportEventIcs } from '../services/icsService';
+import { shareEvent } from '../services/shareService';
 import { formatEventDate, isPastEvent } from '../utils/eventDates';
 
 const EventDetailPage: React.FC = () => {
@@ -27,7 +34,38 @@ const EventDetailPage: React.FC = () => {
   const [deleting, setDeleting] = useState(false);
   const [deleteError, setDeleteError] = useState<string | null>(null);
 
+  const [status, setStatus] = useState('');
+  const [actionError, setActionError] = useState<string | null>(null);
+
   const event = events.find((e) => e.id === id);
+  const photoUrl = useSignedImageUrl(event?.imageUrl);
+
+  const runAction = async (task: () => Promise<string>, failure: string) => {
+    setActionError(null);
+    setStatus('');
+    try {
+      setStatus(await task());
+    } catch {
+      setActionError(failure);
+    }
+  };
+
+  const handleShare = () =>
+    runAction(async () => {
+      if (!event) return '';
+      const outcome = await shareEvent(event);
+      if (outcome === 'copied') return 'Datos del evento copiados al portapapeles.';
+      if (outcome === 'unsupported') return 'Este dispositivo no permite compartir.';
+      return outcome === 'shared' ? 'Evento compartido.' : '';
+    }, 'No se pudo compartir el evento.');
+
+  const handleExportIcs = () =>
+    runAction(async () => {
+      if (!event) return '';
+      const outcome = await exportEventIcs(event);
+      if (outcome === 'downloaded') return 'Archivo de calendario descargado.';
+      return outcome === 'shared' ? 'Archivo de calendario listo para abrir en tu app de calendario.' : '';
+    }, 'No se pudo exportar el evento al calendario.');
 
   const goToList = () => {
     if (ionRouter.canGoBack()) ionRouter.goBack();
@@ -38,7 +76,9 @@ const EventDetailPage: React.FC = () => {
     setDeleting(true);
     setDeleteError(null);
     try {
+      const imagePath = event?.imageUrl;
       await remove(id);
+      void deleteEventImage(imagePath);
       goToList();
     } catch (error) {
       setDeleteError(error instanceof Error ? error.message : 'No se pudo eliminar el evento.');
@@ -86,6 +126,23 @@ const EventDetailPage: React.FC = () => {
               <dd data-testid="event-detail-location">{event.locationName}</dd>
             </>
           )}
+          {event.latitude != null && event.longitude != null && (
+            <>
+              <dt>Coordenadas</dt>
+              <dd>
+                <span data-testid="event-detail-coordinates">{formatCoordinates(event.latitude, event.longitude)}</span>{' '}
+                <a
+                  id="event-detail-map-link"
+                  data-testid="event-detail-map-link"
+                  href={buildMapUrl(event.latitude, event.longitude)}
+                  rel="noopener noreferrer"
+                  aria-label="Ver en mapa (abre OpenStreetMap)"
+                >
+                  Ver en mapa
+                </a>
+              </dd>
+            </>
+          )}
           {event.description && (
             <>
               <dt>Descripción</dt>
@@ -94,14 +151,46 @@ const EventDetailPage: React.FC = () => {
           )}
         </dl>
 
-        {/*
-          EXTENSION POINTS (Block 4) - intentionally not implemented yet:
-          - GPS: show the saved coordinates (event.latitude / event.longitude) and an "open in maps" action.
-          - Camera: render event.imageUrl (photo taken with @capacitor/camera).
-          - Share: button wired to @capacitor/share with the title, date and place.
-          - .ics export: button that builds an iCalendar file and saves it with @capacitor/filesystem.
-          - Reminders: schedule/cancel a local notification (@capacitor/local-notifications).
-        */}
+        {photoUrl && (
+          <img
+            className="event-photo-preview"
+            id="event-detail-photo"
+            data-testid="event-detail-photo"
+            src={photoUrl}
+            alt={`Foto del evento ${event.title}`}
+          />
+        )}
+
+        <div className="event-actions" role="group" aria-label="Compartir y calendario">
+          <IonButton id="event-share" data-testid="event-share" fill="outline" onClick={() => void handleShare()}>
+            <IonIcon slot="start" icon={shareSocialOutline} aria-hidden="true" />
+            Compartir
+          </IonButton>
+          <IonButton
+            id="event-export-ics"
+            data-testid="event-export-ics"
+            fill="outline"
+            onClick={() => void handleExportIcs()}
+          >
+            <IonIcon slot="start" icon={calendarOutline} aria-hidden="true" />
+            Agregar al calendario
+          </IonButton>
+        </div>
+        {/* Live region: present before its text changes so the result of each action is announced. */}
+        <p
+          className="form-hint"
+          id="event-detail-status"
+          data-testid="event-detail-status"
+          role="status"
+          aria-live="polite"
+        >
+          {status}
+        </p>
+        {actionError && (
+          <p className="form-error" role="alert" data-testid="event-detail-action-error">
+            {actionError}
+          </p>
+        )}
 
         {deleteError && (
           <p className="form-error" role="alert" data-testid="event-delete-error">

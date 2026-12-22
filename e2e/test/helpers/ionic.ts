@@ -56,6 +56,29 @@ export async function setIonDatetime(testId: string, local: string): Promise<voi
   );
 }
 
+/**
+ * Closes the soft keyboard and waits for the layout to settle. With the keyboard open the WebView
+ * is shorter; the first tap on a control outside the input blurs it, the keyboard closes, the
+ * viewport grows and the page moves under the finger between mouse-down and mouse-up, so the
+ * click is lost (BUG-010). Long forms hit this, short ones did not.
+ */
+export async function dismissKeyboard(): Promise<void> {
+  await browser.execute(function () {
+    var active = document.activeElement as HTMLElement | null;
+    if (active && active !== document.body) active.blur();
+  });
+  let previous = -1;
+  await browser.waitUntil(
+    async () => {
+      const height = await browser.execute(() => window.innerHeight);
+      const stable = height === previous;
+      previous = height;
+      return stable;
+    },
+    { timeout: 5000, interval: 300, timeoutMsg: 'The viewport never stopped resizing' },
+  );
+}
+
 /** Taps an element of the visible page once a user could tap it. */
 export async function tap(testId: string): Promise<void> {
   await clickWhenReady(byTestId(testId));
@@ -127,4 +150,16 @@ export async function goTo(path: string): Promise<void> {
     window.history.pushState({}, '', p);
     window.dispatchEvent(new PopStateEvent('popstate'));
   }, path);
+}
+
+/**
+ * Text of an element of the visible page, read from the DOM. WebDriver's getText() returns ''
+ * for elements clipped by the scroll area of ion-content (e.g. a status line under the fold),
+ * even though the text is rendered and announced by screen readers.
+ */
+export async function textOf(testId: string): Promise<string> {
+  return browser.execute(function (selector: string) {
+    var el = document.querySelector(selector);
+    return el && el.textContent ? el.textContent.trim() : '';
+  }, byTestId(testId));
 }

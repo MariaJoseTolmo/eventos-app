@@ -1,5 +1,6 @@
 import { expect } from '@wdio/globals';
 import { switchToWebView } from '../helpers/context';
+import { grantPermission } from '../helpers/device';
 import { setAirplaneMode } from '../helpers/native';
 import { signUpFreshUser } from '../helpers/session';
 import { skipOnUnsupportedWebView } from '../helpers/webview';
@@ -22,6 +23,9 @@ describe('Events', () => {
 
   before(async () => {
     await switchToWebView();
+    // Saving a future event schedules a reminder, which asks for POST_NOTIFICATIONS on Android 13+.
+    // That dialog is covered in peripherals.e2e.ts; here it would only hide the CRUD flow (BUG-013).
+    grantPermission('android.permission.POST_NOTIFICATIONS');
     await signUpFreshUser('events');
   });
 

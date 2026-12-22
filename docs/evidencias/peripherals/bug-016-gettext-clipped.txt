@@ -1,0 +1,11 @@
+BUG-016 - WebDriver getText() returned '' for a rendered status line (Pixel_7_API_34, Chrome 113 WebView)
+
+Failing assertion in the "takes a photo" test:
+  Expected substring: "Foto lista"
+  Received string:    ""
+
+DOM read at the same moment from the WebView (browser.execute):
+  DBG status ["Foto lista. Se subirá al guardar el evento.","Foto lista. Se subirá al guardar el evento.",16.380952835083008]
+  -> textContent, innerText and a 16 px height: the text is there and laid out; getText() hides it because the
+     element sits under the fold of ion-content (clipped by the scroll container).
+Fix: helper textOf() in e2e/test/helpers/ionic.ts reads textContent from the DOM.

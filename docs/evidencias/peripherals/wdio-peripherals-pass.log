@@ -1,0 +1,49 @@
+
+Execution of 1 workers started at 2026-12-22T21:41:05.837Z
+
+[0-0] RUNNING in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/peripherals.e2e.ts
+[0-0] 2026-12-22T21:42:18.336Z WARN webdriver: Request encountered a stale element - terminating request
+[0-0] 2026-12-22T21:42:29.596Z WARN webdriver: Request encountered a stale element - terminating request
+[0-0] Geocoding status: "Ubicación obtenida y dirección encontrada." -> place: "Virginia Opazo 17, Santiago"
+[0-0] Map link opened in: com.android.chrome
+[0-0] Captured photo: 960x1280
+[0-0] PASSED in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/peripherals.e2e.ts
+
+ "spec" Reporter:
+------------------------------------------------------------------
+[app-debug.apk Android #0-0] Running: app-debug.apk on Android
+[app-debug.apk Android #0-0] Session ID: 01d1c5af-8e6e-43be-a265-0d81f01ca788
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] » test/specs/peripherals.e2e.ts
+[app-debug.apk Android #0-0] Peripherals
+[app-debug.apk Android #0-0]     Local reminders
+[app-debug.apk Android #0-0]        ✓ saves the event and explains the problem when the notification permission is denied
+[app-debug.apk Android #0-0]        ✓ schedules the reminder once the permission is granted
+[app-debug.apk Android #0-0]        ✓ reschedules (does not duplicate) the reminder when the event is edited
+[app-debug.apk Android #0-0]        ✓ cancels the reminder when the event is deleted
+[app-debug.apk Android #0-0]        ✓ delivers the notification and opens the event when it is tapped
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0]     GPS and reverse geocoding
+[app-debug.apk Android #0-0]        ✓ shows a clear message and keeps the form usable when the location permission is denied
+[app-debug.apk Android #0-0]        ✓ fills the coordinates and the place name from the emulator GPS
+[app-debug.apk Android #0-0]        ✓ shows the saved coordinates and an OpenStreetMap link in the detail
+[app-debug.apk Android #0-0]        ✓ opens the map link outside the app (system browser)
+[app-debug.apk Android #0-0]        ✓ falls back to "lat, lng" as the place when there is no connection to look the address up
+[app-debug.apk Android #0-0]        ✓ does not overwrite a place name the user typed by hand
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0]     Share and calendar export
+[app-debug.apk Android #0-0]        ✓ opens the system share sheet
+[app-debug.apk Android #0-0]        ✓ writes a valid RFC 5545 file to the cache and offers it to the calendar apps
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0]     Camera and event photo
+[app-debug.apk Android #0-0]        ✓ explains the problem and offers a retry when the camera permission is denied
+[app-debug.apk Android #0-0]        ✓ takes a photo with the emulator camera and shows the preview
+[app-debug.apk Android #0-0]        ✓ uploads the photo on save and shows it in the detail through a signed URL
+[app-debug.apk Android #0-0]        ✓ shows the thumbnail in the list
+[app-debug.apk Android #0-0]        ✓ disables the photo controls with an explanation while offline
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] 18 passing (4m 20.7s)
+
+
+Spec Files:	 1 passed, 1 total (100% completed) in 00:04:34  
+

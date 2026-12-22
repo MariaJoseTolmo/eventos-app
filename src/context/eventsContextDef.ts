@@ -11,7 +11,8 @@ export interface EventsContextValue {
   /** Operations stored on the device and not yet confirmed by the server. */
   pendingCount: number;
   refresh: () => Promise<void>;
-  create: (input: EventInput) => Promise<EventItem>;
+  /** `id` lets the caller pick the UUID up front (the photo is uploaded under it before the row exists). */
+  create: (input: EventInput, id?: string) => Promise<EventItem>;
   update: (id: string, input: EventInput) => Promise<EventItem>;
   remove: (id: string) => Promise<void>;
 }

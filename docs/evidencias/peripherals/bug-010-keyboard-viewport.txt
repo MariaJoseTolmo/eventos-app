@@ -1,0 +1,19 @@
+BUG-010 - tap on "Guardar evento" lost while the soft keyboard is open (Pixel_7_API_34, Android 14)
+
+Probe (e2e/test/specs/zz-debug.e2e.ts, temporary): fill the form with WebDriver, log the viewport, tap save.
+
+  H-before      window.innerHeight=527  activeElement=INPUT   <- keyboard open after typing the title
+  (tap on event-save through Appium: ion-button gets focus, but no click/submit happens;
+   after 12 s the button still reads "Guardar evento", no .form-error, path /app/events/new)
+
+  Manual control with Chrome DevTools Protocol (adb forward -> webview_devtools_remote_<pid>):
+  capture-phase listeners + Input.dispatchMouseEvent on the same button:
+    LOG ["click ION-BUTTON event-save","click BUTTON ","submit prevented=false"]  -> button "Guardando…"
+  (a real tap works once the layout is not moving)
+
+  Same probe, but blurring the active element and waiting 800 ms before the tap:
+  H-before      innerHeight=527 active=INPUT
+  H-after-blur  innerHeight=839                                 <- keyboard closed, layout +312 px
+  -> the POST_NOTIFICATIONS dialog appears (screenshot saved as bug-010-dialog-after-fix-probe.png)
+
+Failure screenshot of the first run: run1-notif-denied-fail.png (form filled, button idle, no dialog).

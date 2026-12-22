@@ -2,6 +2,7 @@ import { IonApp, IonRouterOutlet, setupIonicReact } from '@ionic/react';
 import { IonReactRouter } from '@ionic/react-router';
 import { Navigate, Route } from 'react-router-dom';
 
+import NotificationRouter from './components/NotificationRouter';
 import { AuthProvider } from './context/AuthContext';
 import AuthGuard from './guards/AuthGuard';
 import GuestGuard from './guards/GuestGuard';
@@ -47,6 +48,7 @@ const App: React.FC = () => (
   <IonApp>
     <AuthProvider>
       <IonReactRouter>
+        <NotificationRouter />
         <IonRouterOutlet>
           <Route
             path="/login"

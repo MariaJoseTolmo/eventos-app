@@ -13,6 +13,7 @@ import {
   IonRefresher,
   IonRefresherContent,
   IonSkeletonText,
+  IonThumbnail,
   IonTitle,
   IonToolbar,
   type RefresherEventDetail,
@@ -22,6 +23,7 @@ import { useMemo } from 'react';
 import { useNavigate } from 'react-router-dom';
 
 import { useEvents } from '../hooks/useEvents';
+import { useSignedImageUrl } from '../hooks/useSignedImageUrl';
 import type { EventItem } from '../types/event';
 import { formatEventDate, partitionEvents } from '../utils/eventDates';
 
@@ -29,27 +31,35 @@ const EventRow: React.FC<{ event: EventItem; past: boolean; onOpen: (id: string)
   event,
   past,
   onOpen,
-}) => (
-  <IonItem
-    id={`event-item-${event.id}`}
-    data-testid={`event-item-${event.id}`}
-    button
-    detail
-    className={past ? 'event-past' : undefined}
-    onClick={() => onOpen(event.id)}
-  >
-    <IonLabel>
-      <h2 data-testid={`event-item-title-${event.id}`}>{event.title}</h2>
-      <p>{formatEventDate(event.startsAt)}</p>
-      {event.locationName && <p>{event.locationName}</p>}
-    </IonLabel>
-    {past && (
-      <IonBadge slot="end" color="medium">
-        Finalizado
-      </IonBadge>
-    )}
-  </IonItem>
-);
+}) => {
+  const thumbnail = useSignedImageUrl(event.imageUrl);
+  return (
+    <IonItem
+      id={`event-item-${event.id}`}
+      data-testid={`event-item-${event.id}`}
+      button
+      detail
+      className={past ? 'event-past' : undefined}
+      onClick={() => onOpen(event.id)}
+    >
+      {thumbnail && (
+        <IonThumbnail slot="start" className="event-thumbnail">
+          <img src={thumbnail} alt="" data-testid={`event-item-thumb-${event.id}`} />
+        </IonThumbnail>
+      )}
+      <IonLabel>
+        <h2 data-testid={`event-item-title-${event.id}`}>{event.title}</h2>
+        <p>{formatEventDate(event.startsAt)}</p>
+        {event.locationName && <p>{event.locationName}</p>}
+      </IonLabel>
+      {past && (
+        <IonBadge slot="end" color="medium">
+          Finalizado
+        </IonBadge>
+      )}
+    </IonItem>
+  );
+};
 
 const EventsPage: React.FC = () => {
   const { events, loading, error, isOnline, pendingCount, refresh } = useEvents();

@@ -1,0 +1,11 @@
+BUG-015 - Camera.takePhoto ignored targetWidth/targetHeight (Pixel_7_API_34, @capacitor/camera 9.0.2)
+
+Call made by the app:  Camera.takePhoto({ quality: 70, targetWidth: 1280, targetHeight: 1280, correctOrientation: true })
+
+Measured in the E2E run (preview <img>.naturalWidth/Height):   Captured photo: 1392x1856
+File written by the plugin, pulled from the app sandbox:
+  $ adb exec-out run-as cl.ipss.eventos cat cache/PIC_20261222_183810.jpg > pic.jpg
+  $ file pic.jpg   -> JPEG image data, ... 1392x1856, components 3
+  $ sips -g pixelWidth -g pixelHeight pic.jpg -> pixelWidth: 1392  pixelHeight: 1856
+Expected longest side <= 1280. The assertion `expect(max(w,h)).toBeLessThanOrEqual(1280)` failed:
+  Expected: <= 1280   Received: 1856

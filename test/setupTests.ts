@@ -20,3 +20,9 @@ console.warn = (...args: unknown[]) => {
   if (typeof args[0] === 'string' && args[0].includes('React Router Future Flag Warning')) return;
   originalWarn(...args);
 };
+
+// jsdom does not expose TextEncoder (browsers and the Android WebView do); Node ships the same API.
+if (typeof globalThis.TextEncoder === 'undefined') {
+  // eslint-disable-next-line @typescript-eslint/no-require-imports
+  globalThis.TextEncoder = require('node:util').TextEncoder;
+}
