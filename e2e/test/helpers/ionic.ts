@@ -27,6 +27,35 @@ export async function fillIonInput(testId: string, value: string): Promise<void>
   await input.setValue(value);
 }
 
+/** Types into an ion-textarea (its native <textarea> lives in the light DOM, like ion-input's). */
+export async function fillIonTextarea(testId: string, value: string): Promise<void> {
+  const selector = `${byTestId(testId)} textarea`;
+  await waitForClickable(selector);
+  const input = await $(selector);
+  await input.clearValue();
+  await input.setValue(value);
+}
+
+/**
+ * Sets an ion-datetime programmatically and fires the same ionChange event the calendar emits.
+ * Driving the calendar grid through Appium is slow and brittle (it lives in a modal with shadow DOM),
+ * and what matters here is the app's reaction to the value, not Ionic's picker. Runs on the device,
+ * so no post-ES2017 syntax.
+ * @param local value without offset, e.g. "2030-06-15T10:00:00"
+ */
+export async function setIonDatetime(testId: string, local: string): Promise<void> {
+  await browser.execute(
+    function (selector: string, value: string) {
+      var el = document.querySelector(selector) as (HTMLElement & { value?: string }) | null;
+      if (!el) throw new Error('ion-datetime not found: ' + selector);
+      el.value = value;
+      el.dispatchEvent(new CustomEvent('ionChange', { detail: { value: value }, bubbles: true }));
+    },
+    byTestId(testId),
+    local,
+  );
+}
+
 /** Taps an element of the visible page once a user could tap it. */
 export async function tap(testId: string): Promise<void> {
   await clickWhenReady(byTestId(testId));

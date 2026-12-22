@@ -1,0 +1,204 @@
+
+Execution of 1 workers started at 2026-12-22T20:04:14.928Z
+
+[0-0] RUNNING in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/events.e2e.ts
+[0-0] Error in "Events.Empty state and validation.rejects an empty title"
+Error: .ion-page:not(.ion-page-hidden) [data-testid="event-form-page"] not visible after 15000ms
+    at async waitForVisible (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/visibility.ts:79:3)
+    at async EventFormPage.waitForOpen (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/pageobjects/eventform.page.ts:16:5)
+    at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/events.e2e.ts:40:7)
+[0-0] Error in "Events.Empty state and validation.rejects a title over 120 characters"
+Error: .ion-page:not(.ion-page-hidden) [data-testid="event-title"] input not clickable after 15000ms
+    at async waitForClickable (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/visibility.ts:86:3)
+    at async fillIonInput (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/ionic.ts:24:3)
+    at async EventFormPage.fill (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/pageobjects/eventform.page.ts:21:35)
+    at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/events.e2e.ts:46:7)
+[0-0] Error in "Events.Empty state and validation.rejects an end date before the start"
+Error: .ion-page:not(.ion-page-hidden) [data-testid="event-title"] input not clickable after 15000ms
+    at async waitForClickable (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/visibility.ts:86:3)
+    at async fillIonInput (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/ionic.ts:24:3)
+    at async EventFormPage.fill (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/pageobjects/eventform.page.ts:21:35)
+    at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/events.e2e.ts:54:7)
+[0-0] Error in "Events.CRUD online.creates an event and shows it in the list"
+Error: .ion-page:not(.ion-page-hidden) [data-testid="event-title"] input not clickable after 15000ms
+    at async waitForClickable (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/visibility.ts:86:3)
+    at async fillIonInput (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/ionic.ts:24:3)
+    at async EventFormPage.fill (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/pageobjects/eventform.page.ts:21:35)
+    at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/events.e2e.ts:64:7)
+[0-0] Error in "Events.CRUD online.opens the detail with the saved data"
+Error: Event "Charla de Ionic" not found in the list
+    at async EventsPage.waitForEvent (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/pageobjects/events.page.ts:51:5)
+    at async EventsPage.openEvent (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/pageobjects/events.page.ts:69:20)
+    at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/events.e2e.ts:78:7)
+[0-0] Error in "Events.CRUD online.edits the event and reflects the change in detail and list"
+Error: .ion-page:not(.ion-page-hidden) [data-testid="event-edit"] not clickable after 15000ms
+    at process.processTimers (node:internal/timers:568:9)
+    at async waitForClickable (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/visibility.ts:86:3)
+    at async clickWhenReady (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/visibility.ts:94:3)
+    at async tap (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/ionic.ts:61:3)
+    at async EventDetailPage.edit (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/pageobjects/eventdetail.page.ts:17:5)
+    at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/events.e2e.ts:86:7)
+[0-0] Error in "Events.CRUD online.keeps the event when the delete confirmation is cancelled"
+Error: Event "Charla de Ionic (editada)" not found in the list
+    at async EventsPage.waitForEvent (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/pageobjects/events.page.ts:51:5)
+    at async EventsPage.openEvent (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/pageobjects/events.page.ts:69:20)
+    at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/events.e2e.ts:100:7)
+[0-0] Error in "Events.CRUD online.deletes the event after confirming"
+Error: .ion-page:not(.ion-page-hidden) [data-testid="event-delete"] not clickable after 15000ms
+    at async waitForClickable (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/visibility.ts:86:3)
+    at async clickWhenReady (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/visibility.ts:94:3)
+    at async tap (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/ionic.ts:61:3)
+    at async EventDetailPage.delete (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/pageobjects/eventdetail.page.ts:21:5)
+    at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/events.e2e.ts:107:7)
+[0-0] Error in "Events.Offline-first.creates an event offline: it appears at once with a pending badge"
+Error: .ion-page:not(.ion-page-hidden) [data-testid="event-form-page"] not visible after 15000ms
+    at async waitForVisible (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/visibility.ts:79:3)
+    at async EventFormPage.waitForOpen (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/pageobjects/eventform.page.ts:16:5)
+    at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/events.e2e.ts:122:7)
+[0-0] Error in "Events.Offline-first.syncs automatically on reconnect: the badge and banner disappear"
+Error: expect(received).toEqual(expected) // deep equality
+
+- Expected  - 3
++ Received  + 1
+
+- Array [
+-   "Evento sin conexión",
+- ]
++ Array []
+    at Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/events.e2e.ts:134:41)
+[0-0] Error in "Events.Offline-first.keeps the synced event after reloading the app"
+Error: Event "Evento sin conexión" not found in the list
+    at async EventsPage.waitForEvent (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/pageobjects/events.page.ts:51:5)
+    at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/events.e2e.ts:141:7)
+[0-0] FAILED in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/events.e2e.ts
+
+ "spec" Reporter:
+------------------------------------------------------------------
+[app-debug.apk Android #0-0] Running: app-debug.apk on Android
+[app-debug.apk Android #0-0] Session ID: 693f4b82-d19f-4bff-b577-b4d8a3efdcaa
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] » test/specs/events.e2e.ts
+[app-debug.apk Android #0-0] Events
+[app-debug.apk Android #0-0]     Empty state and validation
+[app-debug.apk Android #0-0]        ✓ shows the empty state for a new user
+[app-debug.apk Android #0-0]        ✖ rejects an empty title
+[app-debug.apk Android #0-0]        ✖ rejects a title over 120 characters
+[app-debug.apk Android #0-0]        ✖ rejects an end date before the start
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0]     CRUD online
+[app-debug.apk Android #0-0]        ✖ creates an event and shows it in the list
+[app-debug.apk Android #0-0]        ✖ opens the detail with the saved data
+[app-debug.apk Android #0-0]        ✖ edits the event and reflects the change in detail and list
+[app-debug.apk Android #0-0]        ✖ keeps the event when the delete confirmation is cancelled
+[app-debug.apk Android #0-0]        ✖ deletes the event after confirming
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0]     Offline-first
+[app-debug.apk Android #0-0]        ✓ shows the offline banner when connectivity is lost
+[app-debug.apk Android #0-0]        ✖ creates an event offline: it appears at once with a pending badge
+[app-debug.apk Android #0-0]        ✖ syncs automatically on reconnect: the badge and banner disappear
+[app-debug.apk Android #0-0]        ✖ keeps the synced event after reloading the app
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] 2 passing (3m 27.4s)
+[app-debug.apk Android #0-0] 11 failing
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] 1) Empty state and validation rejects an empty title
+[app-debug.apk Android #0-0] .ion-page:not(.ion-page-hidden) [data-testid="event-form-page"] not visible after 15000ms
+[app-debug.apk Android #0-0] Error: .ion-page:not(.ion-page-hidden) [data-testid="event-form-page"] not visible after 15000ms
+[app-debug.apk Android #0-0]     at async waitForVisible (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/visibility.ts:79:3)
+[app-debug.apk Android #0-0]     at async EventFormPage.waitForOpen (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/pageobjects/eventform.page.ts:16:5)
+[app-debug.apk Android #0-0]     at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/events.e2e.ts:40:7)
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] 2) Empty state and validation rejects a title over 120 characters
+[app-debug.apk Android #0-0] .ion-page:not(.ion-page-hidden) [data-testid="event-title"] input not clickable after 15000ms
+[app-debug.apk Android #0-0] Error: .ion-page:not(.ion-page-hidden) [data-testid="event-title"] input not clickable after 15000ms
+[app-debug.apk Android #0-0]     at async waitForClickable (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/visibility.ts:86:3)
+[app-debug.apk Android #0-0]     at async fillIonInput (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/ionic.ts:24:3)
+[app-debug.apk Android #0-0]     at async EventFormPage.fill (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/pageobjects/eventform.page.ts:21:35)
+[app-debug.apk Android #0-0]     at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/events.e2e.ts:46:7)
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] 3) Empty state and validation rejects an end date before the start
+[app-debug.apk Android #0-0] .ion-page:not(.ion-page-hidden) [data-testid="event-title"] input not clickable after 15000ms
+[app-debug.apk Android #0-0] Error: .ion-page:not(.ion-page-hidden) [data-testid="event-title"] input not clickable after 15000ms
+[app-debug.apk Android #0-0]     at async waitForClickable (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/visibility.ts:86:3)
+[app-debug.apk Android #0-0]     at async fillIonInput (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/ionic.ts:24:3)
+[app-debug.apk Android #0-0]     at async EventFormPage.fill (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/pageobjects/eventform.page.ts:21:35)
+[app-debug.apk Android #0-0]     at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/events.e2e.ts:54:7)
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] 4) CRUD online creates an event and shows it in the list
+[app-debug.apk Android #0-0] .ion-page:not(.ion-page-hidden) [data-testid="event-title"] input not clickable after 15000ms
+[app-debug.apk Android #0-0] Error: .ion-page:not(.ion-page-hidden) [data-testid="event-title"] input not clickable after 15000ms
+[app-debug.apk Android #0-0]     at async waitForClickable (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/visibility.ts:86:3)
+[app-debug.apk Android #0-0]     at async fillIonInput (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/ionic.ts:24:3)
+[app-debug.apk Android #0-0]     at async EventFormPage.fill (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/pageobjects/eventform.page.ts:21:35)
+[app-debug.apk Android #0-0]     at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/events.e2e.ts:64:7)
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] 5) CRUD online opens the detail with the saved data
+[app-debug.apk Android #0-0] Event "Charla de Ionic" not found in the list
+[app-debug.apk Android #0-0] Error: Event "Charla de Ionic" not found in the list
+[app-debug.apk Android #0-0]     at async EventsPage.waitForEvent (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/pageobjects/events.page.ts:51:5)
+[app-debug.apk Android #0-0]     at async EventsPage.openEvent (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/pageobjects/events.page.ts:69:20)
+[app-debug.apk Android #0-0]     at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/events.e2e.ts:78:7)
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] 6) CRUD online edits the event and reflects the change in detail and list
+[app-debug.apk Android #0-0] .ion-page:not(.ion-page-hidden) [data-testid="event-edit"] not clickable after 15000ms
+[app-debug.apk Android #0-0] Error: .ion-page:not(.ion-page-hidden) [data-testid="event-edit"] not clickable after 15000ms
+[app-debug.apk Android #0-0]     at process.processTimers (node:internal/timers:568:9)
+[app-debug.apk Android #0-0]     at async waitForClickable (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/visibility.ts:86:3)
+[app-debug.apk Android #0-0]     at async clickWhenReady (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/visibility.ts:94:3)
+[app-debug.apk Android #0-0]     at async tap (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/ionic.ts:61:3)
+[app-debug.apk Android #0-0]     at async EventDetailPage.edit (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/pageobjects/eventdetail.page.ts:17:5)
+[app-debug.apk Android #0-0]     at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/events.e2e.ts:86:7)
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] 7) CRUD online keeps the event when the delete confirmation is cancelled
+[app-debug.apk Android #0-0] Event "Charla de Ionic (editada)" not found in the list
+[app-debug.apk Android #0-0] Error: Event "Charla de Ionic (editada)" not found in the list
+[app-debug.apk Android #0-0]     at async EventsPage.waitForEvent (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/pageobjects/events.page.ts:51:5)
+[app-debug.apk Android #0-0]     at async EventsPage.openEvent (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/pageobjects/events.page.ts:69:20)
+[app-debug.apk Android #0-0]     at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/events.e2e.ts:100:7)
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] 8) CRUD online deletes the event after confirming
+[app-debug.apk Android #0-0] .ion-page:not(.ion-page-hidden) [data-testid="event-delete"] not clickable after 15000ms
+[app-debug.apk Android #0-0] Error: .ion-page:not(.ion-page-hidden) [data-testid="event-delete"] not clickable after 15000ms
+[app-debug.apk Android #0-0]     at async waitForClickable (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/visibility.ts:86:3)
+[app-debug.apk Android #0-0]     at async clickWhenReady (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/visibility.ts:94:3)
+[app-debug.apk Android #0-0]     at async tap (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/ionic.ts:61:3)
+[app-debug.apk Android #0-0]     at async EventDetailPage.delete (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/pageobjects/eventdetail.page.ts:21:5)
+[app-debug.apk Android #0-0]     at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/events.e2e.ts:107:7)
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] 9) Offline-first creates an event offline: it appears at once with a pending badge
+[app-debug.apk Android #0-0] .ion-page:not(.ion-page-hidden) [data-testid="event-form-page"] not visible after 15000ms
+[app-debug.apk Android #0-0] Error: .ion-page:not(.ion-page-hidden) [data-testid="event-form-page"] not visible after 15000ms
+[app-debug.apk Android #0-0]     at async waitForVisible (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/visibility.ts:79:3)
+[app-debug.apk Android #0-0]     at async EventFormPage.waitForOpen (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/pageobjects/eventform.page.ts:16:5)
+[app-debug.apk Android #0-0]     at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/events.e2e.ts:122:7)
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] 10) Offline-first syncs automatically on reconnect: the badge and banner disappear
+[app-debug.apk Android #0-0] expect(received).toEqual(expected) // deep equality
+
+- Expected  - 3
++ Received  + 1
+
+- Array [
+-   "Evento sin conexión",
+- ]
++ Array []
+[app-debug.apk Android #0-0] Error: expect(received).toEqual(expected) // deep equality
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] - Expected  - 3
+[app-debug.apk Android #0-0] + Received  + 1
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] - Array [
+[app-debug.apk Android #0-0] -   "Evento sin conexión",
+[app-debug.apk Android #0-0] - ]
+[app-debug.apk Android #0-0] + Array []
+[app-debug.apk Android #0-0]     at Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/events.e2e.ts:134:41)
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] 11) Offline-first keeps the synced event after reloading the app
+[app-debug.apk Android #0-0] Event "Evento sin conexión" not found in the list
+[app-debug.apk Android #0-0] Error: Event "Evento sin conexión" not found in the list
+[app-debug.apk Android #0-0]     at async EventsPage.waitForEvent (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/pageobjects/events.page.ts:51:5)
+[app-debug.apk Android #0-0]     at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/events.e2e.ts:141:7)
+
+
+Spec Files:	 0 passed, 1 failed, 1 total (100% completed) in 00:03:41  
+

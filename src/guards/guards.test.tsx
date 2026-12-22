@@ -1,5 +1,5 @@
 import { render, screen } from '@testing-library/react';
-import { MemoryRouter, Route, Routes } from 'react-router-dom';
+import { MemoryRouter, Route, Routes, useLocation } from 'react-router-dom';
 
 import { useAuth } from '../hooks/useAuth';
 
@@ -77,5 +77,19 @@ describe('GuestGuard', () => {
     setAuth({ user: null, loading: true });
     renderAt('/login');
     expect(screen.queryByText('login page')).not.toBeInTheDocument();
+  });
+
+  it('does not hijack navigation inside /app when its hidden view is still mounted (BUG-007)', () => {
+    setAuth({ user: { id: 'u1' }, loading: false });
+    const Where = () => <p data-testid="where">{useLocation().pathname}</p>;
+    render(
+      <MemoryRouter initialEntries={['/app/events/abc']}>
+        <GuestGuard>
+          <p>login page</p>
+        </GuestGuard>
+        <Where />
+      </MemoryRouter>,
+    );
+    expect(screen.getByTestId('where')).toHaveTextContent('/app/events/abc');
   });
 });

@@ -1,0 +1,21 @@
+BUG-007 - traza real obtenida en Pixel_7_API_34 (API 34) vía Chrome DevTools Protocol (adb forward + Runtime.evaluate)
+Flujo: app limpia -> /login -> /register -> registro -> /app/events. Luego, desde la pestaña Eventos, se toca el FAB "Nuevo evento".
+
+1) Parche temporal de history.pushState / history.replaceState, tras pulsar el FAB (navigate('/app/events/new')):
+   ["pushState /app/events/new","replaceState /app/events","replaceState /app/events"]
+   -> la ruta nueva se empuja y un <Navigate replace> la devuelve a /app/events. La URL no cambia nunca.
+
+2) Mismo comportamiento con cualquier subruta (pushState + popstate a /app/events/abc):
+   ["pushState /app/events/abc","replaceState /app/events","replaceState /app/events"]
+
+3) Pila de llamadas de replaceState (build sin minificar): replace -> useNavigate callback -> efecto de <Navigate> (commitHookEffectListMount).
+
+4) Instrumentación temporal en <Navigate> del bundle (window.__nav), con la app en /app/events/abc:
+   {"to":"/app/events","from":"/app/events/abc","matches":["/login"]}
+   {"to":"/app/events","from":"/login","matches":["/login"]}
+   {"to":"/app/events","from":"/app/events","matches":["/login"]}
+   {"to":"/app/events","from":"/app/events","matches":["/login"]}
+   -> el <Navigate> pertenece a la ruta "/login" (GuestGuard), que Ionic mantiene montada y oculta en su pila de vistas.
+
+5) Prueba de regresión Jest (src/guards/guards.test.tsx, "does not hijack navigation inside /app..."):
+   sin el arreglo en GuestGuard: 1 failed, 6 passed. Con el arreglo: 7 passed.

@@ -1,4 +1,12 @@
-import { validateDisplayName, validateEmail, validatePassword, validateReminderMinutes } from './validators';
+import {
+  validateDisplayName,
+  validateEmail,
+  validateEventEnd,
+  validateEventStart,
+  validateEventTitle,
+  validatePassword,
+  validateReminderMinutes,
+} from './validators';
 
 describe('validateEmail', () => {
   it.each(['', '   '])('rejects empty value %p', (value) => {
@@ -50,5 +58,38 @@ describe('validateReminderMinutes', () => {
   });
   it.each([1, 30, '60', 1440])('accepts %p', (value) => {
     expect(validateReminderMinutes(value)).toBeNull();
+  });
+});
+
+describe('event validators', () => {
+  it('requires a title', () => {
+    expect(validateEventTitle('')).toBe('Ingresa el título del evento.');
+    expect(validateEventTitle('   ')).toBe('Ingresa el título del evento.');
+  });
+
+  it('accepts a title of exactly 120 characters and rejects 121', () => {
+    expect(validateEventTitle('a'.repeat(120))).toBeNull();
+    expect(validateEventTitle('a'.repeat(121))).toBe('El título no puede superar los 120 caracteres.');
+  });
+
+  it('counts the trimmed title', () => {
+    expect(validateEventTitle(`  ${'a'.repeat(120)}  `)).toBeNull();
+  });
+
+  it('requires a valid start date', () => {
+    expect(validateEventStart('')).toBe('Selecciona la fecha de inicio.');
+    expect(validateEventStart('not a date')).toBe('Selecciona la fecha de inicio.');
+    expect(validateEventStart('2030-01-01T10:00:00')).toBeNull();
+  });
+
+  it('rejects an end before the start, accepts equal or later', () => {
+    const start = '2030-01-01T10:00:00';
+    expect(validateEventEnd(start, '2030-01-01T09:59:00')).toBe('La fecha de término no puede ser anterior al inicio.');
+    expect(validateEventEnd(start, start)).toBeNull();
+    expect(validateEventEnd(start, '2030-01-01T11:00:00')).toBeNull();
+  });
+
+  it('requires an end date', () => {
+    expect(validateEventEnd('2030-01-01T10:00:00', '')).toBe('Selecciona la fecha de término.');
   });
 });

@@ -45,3 +45,29 @@ export function validateReminderMinutes(value: number | string): string | null {
   }
   return null;
 }
+
+export const EVENT_TITLE_MAX_LENGTH = 120;
+
+export function validateEventTitle(title: string): string | null {
+  const value = title.trim();
+  if (!value) return 'Ingresa el título del evento.';
+  if (value.length > EVENT_TITLE_MAX_LENGTH) {
+    return `El título no puede superar los ${EVENT_TITLE_MAX_LENGTH} caracteres.`;
+  }
+  return null;
+}
+
+/** Start is required and must be a valid date (local or ISO string). */
+export function validateEventStart(start: string): string | null {
+  if (!start || Number.isNaN(new Date(start).getTime())) return 'Selecciona la fecha de inicio.';
+  return null;
+}
+
+/** End is validated against the start: it cannot be earlier. Equal is allowed. */
+export function validateEventEnd(start: string, end: string): string | null {
+  if (!end || Number.isNaN(new Date(end).getTime())) return 'Selecciona la fecha de término.';
+  if (!Number.isNaN(new Date(start).getTime()) && new Date(end).getTime() < new Date(start).getTime()) {
+    return 'La fecha de término no puede ser anterior al inicio.';
+  }
+  return null;
+}
