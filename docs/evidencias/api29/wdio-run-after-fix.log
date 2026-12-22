@@ -1,0 +1,69 @@
+
+Execution of 3 workers started at 2026-12-22T19:53:59.517Z
+
+[0-0] RUNNING in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/auth.e2e.ts
+[0-0] Skipping: WebView Chrome 74 < 89 (app shows the update page)
+[0-0] PASSED in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/auth.e2e.ts
+[0-1] RUNNING in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/compat.e2e.ts
+[0-1] PASSED in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/compat.e2e.ts
+[0-2] RUNNING in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/smoke.e2e.ts
+[0-2] Skipping: WebView Chrome 74 < 89 (app shows the update page)
+[0-2] PASSED in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/smoke.e2e.ts
+
+ "spec" Reporter:
+------------------------------------------------------------------
+[app-debug.apk Android #0-0] Running: app-debug.apk on Android
+[app-debug.apk Android #0-0] Session ID: 2205ea62-85b8-4b7e-8d6e-03a24fd63edb
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] » test/specs/auth.e2e.ts
+[app-debug.apk Android #0-0] Authentication and profile
+[app-debug.apk Android #0-0]     Register validation
+[app-debug.apk Android #0-0]        - rejects an empty form
+[app-debug.apk Android #0-0]        - rejects a password shorter than 8 characters
+[app-debug.apk Android #0-0]        - rejects mismatching password confirmation
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0]     Register and session
+[app-debug.apk Android #0-0]        - registers a new user and lands on the events tab
+[app-debug.apk Android #0-0]        - keeps a signed-in user out of the login page (GuestGuard)
+[app-debug.apk Android #0-0]        - logs out from the profile tab and returns to login
+[app-debug.apk Android #0-0]        - blocks the private area without a session (AuthGuard)
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0]     Login
+[app-debug.apk Android #0-0]        - rejects an empty form
+[app-debug.apk Android #0-0]        - rejects a wrong password with a friendly error
+[app-debug.apk Android #0-0]        - rejects an unknown e-mail
+[app-debug.apk Android #0-0]        - signs in with valid credentials
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0]     Profile
+[app-debug.apk Android #0-0]        - shows the registered e-mail and display name
+[app-debug.apk Android #0-0]        - persists profile changes after logging out and back in
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] 13 skipped (1.1s)
+------------------------------------------------------------------
+[app-debug.apk Android #0-1] Running: app-debug.apk on Android
+[app-debug.apk Android #0-1] Session ID: 7d15c500-7744-4a8c-9801-29d4c967da03
+[app-debug.apk Android #0-1]
+[app-debug.apk Android #0-1] » test/specs/compat.e2e.ts
+[app-debug.apk Android #0-1] WebView compatibility guard
+[app-debug.apk Android #0-1]    ✓ shows the "update WebView" page instead of the app
+[app-debug.apk Android #0-1]    ✓ tells the user the detected and the required WebView version
+[app-debug.apk Android #0-1]    ✓ offers a link to update Android System WebView
+[app-debug.apk Android #0-1]    ✓ does not load the Ionic app at all
+[app-debug.apk Android #0-1]
+[app-debug.apk Android #0-1] 4 passing (1.8s)
+------------------------------------------------------------------
+[app-debug.apk Android #0-2] Running: app-debug.apk on Android
+[app-debug.apk Android #0-2] Session ID: 3bf1fc1d-6e44-4506-a603-b4133371156a
+[app-debug.apk Android #0-2]
+[app-debug.apk Android #0-2] » test/specs/smoke.e2e.ts
+[app-debug.apk Android #0-2] Smoke: app launch
+[app-debug.apk Android #0-2]    ✓ exposes a debuggable WebView context
+[app-debug.apk Android #0-2]    ? renders the Ionic app shell
+[app-debug.apk Android #0-2]    - renders the Ionic app shell
+[app-debug.apk Android #0-2]
+[app-debug.apk Android #0-2] 1 passing (1.6s)
+[app-debug.apk Android #0-2] 1 skipped
+
+
+Spec Files:	 3 passed, 3 total (100% completed) in 00:00:23  
+

@@ -64,8 +64,9 @@ export const config: WebdriverIO.Config = {
    * are included) for debugging and evidence; then return to the WebView so one failed
    * test cannot leave the next one stuck in the NATIVE_APP context.
    */
-  afterTest: async (test, _context, { passed }) => {
-    if (!passed) {
+  afterTest: async (test, _context, { passed, error }) => {
+    // Skipped tests also report passed=false but carry no error: no screenshot for them.
+    if (!passed && error) {
       const dir = path.join(REPORTS_DIR, 'failures');
       mkdirSync(dir, { recursive: true });
       const name = `${test.parent} - ${test.title}`.replace(/[^\w-]+/g, '_').slice(0, 120);

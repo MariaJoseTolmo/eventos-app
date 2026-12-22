@@ -1,0 +1,747 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="13" failures="0" errors="0" skipped="0">
+  <testsuite name="Authentication and profile" timestamp="2026-12-22T16:45:47" time="262.832" tests="0" failures="0" errors="0" skipped="0">
+    <properties>
+      <property name="specId" value="0"/>
+      <property name="suiteName" value="Authentication and profile"/>
+      <property name="capabilities" value="android.emulator-5554"/>
+      <property name="file" value="file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/auth.e2e.ts"/>
+    </properties>
+  </testsuite>
+  <testsuite name="Register validation" timestamp="2026-12-22T16:45:59" time="86.124" tests="3" failures="0" errors="0" skipped="0">
+    <properties>
+      <property name="specId" value="0"/>
+      <property name="suiteName" value="Register validation"/>
+      <property name="capabilities" value="android.emulator-5554"/>
+      <property name="file" value="file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/auth.e2e.ts"/>
+    </properties>
+    <testcase classname="android.emulator-5554.Authentication_and_profile.Register_validation" name="rejects an empty form" time="27.518">
+      <system-out><![CDATA[
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"register-name\"] input"]}
+RESULT: {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"register-name\"] input"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"register-name\"] input"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"register-name\"] input"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.162/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.162/property/type - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.162/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.162/property/value - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.162/value - {"text":""}
+RESULT: {"text":""}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"register-email\"] input"]}
+RESULT: {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"register-email\"] input"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"register-email\"] input"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"register-email\"] input"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.177/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.177/property/type - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.177/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.177/property/value - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.177/value - {"text":""}
+RESULT: {"text":""}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"register-password\"] input"]}
+RESULT: {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"register-password\"] input"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"register-password\"] input"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"register-password\"] input"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.192/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.192/property/type - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.192/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.192/property/value - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.192/value - {"text":""}
+RESULT: {"text":""}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"register-confirm\"] input"]}
+RESULT: {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"register-confirm\"] input"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"register-confirm\"] input"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"register-confirm\"] input"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.207/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.207/property/type - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.207/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.207/property/value - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.207/value - {"text":""}
+RESULT: {"text":""}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"register-submit\"]"]}
+RESULT: {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"register-submit\"]"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"register-submit\"]"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"register-submit\"]"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.130/click - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [20 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"register-name-error\"]"]}
+RESULT: {"script":"<script> [20 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"register-name-error\"]"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"register-name-error\"]"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"register-name-error\"]"}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.249/text - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [20 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"register-email-error\"]"]}
+RESULT: {"script":"<script> [20 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"register-email-error\"]"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"register-email-error\"]"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"register-email-error\"]"}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.250/text - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/contexts - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/context - {"name":"WEBVIEW_cl.ipss.eventos"}
+RESULT: {"name":"WEBVIEW_cl.ipss.eventos"}
+]]></system-out>
+    </testcase>
+    <testcase classname="android.emulator-5554.Authentication_and_profile.Register_validation" name="rejects a password shorter than 8 characters" time="22.334">
+      <system-out><![CDATA[
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"register-name\"] input"]}
+RESULT: {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"register-name\"] input"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"register-name\"] input"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"register-name\"] input"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.162/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.162/property/type - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.162/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.162/property/value - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.162/value - {"text":"QA Tester"}
+RESULT: {"text":"QA Tester"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"register-email\"] input"]}
+RESULT: {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"register-email\"] input"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"register-email\"] input"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"register-email\"] input"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.177/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.177/property/type - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.177/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.177/property/value - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.177/value - {"text":"qa.1797968677340@example.com"}
+RESULT: {"text":"qa.1797968677340@example.com"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"register-password\"] input"]}
+RESULT: {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"register-password\"] input"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"register-password\"] input"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"register-password\"] input"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.192/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.192/property/type - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.192/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.192/property/value - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.192/value - {"text":"1234567"}
+RESULT: {"text":"1234567"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"register-confirm\"] input"]}
+RESULT: {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"register-confirm\"] input"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"register-confirm\"] input"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"register-confirm\"] input"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.207/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.207/property/type - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.207/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.207/property/value - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.207/value - {"text":"1234567"}
+RESULT: {"text":"1234567"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"register-submit\"]"]}
+RESULT: {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"register-submit\"]"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"register-submit\"]"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"register-submit\"]"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.130/click - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [20 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"register-password-error\"]"]}
+RESULT: {"script":"<script> [20 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"register-password-error\"]"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"register-password-error\"]"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"register-password-error\"]"}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.251/text - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/contexts - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/context - {"name":"WEBVIEW_cl.ipss.eventos"}
+RESULT: {"name":"WEBVIEW_cl.ipss.eventos"}
+]]></system-out>
+    </testcase>
+    <testcase classname="android.emulator-5554.Authentication_and_profile.Register_validation" name="rejects mismatching password confirmation" time="33.621">
+      <system-out><![CDATA[
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"register-name\"] input"]}
+RESULT: {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"register-name\"] input"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"register-name\"] input"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"register-name\"] input"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.162/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.162/property/type - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.162/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.162/property/value - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.162/value - {"text":"QA Tester"}
+RESULT: {"text":"QA Tester"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"register-email\"] input"]}
+RESULT: {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"register-email\"] input"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"register-email\"] input"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"register-email\"] input"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.177/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.177/property/type - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.177/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.177/property/value - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.177/value - {"text":"qa.1797968677340@example.com"}
+RESULT: {"text":"qa.1797968677340@example.com"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"register-password\"] input"]}
+RESULT: {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"register-password\"] input"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"register-password\"] input"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"register-password\"] input"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.192/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.192/property/type - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.192/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.192/property/value - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.192/value - {"text":"Secret123"}
+RESULT: {"text":"Secret123"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"register-confirm\"] input"]}
+RESULT: {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"register-confirm\"] input"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"register-confirm\"] input"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"register-confirm\"] input"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.207/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.207/property/type - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.207/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.207/property/value - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.207/value - {"text":"Different123"}
+RESULT: {"text":"Different123"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"register-submit\"]"]}
+RESULT: {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"register-submit\"]"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"register-submit\"]"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"register-submit\"]"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.130/click - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [20 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"register-confirm-error\"]"]}
+RESULT: {"script":"<script> [20 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"register-confirm-error\"]"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"register-confirm-error\"]"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"register-confirm-error\"]"}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.265/text - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/contexts - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/context - {"name":"WEBVIEW_cl.ipss.eventos"}
+RESULT: {"name":"WEBVIEW_cl.ipss.eventos"}
+]]></system-out>
+    </testcase>
+  </testsuite>
+  <testsuite name="Register and session" timestamp="2026-12-22T16:47:25" time="62.368" tests="4" failures="0" errors="0" skipped="0">
+    <properties>
+      <property name="specId" value="0"/>
+      <property name="suiteName" value="Register and session"/>
+      <property name="capabilities" value="android.emulator-5554"/>
+      <property name="file" value="file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/auth.e2e.ts"/>
+    </properties>
+    <testcase classname="android.emulator-5554.Authentication_and_profile.Register_and_session" name="registers a new user and lands on the events tab" time="54.14">
+      <system-out><![CDATA[
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"register-name\"] input"]}
+RESULT: {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"register-name\"] input"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"register-name\"] input"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"register-name\"] input"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.162/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.162/property/type - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.162/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.162/property/value - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.162/value - {"text":"QA Tester"}
+RESULT: {"text":"QA Tester"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"register-email\"] input"]}
+RESULT: {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"register-email\"] input"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"register-email\"] input"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"register-email\"] input"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.177/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.177/property/type - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.177/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.177/property/value - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.177/value - {"text":"qa.1797968677340@example.com"}
+RESULT: {"text":"qa.1797968677340@example.com"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"register-password\"] input"]}
+RESULT: {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"register-password\"] input"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"register-password\"] input"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"register-password\"] input"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.192/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.192/property/type - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.192/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.192/property/value - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.192/value - {"text":"Secret123"}
+RESULT: {"text":"Secret123"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"register-confirm\"] input"]}
+RESULT: {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"register-confirm\"] input"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"register-confirm\"] input"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"register-confirm\"] input"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.207/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.207/property/type - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.207/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.207/property/value - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.207/value - {"text":"Secret123"}
+RESULT: {"text":"Secret123"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"register-submit\"]"]}
+RESULT: {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"register-submit\"]"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"register-submit\"]"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"register-submit\"]"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.130/click - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [20 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"events-page\"]"]}
+RESULT: {"script":"<script> [20 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"events-page\"]"]}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/contexts - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/context - {"name":"WEBVIEW_cl.ipss.eventos"}
+RESULT: {"name":"WEBVIEW_cl.ipss.eventos"}
+]]></system-out>
+    </testcase>
+    <testcase classname="android.emulator-5554.Authentication_and_profile.Register_and_session" name="keeps a signed in user out of the login page GuestGuard" time="1.44">
+      <system-out><![CDATA[
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [20 bytes]","args":["/login"]}
+RESULT: {"script":"<script> [20 bytes]","args":["/login"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/contexts - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/context - {"name":"WEBVIEW_cl.ipss.eventos"}
+RESULT: {"name":"WEBVIEW_cl.ipss.eventos"}
+]]></system-out>
+    </testcase>
+    <testcase classname="android.emulator-5554.Authentication_and_profile.Register_and_session" name="logs out from the profile tab and returns to login" time="5.604">
+      <system-out><![CDATA[
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"tab-profile\"]"]}
+RESULT: {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"tab-profile\"]"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"tab-profile\"]"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"tab-profile\"]"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.318/click - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [20 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"profile-name\"]"]}
+RESULT: {"script":"<script> [20 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"profile-name\"]"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"logout-button\"]"]}
+RESULT: {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"logout-button\"]"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"logout-button\"]"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"logout-button\"]"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.424/click - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [20 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"login-email\"]"]}
+RESULT: {"script":"<script> [20 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"login-email\"]"]}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/contexts - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/context - {"name":"WEBVIEW_cl.ipss.eventos"}
+RESULT: {"name":"WEBVIEW_cl.ipss.eventos"}
+]]></system-out>
+    </testcase>
+    <testcase classname="android.emulator-5554.Authentication_and_profile.Register_and_session" name="blocks the private area without a session AuthGuard" time="1.172">
+      <system-out><![CDATA[
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [20 bytes]","args":["/app/events"]}
+RESULT: {"script":"<script> [20 bytes]","args":["/app/events"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/contexts - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/context - {"name":"WEBVIEW_cl.ipss.eventos"}
+RESULT: {"name":"WEBVIEW_cl.ipss.eventos"}
+]]></system-out>
+    </testcase>
+  </testsuite>
+  <testsuite name="Login" timestamp="2026-12-22T16:48:28" time="67.108" tests="4" failures="0" errors="0" skipped="0">
+    <properties>
+      <property name="specId" value="0"/>
+      <property name="suiteName" value="Login"/>
+      <property name="capabilities" value="android.emulator-5554"/>
+      <property name="file" value="file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/auth.e2e.ts"/>
+    </properties>
+    <testcase classname="android.emulator-5554.Authentication_and_profile.Login" name="rejects an empty form" time="16.434">
+      <system-out><![CDATA[
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"login-email\"] input"]}
+RESULT: {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"login-email\"] input"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"login-email\"] input"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"login-email\"] input"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.570/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.570/property/type - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.570/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.570/property/value - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.570/value - {"text":""}
+RESULT: {"text":""}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"login-password\"] input"]}
+RESULT: {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"login-password\"] input"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"login-password\"] input"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"login-password\"] input"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.585/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.585/property/type - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.585/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.585/property/value - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.585/value - {"text":""}
+RESULT: {"text":""}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"login-submit\"]"]}
+RESULT: {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"login-submit\"]"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"login-submit\"]"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"login-submit\"]"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.539/click - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [20 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"login-email-error\"]"]}
+RESULT: {"script":"<script> [20 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"login-email-error\"]"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"login-email-error\"]"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"login-email-error\"]"}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.618/text - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [20 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"login-password-error\"]"]}
+RESULT: {"script":"<script> [20 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"login-password-error\"]"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"login-password-error\"]"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"login-password-error\"]"}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.619/text - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/contexts - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/context - {"name":"WEBVIEW_cl.ipss.eventos"}
+RESULT: {"name":"WEBVIEW_cl.ipss.eventos"}
+]]></system-out>
+    </testcase>
+    <testcase classname="android.emulator-5554.Authentication_and_profile.Login" name="rejects a wrong password with a friendly error" time="13.475">
+      <system-out><![CDATA[
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"login-email\"] input"]}
+RESULT: {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"login-email\"] input"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"login-email\"] input"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"login-email\"] input"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.570/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.570/property/type - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.570/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.570/property/value - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.570/value - {"text":"qa.1797968677340@example.com"}
+RESULT: {"text":"qa.1797968677340@example.com"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"login-password\"] input"]}
+RESULT: {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"login-password\"] input"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"login-password\"] input"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"login-password\"] input"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.585/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.585/property/type - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.585/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.585/property/value - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.585/value - {"text":"WrongPass123"}
+RESULT: {"text":"WrongPass123"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"login-submit\"]"]}
+RESULT: {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"login-submit\"]"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"login-submit\"]"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"login-submit\"]"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.539/click - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [20 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"login-error\"]"]}
+RESULT: {"script":"<script> [20 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"login-error\"]"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"login-error\"]"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"login-error\"]"}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.629/text - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/contexts - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/context - {"name":"WEBVIEW_cl.ipss.eventos"}
+RESULT: {"name":"WEBVIEW_cl.ipss.eventos"}
+]]></system-out>
+    </testcase>
+    <testcase classname="android.emulator-5554.Authentication_and_profile.Login" name="rejects an unknown e mail" time="20.937">
+      <system-out><![CDATA[
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"login-email\"] input"]}
+RESULT: {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"login-email\"] input"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"login-email\"] input"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"login-email\"] input"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.570/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.570/property/type - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.570/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.570/property/value - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.570/value - {"text":"nobody.1797968938011@example.com"}
+RESULT: {"text":"nobody.1797968938011@example.com"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"login-password\"] input"]}
+RESULT: {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"login-password\"] input"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"login-password\"] input"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"login-password\"] input"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.585/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.585/property/type - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.585/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.585/property/value - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.585/value - {"text":"Secret123"}
+RESULT: {"text":"Secret123"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"login-submit\"]"]}
+RESULT: {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"login-submit\"]"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"login-submit\"]"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"login-submit\"]"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.539/click - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [20 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"login-error\"]"]}
+RESULT: {"script":"<script> [20 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"login-error\"]"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"login-error\"]"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"login-error\"]"}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.638/text - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/contexts - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/context - {"name":"WEBVIEW_cl.ipss.eventos"}
+RESULT: {"name":"WEBVIEW_cl.ipss.eventos"}
+]]></system-out>
+    </testcase>
+    <testcase classname="android.emulator-5554.Authentication_and_profile.Login" name="signs in with valid credentials" time="16.258">
+      <system-out><![CDATA[
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"login-email\"] input"]}
+RESULT: {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"login-email\"] input"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"login-email\"] input"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"login-email\"] input"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.570/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.570/property/type - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.570/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.570/property/value - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.570/value - {"text":"qa.1797968677340@example.com"}
+RESULT: {"text":"qa.1797968677340@example.com"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"login-password\"] input"]}
+RESULT: {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"login-password\"] input"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"login-password\"] input"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"login-password\"] input"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.585/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.585/property/type - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.585/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.585/property/value - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.585/value - {"text":"Secret123"}
+RESULT: {"text":"Secret123"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"login-submit\"]"]}
+RESULT: {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"login-submit\"]"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"login-submit\"]"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"login-submit\"]"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.539/click - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [20 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"events-page\"]"]}
+RESULT: {"script":"<script> [20 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"events-page\"]"]}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/contexts - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/context - {"name":"WEBVIEW_cl.ipss.eventos"}
+RESULT: {"name":"WEBVIEW_cl.ipss.eventos"}
+]]></system-out>
+    </testcase>
+  </testsuite>
+  <testsuite name="Profile" timestamp="2026-12-22T16:49:35" time="34.788" tests="2" failures="0" errors="0" skipped="0">
+    <properties>
+      <property name="specId" value="0"/>
+      <property name="suiteName" value="Profile"/>
+      <property name="capabilities" value="android.emulator-5554"/>
+      <property name="file" value="file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/auth.e2e.ts"/>
+    </properties>
+    <testcase classname="android.emulator-5554.Authentication_and_profile.Profile" name="shows the registered e mail and display name" time="2.797">
+      <system-out><![CDATA[
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"tab-profile\"]"]}
+RESULT: {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"tab-profile\"]"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"tab-profile\"]"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"tab-profile\"]"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.666/click - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [20 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"profile-name\"]"]}
+RESULT: {"script":"<script> [20 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"profile-name\"]"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"profile-email\"]"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"profile-email\"]"}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.764/text - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"profile-name\"] input"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"profile-name\"] input"}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.783/property/value - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/contexts - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/context - {"name":"WEBVIEW_cl.ipss.eventos"}
+RESULT: {"name":"WEBVIEW_cl.ipss.eventos"}
+]]></system-out>
+    </testcase>
+    <testcase classname="android.emulator-5554.Authentication_and_profile.Profile" name="persists profile changes after logging out and back in" time="31.991">
+      <system-out><![CDATA[
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"profile-name\"] input"]}
+RESULT: {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"profile-name\"] input"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"profile-name\"] input"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"profile-name\"] input"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.783/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.783/property/type - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.783/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.783/property/value - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.783/value - {"text":"QA Renamed"}
+RESULT: {"text":"QA Renamed"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"profile-reminder\"] input"]}
+RESULT: {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"profile-reminder\"] input"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"profile-reminder\"] input"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"profile-reminder\"] input"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.801/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.801/property/type - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.801/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.801/property/value - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.801/value - {"text":"45"}
+RESULT: {"text":"45"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"profile-save\"]"]}
+RESULT: {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"profile-save\"]"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"profile-save\"]"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"profile-save\"]"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.769/click - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"profile-success\"]"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"profile-success\"]"}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.768/text - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"profile-success\"]"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"profile-success\"]"}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.768/text - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"logout-button\"]"]}
+RESULT: {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"logout-button\"]"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"logout-button\"]"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"logout-button\"]"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.770/click - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [20 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"login-email\"]"]}
+RESULT: {"script":"<script> [20 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"login-email\"]"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"login-email\"] input"]}
+RESULT: {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"login-email\"] input"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"login-email\"] input"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"login-email\"] input"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.928/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.928/property/type - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.928/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.928/property/value - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.928/value - {"text":"qa.1797968677340@example.com"}
+RESULT: {"text":"qa.1797968677340@example.com"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"login-password\"] input"]}
+RESULT: {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"login-password\"] input"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"login-password\"] input"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"login-password\"] input"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.943/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.943/property/type - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.943/clear - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.943/property/value - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.943/value - {"text":"Secret123"}
+RESULT: {"text":"Secret123"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"login-submit\"]"]}
+RESULT: {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"login-submit\"]"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"login-submit\"]"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"login-submit\"]"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.897/click - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [20 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"events-page\"]"]}
+RESULT: {"script":"<script> [20 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"events-page\"]"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"tab-profile\"]"]}
+RESULT: {"script":"<script> [21 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"tab-profile\"]"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"tab-profile\"]"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"tab-profile\"]"}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.1001/click - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/execute/sync - {"script":"<script> [20 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"profile-name\"]"]}
+RESULT: {"script":"<script> [20 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"profile-name\"]"]}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"profile-name\"] input"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"profile-name\"] input"}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.1118/property/value - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/elements - {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"profile-reminder\"] input"}
+RESULT: {"using":"css selector","value":".ion-page:not(.ion-page-hidden) [data-testid=\"profile-reminder\"] input"}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/element/f.F9D53C499CC799A050BA3195FD16961F.d.3E3460B930F7C8D763DBC9BB8E043B78.e.1136/property/value - {}
+RESULT: {}
+COMMAND: GET /session/019fcd7b-db23-442f-8475-939bdd18d146/contexts - {}
+RESULT: {}
+COMMAND: POST /session/019fcd7b-db23-442f-8475-939bdd18d146/context - {"name":"WEBVIEW_cl.ipss.eventos"}
+RESULT: {"name":"WEBVIEW_cl.ipss.eventos"}
+COMMAND: DELETE /session/019fcd7b-db23-442f-8475-939bdd18d146 - {}
+RESULT: {}
+]]></system-out>
+    </testcase>
+  </testsuite>
+</testsuites>

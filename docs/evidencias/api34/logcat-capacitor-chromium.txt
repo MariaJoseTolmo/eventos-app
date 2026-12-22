@@ -1,0 +1,80 @@
+--------- beginning of main
+12-22 16:40:20.942 W/chromium( 2740): [WARNING:controller_impl.cc(1188)] Background download complete, client: 6, completion type: 0, file size:5225
+12-22 16:40:20.997 W/chromium( 2740): [WARNING:controller_impl.cc(1188)] Background download complete, client: 6, completion type: 0, file size:5398
+12-22 16:40:21.409 W/chromium( 2740): [WARNING:controller_impl.cc(1188)] Background download complete, client: 6, completion type: 0, file size:5112
+12-22 16:40:25.746 I/chromium( 4065): [INFO:child_process_service.cc(69)] ChildProcessService: Exiting child process.
+12-22 16:40:25.776 I/chromium( 4042): [INFO:child_process_service.cc(69)] ChildProcessService: Exiting child process.
+12-22 16:40:26.190 I/chromium( 4075): [INFO:child_process_service.cc(69)] ChildProcessService: Exiting child process.
+12-22 16:40:50.406 D/Capacitor( 4651): Starting BridgeActivity
+12-22 16:40:50.439 D/Capacitor( 4651): Registering plugin instance: CapacitorCookies
+12-22 16:40:50.459 D/Capacitor( 4651): Registering plugin instance: WebView
+12-22 16:40:50.462 D/Capacitor( 4651): Registering plugin instance: CapacitorHttp
+12-22 16:40:50.477 D/Capacitor( 4651): Registering plugin instance: SystemBars
+12-22 16:40:50.485 D/Capacitor( 4651): Registering plugin instance: App
+12-22 16:40:50.490 D/Capacitor( 4651): Registering plugin instance: Camera
+12-22 16:40:50.523 D/Capacitor( 4651): Registering plugin instance: Filesystem
+12-22 16:40:50.528 D/Capacitor( 4651): Registering plugin instance: Geolocation
+12-22 16:40:50.643 D/Capacitor( 4651): Registering plugin instance: Haptics
+12-22 16:40:50.648 D/Capacitor( 4651): Registering plugin instance: Keyboard
+12-22 16:40:50.653 D/Capacitor( 4651): Registering plugin instance: LocalNotifications
+12-22 16:40:50.692 D/Capacitor( 4651): Registering plugin instance: Network
+12-22 16:40:50.695 D/Capacitor( 4651): Registering plugin instance: Preferences
+12-22 16:40:50.699 D/Capacitor( 4651): Registering plugin instance: Share
+12-22 16:40:50.705 D/Capacitor( 4651): Registering plugin instance: StatusBar
+12-22 16:40:50.741 E/chromium( 4753): [1222/164050.735911:ERROR:component_installer.cc(291)] Failed to read manifest for WebViewAppsPackageNamesAllowlist (/data/user/0/com.google.android.webview/app_webview/components/cus/WebViewAppsPackageNamesAllowlist/2024.1.31.1).: Success (0)
+12-22 16:40:50.907 W/Capacitor( 4651): Unable to read file at path public/plugins
+12-22 16:40:50.994 D/Capacitor( 4651): Loading app at https://localhost
+12-22 16:40:51.092 D/Capacitor( 4651): App started
+12-22 16:40:51.138 D/Capacitor( 4651): App resumed
+12-22 16:40:51.205 D/Capacitor( 4651): Handling local request: https://localhost/
+12-22 16:40:53.460 D/Capacitor( 4651): Handling local request: https://localhost/assets/index-Bxwr8ihb.js
+12-22 16:40:53.479 D/Capacitor( 4651): Handling local request: https://localhost/assets/index-Cu-GrPH_.css
+12-22 16:40:56.167 D/Capacitor( 4651): Handling local request: https://localhost/assets/p-DQIk47ka-Do6uNJvk.js
+12-22 16:40:56.213 D/Capacitor( 4651): Handling local request: https://localhost/favicon.png
+12-22 16:40:56.231 D/Capacitor( 4651): Handling local request: https://localhost/favicon.png
+12-22 16:40:56.254 D/Capacitor( 4651): Handling local request: https://localhost/favicon.png
+12-22 16:40:56.286 D/Capacitor( 4651): Handling local request: https://localhost/favicon.png
+12-22 16:40:56.328 D/Capacitor( 4651): Handling local request: https://localhost/favicon.png
+12-22 16:40:56.522 D/Capacitor( 4651): Handling local request: https://localhost/favicon.png
+12-22 16:40:56.577 D/Capacitor( 4651): Handling local request: https://localhost/assets/p-BnUNNOyH-UOOSLASG.js
+12-22 16:40:56.585 D/Capacitor( 4651): Handling local request: https://localhost/assets/p-DgfX_kGQ-Dqir24tN.js
+12-22 16:40:56.586 I/Capacitor/Console( 4651): File:  - Line 350 - Msg: [object Object]
+12-22 16:40:56.625 V/Capacitor( 4651): callback: 111810485, pluginId: App, methodName: addListener, methodData: {"eventName":"backButton"}
+12-22 16:41:07.831 I/chromium( 4863): [INFO:child_process_service.cc(69)] ChildProcessService: Exiting child process.
+12-22 16:41:09.040 I/chromium( 4884): [INFO:child_process_service.cc(69)] ChildProcessService: Exiting child process.
+12-22 16:41:10.595 I/chromium( 4905): [INFO:child_process_service.cc(69)] ChildProcessService: Exiting child process.
+12-22 16:41:12.482 I/chromium( 4954): [INFO:child_process_service.cc(69)] ChildProcessService: Exiting child process.
+12-22 16:41:15.033 I/chromium( 5040): [INFO:child_process_service.cc(69)] ChildProcessService: Exiting child process.
+12-22 16:41:18.921 I/chromium( 5172): [INFO:child_process_service.cc(69)] ChildProcessService: Exiting child process.
+12-22 16:41:19.964 I/chromium( 5198): [INFO:child_process_service.cc(69)] ChildProcessService: Exiting child process.
+12-22 16:41:21.428 I/chromium( 5222): [INFO:child_process_service.cc(69)] ChildProcessService: Exiting child process.
+12-22 16:41:28.090 D/Capacitor( 4651): Handling local request: https://localhost/favicon.png
+12-22 16:41:28.896 I/chromium( 5321): [INFO:child_process_service.cc(69)] ChildProcessService: Exiting child process.
+12-22 16:41:30.990 D/Capacitor( 4651): Handling local request: https://localhost/favicon.png
+12-22 16:41:33.419 D/Capacitor( 4651): Handling local request: https://localhost/favicon.png
+12-22 16:41:33.938 D/Capacitor( 4651): Handling local request: https://localhost/favicon.png
+12-22 16:41:38.335 D/Capacitor( 4651): Handling local request: https://localhost/favicon.png
+12-22 16:41:38.492 D/Capacitor( 4651): Handling local request: https://localhost/favicon.png
+12-22 16:41:39.958 D/Capacitor( 4651): Handling local request: https://localhost/favicon.png
+12-22 16:41:40.686 D/Capacitor( 4651): Handling local request: https://localhost/favicon.png
+12-22 16:41:41.349 D/Capacitor( 4651): Handling local request: https://localhost/favicon.png
+12-22 16:41:42.126 D/Capacitor( 4651): Handling local request: https://localhost/favicon.png
+12-22 16:41:42.534 D/Capacitor( 4651): Handling local request: https://localhost/favicon.png
+12-22 16:41:43.128 D/Capacitor( 4651): Handling local request: https://localhost/favicon.png
+12-22 16:41:43.726 D/Capacitor( 4651): Handling local request: https://localhost/favicon.png
+12-22 16:41:44.541 D/Capacitor( 4651): Handling local request: https://localhost/favicon.png
+12-22 16:41:45.048 D/Capacitor( 4651): Handling local request: https://localhost/favicon.png
+12-22 16:41:45.352 D/Capacitor( 4651): Handling local request: https://localhost/favicon.png
+12-22 16:41:46.881 D/Capacitor( 4651): Handling local request: https://localhost/favicon.png
+12-22 16:41:47.713 D/Capacitor( 4651): Handling local request: https://localhost/favicon.png
+12-22 16:41:48.343 D/Capacitor( 4651): Handling local request: https://localhost/favicon.png
+12-22 16:41:49.180 D/Capacitor( 4651): Handling local request: https://localhost/favicon.png
+12-22 16:41:49.796 D/Capacitor( 4651): Handling local request: https://localhost/favicon.png
+12-22 16:41:50.415 D/Capacitor( 4651): Handling local request: https://localhost/favicon.png
+12-22 16:41:50.880 D/Capacitor( 4651): Handling local request: https://localhost/favicon.png
+12-22 16:41:51.482 D/Capacitor( 4651): Handling local request: https://localhost/favicon.png
+12-22 16:41:51.920 D/Capacitor( 4651): Handling local request: https://localhost/favicon.png
+12-22 16:41:53.760 D/Capacitor( 4651): Handling local request: https://localhost/favicon.png
+12-22 16:41:53.789 D/Capacitor( 4651): Handling local request: https://localhost/favicon.png
+12-22 16:41:53.801 I/Capacitor/Console( 4651): File:  - Line 350 - Msg: [object Object]
+12-22 16:41:53.810 V/Capacitor( 4651): callback: 111810486, pluginId: Keyboard, methodName: getResizeMode, methodData: {}

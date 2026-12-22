@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="4" failures="0" errors="0" skipped="0">
+  <testsuite name="WebView compatibility guard" timestamp="2026-12-22T16:54:13" time="1.429" tests="4" failures="0" errors="0" skipped="0">
+    <properties>
+      <property name="specId" value="0"/>
+      <property name="suiteName" value="WebView compatibility guard"/>
+      <property name="capabilities" value="android.emulator-5554"/>
+      <property name="file" value="file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/compat.e2e.ts"/>
+    </properties>
+    <testcase classname="android.emulator-5554.WebView_compatibility_guard" name="shows the update WebView page instead of the app" time="0.183">
+      <system-out><![CDATA[
+COMMAND: POST /session/7d15c500-7744-4a8c-9801-29d4c967da03/execute/sync - {"script":"<script> [20 bytes]","args":["[data-testid=\"webview-unsupported\"]"]}
+RESULT: {"script":"<script> [20 bytes]","args":["[data-testid=\"webview-unsupported\"]"]}
+COMMAND: POST /session/7d15c500-7744-4a8c-9801-29d4c967da03/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: GET /session/7d15c500-7744-4a8c-9801-29d4c967da03/contexts - {}
+RESULT: {}
+COMMAND: POST /session/7d15c500-7744-4a8c-9801-29d4c967da03/context - {"name":"WEBVIEW_cl.ipss.eventos"}
+RESULT: {"name":"WEBVIEW_cl.ipss.eventos"}
+]]></system-out>
+    </testcase>
+    <testcase classname="android.emulator-5554.WebView_compatibility_guard" name="tells the user the detected and the required WebView version" time="0.229">
+      <system-out><![CDATA[
+COMMAND: POST /session/7d15c500-7744-4a8c-9801-29d4c967da03/elements - {"using":"css selector","value":"[data-testid=\"webview-version\"]"}
+RESULT: {"using":"css selector","value":"[data-testid=\"webview-version\"]"}
+COMMAND: GET /session/7d15c500-7744-4a8c-9801-29d4c967da03/element/0.9467546559556657-1/text - {}
+RESULT: {}
+COMMAND: POST /session/7d15c500-7744-4a8c-9801-29d4c967da03/elements - {"using":"css selector","value":"[data-testid=\"webview-required\"]"}
+RESULT: {"using":"css selector","value":"[data-testid=\"webview-required\"]"}
+COMMAND: GET /session/7d15c500-7744-4a8c-9801-29d4c967da03/element/0.9467546559556657-2/text - {}
+RESULT: {}
+COMMAND: GET /session/7d15c500-7744-4a8c-9801-29d4c967da03/contexts - {}
+RESULT: {}
+COMMAND: POST /session/7d15c500-7744-4a8c-9801-29d4c967da03/context - {"name":"WEBVIEW_cl.ipss.eventos"}
+RESULT: {"name":"WEBVIEW_cl.ipss.eventos"}
+]]></system-out>
+    </testcase>
+    <testcase classname="android.emulator-5554.WebView_compatibility_guard" name="offers a link to update Android System WebView" time="0.189">
+      <system-out><![CDATA[
+COMMAND: POST /session/7d15c500-7744-4a8c-9801-29d4c967da03/execute/sync - {"script":"<script> [20 bytes]","args":["[data-testid=\"webview-update-link\"]"]}
+RESULT: {"script":"<script> [20 bytes]","args":["[data-testid=\"webview-update-link\"]"]}
+COMMAND: POST /session/7d15c500-7744-4a8c-9801-29d4c967da03/elements - {"using":"css selector","value":"[data-testid=\"webview-update-link\"]"}
+RESULT: {"using":"css selector","value":"[data-testid=\"webview-update-link\"]"}
+COMMAND: GET /session/7d15c500-7744-4a8c-9801-29d4c967da03/element/0.9467546559556657-3/attribute/href - {}
+RESULT: {}
+COMMAND: GET /session/7d15c500-7744-4a8c-9801-29d4c967da03/contexts - {}
+RESULT: {}
+COMMAND: POST /session/7d15c500-7744-4a8c-9801-29d4c967da03/context - {"name":"WEBVIEW_cl.ipss.eventos"}
+RESULT: {"name":"WEBVIEW_cl.ipss.eventos"}
+]]></system-out>
+    </testcase>
+    <testcase classname="android.emulator-5554.WebView_compatibility_guard" name="does not load the Ionic app at all" time="0.163">
+      <system-out><![CDATA[
+COMMAND: POST /session/7d15c500-7744-4a8c-9801-29d4c967da03/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: GET /session/7d15c500-7744-4a8c-9801-29d4c967da03/contexts - {}
+RESULT: {}
+COMMAND: POST /session/7d15c500-7744-4a8c-9801-29d4c967da03/context - {"name":"WEBVIEW_cl.ipss.eventos"}
+RESULT: {"name":"WEBVIEW_cl.ipss.eventos"}
+COMMAND: DELETE /session/7d15c500-7744-4a8c-9801-29d4c967da03 - {}
+RESULT: {}
+]]></system-out>
+    </testcase>
+  </testsuite>
+</testsuites>

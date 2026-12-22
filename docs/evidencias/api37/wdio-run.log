@@ -1,0 +1,51 @@
+
+Execution of 2 workers started at 2026-12-22T19:44:33.780Z
+
+[0-0] RUNNING in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/auth.e2e.ts
+[0-0] PASSED in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/auth.e2e.ts
+[0-1] RUNNING in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/smoke.e2e.ts
+[0-1] PASSED in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/smoke.e2e.ts
+
+ "spec" Reporter:
+------------------------------------------------------------------
+[app-debug.apk Android #0-0] Running: app-debug.apk on Android
+[app-debug.apk Android #0-0] Session ID: 019fcd7b-db23-442f-8475-939bdd18d146
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] » test/specs/auth.e2e.ts
+[app-debug.apk Android #0-0] Authentication and profile
+[app-debug.apk Android #0-0]     Register validation
+[app-debug.apk Android #0-0]        ✓ rejects an empty form
+[app-debug.apk Android #0-0]        ✓ rejects a password shorter than 8 characters
+[app-debug.apk Android #0-0]        ✓ rejects mismatching password confirmation
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0]     Register and session
+[app-debug.apk Android #0-0]        ✓ registers a new user and lands on the events tab
+[app-debug.apk Android #0-0]        ✓ keeps a signed-in user out of the login page (GuestGuard)
+[app-debug.apk Android #0-0]        ✓ logs out from the profile tab and returns to login
+[app-debug.apk Android #0-0]        ✓ blocks the private area without a session (AuthGuard)
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0]     Login
+[app-debug.apk Android #0-0]        ✓ rejects an empty form
+[app-debug.apk Android #0-0]        ✓ rejects a wrong password with a friendly error
+[app-debug.apk Android #0-0]        ✓ rejects an unknown e-mail
+[app-debug.apk Android #0-0]        ✓ signs in with valid credentials
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0]     Profile
+[app-debug.apk Android #0-0]        ✓ shows the registered e-mail and display name
+[app-debug.apk Android #0-0]        ✓ persists profile changes after logging out and back in
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] 13 passing (4m 27.2s)
+------------------------------------------------------------------
+[app-debug.apk Android #0-1] Running: app-debug.apk on Android
+[app-debug.apk Android #0-1] Session ID: db79d2f1-fd56-4abf-b06c-141241c418fa
+[app-debug.apk Android #0-1]
+[app-debug.apk Android #0-1] » test/specs/smoke.e2e.ts
+[app-debug.apk Android #0-1] Smoke: app launch
+[app-debug.apk Android #0-1]    ✓ exposes a debuggable WebView context
+[app-debug.apk Android #0-1]    ✓ renders the Ionic app shell
+[app-debug.apk Android #0-1]
+[app-debug.apk Android #0-1] 2 passing (15.2s)
+
+
+Spec Files:	 2 passed, 2 total (100% completed) in 00:06:29  
+
