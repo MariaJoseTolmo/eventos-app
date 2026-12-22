@@ -1,0 +1,7 @@
+{
+  "name": "eventos-app",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
