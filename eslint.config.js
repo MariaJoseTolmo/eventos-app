@@ -5,7 +5,7 @@ import reactRefresh from 'eslint-plugin-react-refresh';
 import globals from 'globals';
 
 export default defineConfig([
-  { ignores: ['dist/**', 'android/**', 'ios/**', 'playwright-report/**', 'test-results/**', 'blob-report/**'] },
+  { ignores: ['dist/**', 'android/**', 'ios/**', 'coverage/**', 'e2e/**'] },
   ionic,
   {
     files: ['**/*.{ts,tsx}'],

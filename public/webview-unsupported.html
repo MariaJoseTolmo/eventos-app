@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Actualiza Android System WebView</title>
+    <!--
+      Shown by Capacitor instead of the app when the device WebView is older than
+      android.minWebViewVersion (capacitor.config.ts). Ionic 9 requires Chromium 89+.
+      Plain HTML + ES5 on purpose: this page must work on the old WebViews where the app cannot.
+    -->
+    <style>
+      body {
+        margin: 0;
+        padding: 32px 24px;
+        font-family: Roboto, 'Helvetica Neue', Arial, sans-serif;
+        background: #f4f5f8;
+        color: #222428;
+        text-align: center;
+      }
+      .card {
+        max-width: 420px;
+        margin: 0 auto;
+        padding: 28px 22px;
+        background: #ffffff;
+        border-radius: 12px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+      }
+      h1 {
+        font-size: 22px;
+        margin: 12px 0;
+      }
+      p {
+        font-size: 16px;
+        line-height: 1.5;
+        color: #4d4d4d;
+      }
+      .version {
+        font-size: 14px;
+        color: #92949c;
+      }
+      ol {
+        text-align: left;
+        font-size: 15px;
+        line-height: 1.6;
+        padding-left: 22px;
+      }
+      a.button {
+        display: block;
+        margin-top: 20px;
+        padding: 14px;
+        border-radius: 8px;
+        background: #3880ff;
+        color: #ffffff;
+        font-weight: bold;
+        text-decoration: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card" data-testid="webview-unsupported">
+      <div style="font-size: 48px" aria-hidden="true">⚠️</div>
+      <h1>Actualiza Android System WebView</h1>
+      <p>
+        To-Do IPSS necesita una versión más reciente del componente
+        <strong>Android System WebView</strong> para funcionar correctamente.
+      </p>
+      <p class="version">
+        Versión detectada: <span data-testid="webview-version">desconocida</span> ·
+        Mínima requerida: <span data-testid="webview-required">89</span>
+      </p>
+      <ol>
+        <li>Abre Google Play Store.</li>
+        <li>Busca <strong>Android System WebView</strong>.</li>
+        <li>Toca <strong>Actualizar</strong> y vuelve a abrir la app.</li>
+      </ol>
+      <a
+        class="button"
+        data-testid="webview-update-link"
+        href="https://play.google.com/store/apps/details?id=com.google.android.webview"
+        >Abrir en Play Store</a
+      >
+    </div>
+    <script>
+      (function () {
+        var match = /Chrome\/(\d+)/.exec(navigator.userAgent);
+        if (match) {
+          document.querySelector('[data-testid="webview-version"]').textContent = match[1];
+        }
+      })();
+    </script>
+  </body>
+</html>

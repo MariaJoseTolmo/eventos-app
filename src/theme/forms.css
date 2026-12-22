@@ -1,0 +1,52 @@
+.form-page {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.form-field {
+  margin-bottom: 16px;
+}
+
+/* Darker red than --ion-color-danger to keep text contrast above 4.5:1 on light backgrounds. */
+.form-error {
+  margin: 4px 0 0;
+  font-size: 0.875rem;
+  color: #b00020;
+}
+
+@media (prefers-color-scheme: dark) {
+  .form-error {
+    color: #ff8a9b;
+  }
+}
+
+.form-success {
+  margin: 8px 0;
+  font-size: 0.9rem;
+  color: #1b6e2d;
+}
+
+@media (prefers-color-scheme: dark) {
+  .form-success {
+    color: #7fdc91;
+  }
+}
+
+.form-links {
+  margin-top: 16px;
+  text-align: center;
+}
+
+.centered-status {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  gap: 16px;
+}
+
+.button-spinner {
+  margin-right: 8px;
+}
