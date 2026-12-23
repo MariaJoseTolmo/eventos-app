@@ -1,0 +1,15 @@
+=== Pixel_7_API_34 ===
+Pixel_7_API_34 | Android 14 (API 34) | WebView com.google.android.webview, 113.0.5672.136 | 50 passed | 0 failed | 4 skipped | 587s | ANR 0 | PASS
+=== Pixel_10_Pro ===
+Pixel_10_Pro | Android 17 (API 37) | WebView com.google.android.webview, 159.0.8154.107 | 50 passed | 0 failed | 4 skipped | 675s | ANR 0 | PASS
+=== Pixel_3a_API_29 ===
+Pixel_3a_API_29 | Android 10 (API 29) | WebView com.google.android.webview, 74.0.3729.185 | 5 passed | 0 failed | 49 skipped | 51s | ANR 0 | PASS
+=== Medium_Phone_API_37.0 ===
+Medium_Phone_API_37.0 | Android 17 (API 37) | WebView com.google.android.webview, 145.0.7632.218 | 50 passed | 0 failed | 4 skipped | 506s | ANR 0 | PASS
+
+Summary written to /Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/reports/summary.txt
+# 2026-12-23 08:57:32 gpu=host
+Pixel_7_API_34 | Android 14 (API 34) | WebView com.google.android.webview, 113.0.5672.136 | 50 passed | 0 failed | 4 skipped | 587s | ANR 0 | PASS
+Pixel_10_Pro | Android 17 (API 37) | WebView com.google.android.webview, 159.0.8154.107 | 50 passed | 0 failed | 4 skipped | 675s | ANR 0 | PASS
+Pixel_3a_API_29 | Android 10 (API 29) | WebView com.google.android.webview, 74.0.3729.185 | 5 passed | 0 failed | 49 skipped | 51s | ANR 0 | PASS
+Medium_Phone_API_37.0 | Android 17 (API 37) | WebView com.google.android.webview, 145.0.7632.218 | 50 passed | 0 failed | 4 skipped | 506s | ANR 0 | PASS

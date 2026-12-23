@@ -11,7 +11,7 @@ Todo se ejecuta desde la raíz con comandos de una línea; los resultados quedan
 | Compilación | `npm run build` | `tsc` y Vite | sin errores |
 | Todo lo anterior | `npm run test:all` | lint, cobertura, seguridad y build en orden | 27 s, verde |
 | Accesibilidad (navegador real) | `npm run audit:a11y` | axe-core en las 7 pantallas, modo claro y oscuro | 0 violaciones en ambos |
-| E2E en emuladores | `npm run test:matrix` | 5 specs de funcionalidad + 1 de simulación de dispositivo en cada AVD | ver `docs/matriz-compatibilidad.md` |
+| E2E en emuladores | `npm run test:matrix` | 5 specs de funcionalidad + 1 de simulación de dispositivo en cada AVD | Ejecución final (run6, 2026-12-23): Pixel 7 50/0/4, Pixel 10 Pro 50/0/4, Medium Phone API 37 50/0/4, Pixel 3a 5/0/49 (WebView 74); 0 ANR. Detalle en `docs/matriz-compatibilidad.md`; evidencia en `docs/evidencias/matrix/run6-final/` (run5 queda como historial) |
 
 ## Cobertura de las pruebas unitarias
 

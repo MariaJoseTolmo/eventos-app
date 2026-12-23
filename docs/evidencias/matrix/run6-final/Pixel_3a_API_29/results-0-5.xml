@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="3" failures="0" errors="0" skipped="2">
+  <testsuite name="Smoke app launch" timestamp="2026-12-23T09:21:38" time="1.338" tests="3" failures="0" errors="0" skipped="2">
+    <properties>
+      <property name="specId" value="0"/>
+      <property name="suiteName" value="Smoke: app launch"/>
+      <property name="capabilities" value="android.emulator-5554"/>
+      <property name="file" value="file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/smoke.e2e.ts"/>
+    </properties>
+    <testcase classname="android.emulator-5554.Smoke:_app_launch" name="exposes a debuggable WebView context" time="0.989">
+      <system-out><![CDATA[
+COMMAND: GET /session/88562774-59d5-4487-8897-aae1efd7d189/contexts - {}
+RESULT: {}
+COMMAND: POST /session/88562774-59d5-4487-8897-aae1efd7d189/context - {"name":"WEBVIEW_cl.ipss.eventos"}
+RESULT: {"name":"WEBVIEW_cl.ipss.eventos"}
+COMMAND: GET /session/88562774-59d5-4487-8897-aae1efd7d189/context - {}
+RESULT: {}
+COMMAND: GET /session/88562774-59d5-4487-8897-aae1efd7d189/contexts - {}
+RESULT: {}
+COMMAND: POST /session/88562774-59d5-4487-8897-aae1efd7d189/context - {"name":"WEBVIEW_cl.ipss.eventos"}
+RESULT: {"name":"WEBVIEW_cl.ipss.eventos"}
+]]></system-out>
+    </testcase>
+    <testcase classname="android.emulator-5554.Smoke:_app_launch" name="renders the Ionic app shell" time="0">
+      <skipped/>
+      <system-out><![CDATA[
+COMMAND: GET /session/88562774-59d5-4487-8897-aae1efd7d189/contexts - {}
+RESULT: {}
+COMMAND: POST /session/88562774-59d5-4487-8897-aae1efd7d189/context - {"name":"WEBVIEW_cl.ipss.eventos"}
+RESULT: {"name":"WEBVIEW_cl.ipss.eventos"}
+COMMAND: POST /session/88562774-59d5-4487-8897-aae1efd7d189/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: GET /session/88562774-59d5-4487-8897-aae1efd7d189/contexts - {}
+RESULT: {}
+COMMAND: POST /session/88562774-59d5-4487-8897-aae1efd7d189/context - {"name":"WEBVIEW_cl.ipss.eventos"}
+RESULT: {"name":"WEBVIEW_cl.ipss.eventos"}
+]]></system-out>
+    </testcase>
+    <testcase classname="android.emulator-5554.Smoke:_app_launch" name="renders the Ionic app shell" time="0">
+      <skipped/>
+      <system-out><![CDATA[
+COMMAND: DELETE /session/88562774-59d5-4487-8897-aae1efd7d189 - {}
+RESULT: {}
+]]></system-out>
+    </testcase>
+  </testsuite>
+</testsuites>
