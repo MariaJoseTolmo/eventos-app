@@ -26,18 +26,26 @@ jobs:
           name: coverage
           path: coverage/
 
-  # Needs repository secrets VITE_SUPABASE_URL and VITE_SUPABASE_PUBLISHABLE_KEY.
+  # Runs against the real Supabase project only when the repository secrets
+  # VITE_SUPABASE_URL and VITE_SUPABASE_PUBLISHABLE_KEY are configured; otherwise it is skipped.
   security:
     runs-on: ubuntu-latest
     if: github.event_name == 'push'
+    env:
+      VITE_SUPABASE_URL: ${{ secrets.VITE_SUPABASE_URL }}
+      VITE_SUPABASE_PUBLISHABLE_KEY: ${{ secrets.VITE_SUPABASE_PUBLISHABLE_KEY }}
     steps:
+      - name: Skip when Supabase secrets are missing
+        if: env.VITE_SUPABASE_URL == '' || env.VITE_SUPABASE_PUBLISHABLE_KEY == ''
+        run: echo "::notice::Supabase secrets not configured; security tests skipped."
       - uses: actions/checkout@v4
+        if: env.VITE_SUPABASE_URL != '' && env.VITE_SUPABASE_PUBLISHABLE_KEY != ''
       - uses: actions/setup-node@v4
+        if: env.VITE_SUPABASE_URL != '' && env.VITE_SUPABASE_PUBLISHABLE_KEY != ''
         with:
           node-version: 24
           cache: npm
       - run: npm ci
+        if: env.VITE_SUPABASE_URL != '' && env.VITE_SUPABASE_PUBLISHABLE_KEY != ''
       - run: npm run test:security
-        env:
-          VITE_SUPABASE_URL: ${{ secrets.VITE_SUPABASE_URL }}
-          VITE_SUPABASE_PUBLISHABLE_KEY: ${{ secrets.VITE_SUPABASE_PUBLISHABLE_KEY }}
+        if: env.VITE_SUPABASE_URL != '' && env.VITE_SUPABASE_PUBLISHABLE_KEY != ''
