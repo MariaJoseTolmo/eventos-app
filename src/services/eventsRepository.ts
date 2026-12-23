@@ -4,13 +4,18 @@ import { newId } from '../utils/uuid';
 import * as api from './eventsApi';
 import { EventsApiError } from './eventsApi';
 import {
+  addFailedOperations,
+  clearFailedOperations,
+  clearUserDataOnSignOut,
   enqueueOperation,
   getCachedEvents,
+  getFailedOperations,
   getPendingOperations,
   removeCachedEvent,
   saveCachedEvents,
   savePendingOperations,
   upsertCachedEvent,
+  type FailedOperation,
   type PendingOperation,
 } from './localCache';
 import { isOnline } from './networkService';
@@ -26,7 +31,10 @@ import { isOnline } from './networkService';
  *  - Offline (or the request fails at network level): apply the change to the cache and enqueue it,
  *    so the UI keeps working. Offline-created events get their final UUID on the client.
  *  - syncPending() replays the queue in order when connectivity returns. Operations that fail are
- *    kept (never dropped) and retried on the next sync.
+ *    kept and retried on the next sync, up to MAX_SYNC_ATTEMPTS rejections by the server (RLS, 400,
+ *    401...). After that the operation is "dead-lettered": moved to a failed-operations store so it
+ *    stops blocking every later write, the event is refreshed from the server and the UI tells the
+ *    user. Network failures never count as attempts.
  *  - Conflict policy: LAST WRITE WINS. A queued update overwrites whatever the server has, with no
  *    version check. Acceptable for a single-user, per-user-owned dataset (RLS), where the only
  *    concurrent writer is the same user on another device.
@@ -51,6 +59,9 @@ export interface SyncResult {
   failed: number;
   remaining: number;
 }
+
+/** Server rejections tolerated for one operation before it is moved to the failed store. */
+export const MAX_SYNC_ATTEMPTS = 3;
 
 let chain: Promise<unknown> = Promise.resolve();
 
@@ -108,11 +119,45 @@ async function runOperation(op: PendingOperation): Promise<void> {
   }
 }
 
+const titleOf = (op: PendingOperation, cached: EventItem[]): string =>
+  op.type === 'delete' ? (cached.find((e) => e.id === op.eventId)?.title ?? 'evento') : op.payload.title;
+
+/**
+ * Moves operations the server will not accept out of the queue and puts the cache back in line
+ * with the server: refreshed from it when reachable, otherwise just dropping the optimistic copy
+ * of an event that was never created.
+ */
+async function deadLetter(userId: string, dead: PendingOperation[]): Promise<void> {
+  const cached = await getCachedEvents(userId);
+  const failedAt = new Date().toISOString();
+  await addFailedOperations(
+    userId,
+    dead.map((op): FailedOperation => ({
+      ...op,
+      title: titleOf(op, cached),
+      failedAt,
+      reason: op.lastError ?? 'Error desconocido',
+    })),
+  );
+  try {
+    const remote = await api.listEvents();
+    await saveCachedEvents(userId, applyQueue(remote, await getPendingOperations(userId), userId));
+  } catch {
+    const neverCreated = new Set(dead.filter((op) => op.type === 'create').map((op) => op.eventId));
+    await saveCachedEvents(
+      userId,
+      cached.filter((e) => !neverCreated.has(e.id)),
+    );
+  }
+}
+
 async function syncUnlocked(userId: string): Promise<SyncResult> {
   const queue = await getPendingOperations(userId);
   if (queue.length === 0) return { synced: 0, failed: 0, remaining: 0 };
 
   const remaining: PendingOperation[] = [];
+  const dead: PendingOperation[] = [];
+  const deadEvents = new Set<string>();
   const blockedEvents = new Set<string>();
   let synced = 0;
   let failed = 0;
@@ -122,6 +167,12 @@ async function syncUnlocked(userId: string): Promise<SyncResult> {
     const op = queue[i];
     // After a network failure everything else would fail too; after a server rejection, later
     // operations on the same event depend on the failed one and must keep their order.
+    // Operations queued behind a dead-lettered one depend on it: they fail with it.
+    if (deadEvents.has(op.eventId)) {
+      dead.push(op);
+      await savePendingOperations(userId, [...remaining, ...queue.slice(i + 1)]);
+      continue;
+    }
     if (offline || blockedEvents.has(op.eventId)) {
       remaining.push(op);
       continue;
@@ -135,13 +186,20 @@ async function syncUnlocked(userId: string): Promise<SyncResult> {
         remaining.push(op);
       } else {
         failed++;
-        blockedEvents.add(op.eventId);
-        remaining.push({ ...op, attempts: op.attempts + 1, lastError: errorMessage(error) });
+        const next = { ...op, attempts: op.attempts + 1, lastError: errorMessage(error) };
+        if (next.attempts >= MAX_SYNC_ATTEMPTS) {
+          dead.push(next);
+          deadEvents.add(op.eventId);
+        } else {
+          blockedEvents.add(op.eventId);
+          remaining.push(next);
+        }
       }
     }
     // Persist progress after every operation so a crash cannot resend what already succeeded.
     await savePendingOperations(userId, [...remaining, ...queue.slice(i + 1)]);
   }
+  if (dead.length > 0) await deadLetter(userId, dead);
   return { synced, failed, remaining: remaining.length };
 }
 
@@ -190,6 +248,15 @@ export function listEvents(userId: string): Promise<LocalSnapshot & { fromCache:
     const [events, queue] = await Promise.all([getCachedEvents(userId), getPendingOperations(userId)]);
     return { events, pendingCount: queue.length, fromCache: true };
   });
+}
+
+/** Operations the server rejected for good; the UI shows them until the user dismisses them. */
+export function readFailed(userId: string): Promise<FailedOperation[]> {
+  return exclusive(() => getFailedOperations(userId));
+}
+
+export function dismissFailed(userId: string): Promise<void> {
+  return exclusive(() => clearFailedOperations(userId));
 }
 
 export function createEvent(userId: string, input: EventInput, id: string = newId()): Promise<MutationResult> {
@@ -256,4 +323,12 @@ export function syncPending(userId: string): Promise<SyncResult> {
     }
     return syncUnlocked(userId);
   });
+}
+
+/**
+ * Sign-out cleanup of the device copy (see clearUserDataOnSignOut). Runs inside the mutex so it
+ * cannot interleave with a sync that is rewriting the queue.
+ */
+export function discardLocalData(userId: string): Promise<boolean> {
+  return exclusive(() => clearUserDataOnSignOut(userId));
 }

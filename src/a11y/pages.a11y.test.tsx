@@ -55,6 +55,8 @@ const eventsState = (events: EventItem[]): ReturnType<typeof useEvents> => ({
   error: null,
   isOnline: true,
   pendingCount: 0,
+  syncFailures: [],
+  dismissSyncFailures: jest.fn(async () => undefined),
   refresh: jest.fn(async () => undefined),
   create: jest.fn(),
   update: jest.fn(),

@@ -75,6 +75,20 @@ create table if not exists public.events (
 create index if not exists events_user_id_starts_at_idx
   on public.events (user_id, starts_at);
 
+-- An event cannot end before it starts. Idempotent (ADD CONSTRAINT has no IF NOT EXISTS).
+-- NOT VALID: enforced for every new or updated row without failing on rows that already exist.
+do $$
+begin
+  if not exists (
+    select 1 from pg_constraint
+    where conname = 'events_ends_after_starts' and conrelid = 'public.events'::regclass
+  ) then
+    alter table public.events
+      add constraint events_ends_after_starts
+      check (ends_at is null or ends_at >= starts_at) not valid;
+  end if;
+end $$;
+
 -- Keep updated_at fresh on every update.
 create or replace function public.set_updated_at()
 returns trigger

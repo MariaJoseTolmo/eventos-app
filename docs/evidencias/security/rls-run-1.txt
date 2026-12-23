@@ -1,0 +1,37 @@
+
+> eventos-app@0.0.1 test:security
+> jest -c jest.security.config.cjs
+
+PASS test/security/rls.security.test.ts (14.054 s)
+  Row Level Security: events
+    ✓ the owner can read their own event (control) (260 ms)
+    ✓ user B cannot read user A's event by id (196 ms)
+    ✓ user B's full listing never contains user A rows (190 ms)
+    ✓ user B cannot update user A's event (0 rows affected, title unchanged) (392 ms)
+    ✓ user B cannot delete user A's event (451 ms)
+    ✓ user B cannot insert an event owned by user A (policy violation) (180 ms)
+    ✓ user B cannot hand over their event to user A by changing user_id (463 ms)
+    ✓ the anonymous key cannot read events (195 ms)
+    ✓ the anonymous key cannot insert events (210 ms)
+  Row Level Security: profiles
+    ✓ each user sees only their own profile (321 ms)
+    ✓ user B cannot read user A's profile by id (186 ms)
+    ✓ user B cannot update user A's profile (411 ms)
+    ✓ user B cannot delete user A's profile (630 ms)
+    ✓ the anonymous key cannot read profiles (181 ms)
+  Storage policies: event-images bucket
+    ✓ the owner can create a signed URL for their image (control) (192 ms)
+    ✓ user B cannot sign or download user A's image (875 ms)
+    ✓ user B cannot list user A's folder (215 ms)
+    ✓ user B cannot upload into user A's folder (861 ms)
+    ✓ user B cannot overwrite or delete user A's image (1382 ms)
+    ✓ the anonymous key cannot read or list the bucket, and the bucket is not public (1004 ms)
+  Session handling
+    ✓ a tampered access token is rejected (172 ms)
+    ✓ a wrong password does not authenticate and gives a generic error (467 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       22 passed, 22 total
+Snapshots:   0 total
+Time:        14.303 s
+Ran all test suites.

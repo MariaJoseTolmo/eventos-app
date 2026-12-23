@@ -3,6 +3,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useAuth } from '../hooks/useAuth';
 import { useNetworkStatus } from '../hooks/useNetworkStatus';
 import * as repository from '../services/eventsRepository';
+import type { FailedOperation } from '../services/localCache';
 import { cancelReminder } from '../services/reminderService';
 import { applyEventInput, toOptimisticEvent, type EventInput, type EventItem } from '../types/event';
 import { newId } from '../utils/uuid';
@@ -24,6 +25,7 @@ export const EventsProvider: React.FC<{ children: React.ReactNode }> = ({ childr
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [pendingCount, setPendingCount] = useState(0);
+  const [syncFailures, setSyncFailures] = useState<FailedOperation[]>([]);
   const mounted = useRef(true);
 
   useEffect(() => {
@@ -40,6 +42,7 @@ export const EventsProvider: React.FC<{ children: React.ReactNode }> = ({ childr
       if (!mounted.current) return;
       setEvents(snapshot.events);
       setPendingCount(snapshot.pendingCount);
+      setSyncFailures(await repository.readFailed(userId));
       setError(null);
     } catch (e) {
       if (mounted.current) setError(toMessage(e, 'No se pudieron cargar los eventos.'));
@@ -78,6 +81,13 @@ export const EventsProvider: React.FC<{ children: React.ReactNode }> = ({ childr
     if (!mounted.current) return;
     setEvents(snapshot.events);
     setPendingCount(snapshot.pendingCount);
+    setSyncFailures(await repository.readFailed(userId));
+  }, [userId]);
+
+  const dismissSyncFailures = useCallback(async () => {
+    if (!userId) return;
+    await repository.dismissFailed(userId);
+    if (mounted.current) setSyncFailures([]);
   }, [userId]);
 
   const create = useCallback(
@@ -129,8 +139,32 @@ export const EventsProvider: React.FC<{ children: React.ReactNode }> = ({ childr
   );
 
   const value = useMemo<EventsContextValue>(
-    () => ({ events, loading, error, isOnline, pendingCount, refresh, create, update, remove }),
-    [events, loading, error, isOnline, pendingCount, refresh, create, update, remove],
+    () => ({
+      events,
+      loading,
+      error,
+      isOnline,
+      pendingCount,
+      syncFailures,
+      dismissSyncFailures,
+      refresh,
+      create,
+      update,
+      remove,
+    }),
+    [
+      events,
+      loading,
+      error,
+      isOnline,
+      pendingCount,
+      syncFailures,
+      dismissSyncFailures,
+      refresh,
+      create,
+      update,
+      remove,
+    ],
   );
 
   return <EventsContext.Provider value={value}>{children}</EventsContext.Provider>;

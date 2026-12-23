@@ -23,6 +23,15 @@ export type PendingOperation =
 
 const eventsKey = (userId: string) => `events:cache:${userId}`;
 const queueKey = (userId: string) => `events:queue:${userId}`;
+const failedKey = (userId: string) => `events:failed:${userId}`;
+
+/** An operation the server kept rejecting: moved out of the queue so it stops blocking later writes. */
+export type FailedOperation = PendingOperation & {
+  /** Title of the affected event, for the message shown to the user. */
+  title: string;
+  failedAt: string;
+  reason: string;
+};
 
 async function readJson<T>(key: string, fallback: T): Promise<T> {
   const { value } = await Preferences.get({ key });
@@ -64,6 +73,15 @@ export const getPendingOperations = (userId: string): Promise<PendingOperation[]
 
 export const savePendingOperations = (userId: string, operations: PendingOperation[]): Promise<void> =>
   writeJson(queueKey(userId), operations);
+
+export const getFailedOperations = (userId: string): Promise<FailedOperation[]> => readJson(failedKey(userId), []);
+
+export async function addFailedOperations(userId: string, operations: FailedOperation[]): Promise<void> {
+  if (operations.length === 0) return;
+  await writeJson(failedKey(userId), [...(await getFailedOperations(userId)), ...operations]);
+}
+
+export const clearFailedOperations = (userId: string): Promise<void> => Preferences.remove({ key: failedKey(userId) });
 
 /**
  * Adds an operation to a queue, coalescing it with what is already pending for the same event
@@ -107,4 +125,23 @@ export async function enqueueOperation(userId: string, operation: PendingOperati
 export async function clearUserData(userId: string): Promise<void> {
   await Preferences.remove({ key: eventsKey(userId) });
   await Preferences.remove({ key: queueKey(userId) });
+  await Preferences.remove({ key: failedKey(userId) });
+}
+
+/**
+ * Sign-out cleanup of the device copy. Unsynced operations are the only thing that cannot be
+ * rebuilt from the server, so when there are any the queue is kept (it is per user and is sent the
+ * next time the same account signs in); the cached events and the failure notices are dropped
+ * either way. With nothing pending everything is wiped.
+ * Returns true when the queue was kept.
+ */
+export async function clearUserDataOnSignOut(userId: string): Promise<boolean> {
+  const queue = await getPendingOperations(userId);
+  if (queue.length === 0) {
+    await clearUserData(userId);
+    return false;
+  }
+  await Preferences.remove({ key: eventsKey(userId) });
+  await Preferences.remove({ key: failedKey(userId) });
+  return true;
 }

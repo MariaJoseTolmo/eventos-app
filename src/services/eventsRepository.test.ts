@@ -281,3 +281,112 @@ describe('applyQueue', () => {
 });
 
 afterAll(() => rawPreferences().clear());
+
+describe('poison operations (BUG-030)', () => {
+  const queuePoison = async () => {
+    mockIsOnline.mockResolvedValue(false);
+    await repository.createEvent(USER, input('Poison'), 'bad');
+    mockIsOnline.mockResolvedValue(true);
+    mockApi.createEvent.mockImplementation(async (id, v) => {
+      if (id === 'bad') throw serverError();
+      return item(id, v.title);
+    });
+  };
+
+  it('a rejected operation does not block later writes forever: they go direct again', async () => {
+    await queuePoison();
+    for (let i = 0; i < 3; i++) await repository.syncPending(USER);
+
+    const result = await repository.createEvent(USER, input('After'), 'good');
+    expect(result.queued).toBe(false);
+    expect(await getPendingOperations(USER)).toEqual([]);
+  });
+
+  it('keeps the operation queued below the cap and dead-letters it at MAX_SYNC_ATTEMPTS', async () => {
+    await queuePoison();
+    for (let i = 0; i < repository.MAX_SYNC_ATTEMPTS - 1; i++) await repository.syncPending(USER);
+    expect(await getPendingOperations(USER)).toMatchObject([
+      { eventId: 'bad', attempts: repository.MAX_SYNC_ATTEMPTS - 1 },
+    ]);
+    expect(await repository.readFailed(USER)).toEqual([]);
+
+    await repository.syncPending(USER);
+    expect(await getPendingOperations(USER)).toEqual([]);
+    expect(await repository.readFailed(USER)).toMatchObject([
+      {
+        eventId: 'bad',
+        title: 'Poison',
+        reason: 'No se pudo crear el evento.',
+        attempts: repository.MAX_SYNC_ATTEMPTS,
+      },
+    ]);
+  });
+
+  it('removes the optimistic copy of a rejected create and refreshes from the server', async () => {
+    await queuePoison();
+    mockApi.listEvents.mockResolvedValue([item('server')]);
+    for (let i = 0; i < repository.MAX_SYNC_ATTEMPTS; i++) await repository.syncPending(USER);
+    expect((await getCachedEvents(USER)).map((e) => e.id)).toEqual(['server']);
+  });
+
+  it('drops the optimistic copy even when the refresh itself fails', async () => {
+    await queuePoison();
+    mockApi.listEvents.mockRejectedValue(networkError());
+    for (let i = 0; i < repository.MAX_SYNC_ATTEMPTS; i++) await repository.syncPending(USER);
+    expect(await getCachedEvents(USER)).toEqual([]);
+  });
+
+  it('restores the server version of a rejected update', async () => {
+    await saveCachedEvents(USER, [item('a', 'Server title')]);
+    mockIsOnline.mockResolvedValue(false);
+    await repository.updateEvent(USER, 'a', input('Rejected edit'));
+    mockIsOnline.mockResolvedValue(true);
+    mockApi.updateEvent.mockRejectedValue(serverError());
+    mockApi.listEvents.mockResolvedValue([item('a', 'Server title')]);
+    for (let i = 0; i < repository.MAX_SYNC_ATTEMPTS; i++) await repository.syncPending(USER);
+    expect((await getCachedEvents(USER)).map((e) => e.title)).toEqual(['Server title']);
+    expect(await repository.readFailed(USER)).toMatchObject([{ type: 'update', title: 'Rejected edit' }]);
+  });
+
+  it('network failures never count as attempts', async () => {
+    await queuePoison();
+    mockApi.createEvent.mockRejectedValue(networkError());
+    for (let i = 0; i < 6; i++) await repository.syncPending(USER);
+    expect(await getPendingOperations(USER)).toMatchObject([{ eventId: 'bad', attempts: 0 }]);
+    expect(await repository.readFailed(USER)).toEqual([]);
+  });
+
+  it('does not touch operations of other events when one is dead-lettered', async () => {
+    await queuePoison();
+    mockIsOnline.mockResolvedValue(false);
+    await repository.createEvent(USER, input('Fine'), 'good');
+    mockIsOnline.mockResolvedValue(true);
+    for (let i = 0; i < repository.MAX_SYNC_ATTEMPTS; i++) await repository.syncPending(USER);
+    expect(mockApi.createEvent).toHaveBeenCalledWith('good', input('Fine'));
+    expect((await repository.readFailed(USER)).map((o) => o.eventId)).toEqual(['bad']);
+    expect(await getPendingOperations(USER)).toEqual([]);
+  });
+
+  it('dismissFailed clears the notices', async () => {
+    await queuePoison();
+    for (let i = 0; i < repository.MAX_SYNC_ATTEMPTS; i++) await repository.syncPending(USER);
+    await repository.dismissFailed(USER);
+    expect(await repository.readFailed(USER)).toEqual([]);
+  });
+});
+
+describe('discardLocalData (sign-out)', () => {
+  it('clears the cache when nothing is pending', async () => {
+    await saveCachedEvents(USER, [item('a')]);
+    expect(await repository.discardLocalData(USER)).toBe(false);
+    expect(await getCachedEvents(USER)).toEqual([]);
+  });
+
+  it('keeps unsynced operations', async () => {
+    mockIsOnline.mockResolvedValue(false);
+    await repository.createEvent(USER, input('Offline'), 'c1');
+    expect(await repository.discardLocalData(USER)).toBe(true);
+    expect((await getPendingOperations(USER)).map((o) => o.eventId)).toEqual(['c1']);
+    expect(await getCachedEvents(USER)).toEqual([]);
+  });
+});

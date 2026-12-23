@@ -1,8 +1,19 @@
-import { IonButton, IonContent, IonHeader, IonPage, IonSpinner, IonTitle, IonToggle, IonToolbar } from '@ionic/react';
+import {
+  IonAlert,
+  IonButton,
+  IonContent,
+  IonHeader,
+  IonPage,
+  IonSpinner,
+  IonTitle,
+  IonToggle,
+  IonToolbar,
+} from '@ionic/react';
 import { useEffect, useRef, useState } from 'react';
 
 import FormField from '../components/FormField';
 import { useAuth } from '../hooks/useAuth';
+import { readLocal } from '../services/eventsRepository';
 import { getProfile, updateProfile } from '../services/profileService';
 import { cacheReminderSettings } from '../services/reminderService';
 import { validateDisplayName, validateReminderMinutes } from '../utils/validators';
@@ -22,6 +33,7 @@ const ProfilePage: React.FC = () => {
   const [saved, setSaved] = useState(false);
   const [loading, setLoading] = useState(true);
   const [saving, setSaving] = useState(false);
+  const [pendingOnLogout, setPendingOnLogout] = useState(0);
   const nameRef = useRef<HTMLIonInputElement>(null);
   const minutesRef = useRef<HTMLIonInputElement>(null);
 
@@ -79,12 +91,23 @@ const ProfilePage: React.FC = () => {
     }
   };
 
-  const handleLogout = async () => {
+  const doSignOut = async () => {
     try {
       await signOut();
     } catch (error) {
       setSaveError(error instanceof Error ? error.message : 'No se pudo cerrar la sesión.');
     }
+  };
+
+  // Unsynced changes are the only data that cannot be rebuilt from the server: warn before leaving.
+  const handleLogout = async () => {
+    const pending = userId
+      ? await readLocal(userId)
+          .then((s) => s.pendingCount)
+          .catch(() => 0)
+      : 0;
+    if (pending > 0) setPendingOnLogout(pending);
+    else await doSignOut();
   };
 
   return (
@@ -169,6 +192,31 @@ const ProfilePage: React.FC = () => {
             </IonButton>
           </form>
         )}
+        <IonAlert
+          id="logout-confirm"
+          data-testid="logout-confirm"
+          isOpen={pendingOnLogout > 0}
+          header="Cerrar sesión"
+          message={`Tienes ${pendingOnLogout} ${pendingOnLogout === 1 ? 'cambio sin sincronizar' : 'cambios sin sincronizar'}; si cierras sesión no se enviarán hasta que vuelvas a entrar con esta cuenta en este dispositivo.`}
+          onDidDismiss={() => setPendingOnLogout(0)}
+          buttons={[
+            {
+              text: 'Cancelar',
+              role: 'cancel',
+              id: 'logout-cancel',
+              htmlAttributes: { 'data-testid': 'logout-cancel' },
+            },
+            {
+              text: 'Cerrar sesión',
+              role: 'destructive',
+              id: 'logout-confirm-button',
+              htmlAttributes: { 'data-testid': 'logout-confirm-button' },
+              handler: () => {
+                void doSignOut();
+              },
+            },
+          ]}
+        />
       </IonContent>
     </IonPage>
   );

@@ -1,5 +1,6 @@
 import {
   IonBadge,
+  IonButton,
   IonContent,
   IonFab,
   IonFabButton,
@@ -62,7 +63,16 @@ const EventRow: React.FC<{ event: EventItem; past: boolean; onOpen: (id: string)
 };
 
 const EventsPage: React.FC = () => {
-  const { events, loading, error, isOnline, pendingCount, refresh } = useEvents();
+  const {
+    events,
+    loading,
+    error,
+    isOnline,
+    pendingCount,
+    syncFailures = [],
+    dismissSyncFailures,
+    refresh,
+  } = useEvents();
   const navigate = useNavigate();
 
   const { upcoming, past } = useMemo(() => partitionEvents(events), [events]);
@@ -98,6 +108,22 @@ const EventsPage: React.FC = () => {
                 ? '1 cambio pendiente de sincronizar'
                 : `${pendingCount} cambios pendientes de sincronizar`}
             </IonBadge>
+          )}
+          {syncFailures.length > 0 && (
+            <div className="form-error ion-padding-horizontal" id="events-sync-error" data-testid="events-sync-error">
+              {syncFailures.map((failure) => (
+                <p key={failure.opId}>{`No se pudo sincronizar '${failure.title}': ${failure.reason}`}</p>
+              ))}
+              <IonButton
+                id="events-sync-error-dismiss"
+                data-testid="events-sync-error-dismiss"
+                size="small"
+                fill="outline"
+                onClick={() => void dismissSyncFailures?.()}
+              >
+                Descartar
+              </IonButton>
+            </div>
           )}
         </div>
 

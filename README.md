@@ -27,7 +27,7 @@ Requisitos: Node 24, JDK 21 (Gradle), Android Studio con el SDK y los AVD, y una
 
 1. `npm ci`
 2. Copiar `.env.example` a `.env` y completar `VITE_SUPABASE_URL` y `VITE_SUPABASE_PUBLISHABLE_KEY` (nunca se versiona).
-3. En el editor SQL de Supabase, ejecutar `supabase/schema.sql` (tablas, políticas RLS y bucket privado `event-images`). Se puede volver a ejecutar sin riesgo.
+3. En el editor SQL de Supabase, ejecutar `supabase/schema.sql` (tablas, políticas RLS y bucket privado `event-images`). Se puede volver a ejecutar sin riesgo. **`schema.sql` se actualizó** (restricción `events_ends_after_starts`: `ends_at` no puede ser anterior a `starts_at`); hay que volver a ejecutarlo en Supabase para que la base la aplique.
 4. En Supabase, desactivar la confirmación de correo (Authentication, Providers, Email): las pruebas registran usuarios nuevos.
 5. Para las pruebas E2E: `npm --prefix e2e ci` y, si se quiere, copiar `e2e/.env.example` a `e2e/.env`.
 
@@ -67,6 +67,7 @@ Mediciones de rendimiento sobre el dispositivo (con el emulador y la app debug a
 | [`docs/bitacora-depuracion.md`](docs/bitacora-depuracion.md) | Errores y problemas de rendimiento reales: síntoma, herramienta, causa, solución y evidencia |
 | [`docs/auditoria-accesibilidad.md`](docs/auditoria-accesibilidad.md) | Auditoría WCAG: herramientas, hallazgos, correcciones y puntajes |
 | [`docs/pruebas-seguridad.md`](docs/pruebas-seguridad.md) | RLS y Storage entre usuarios, `npm audit`, secretos, revisión de Android |
+| [`docs/pruebas-usabilidad.md`](docs/pruebas-usabilidad.md) | Protocolo de prueba de usabilidad (5 tareas, métricas) y tabla de resultados para completar con participantes reales |
 | [`docs/resumen-pruebas.md`](docs/resumen-pruebas.md) | Conteos y cobertura de todas las suites |
 | `docs/evidencias/` | Logs, capturas, JUnit y reportes de Lighthouse citados por los documentos |
 

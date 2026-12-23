@@ -5,6 +5,7 @@ import { resetPreferences } from '../../test/memoryPreferences';
 
 import { getProfile } from './profileService';
 import {
+  cancelAllReminders,
   cancelReminder,
   computeReminderTime,
   describeOutcome,
@@ -27,12 +28,19 @@ jest.mock('@capacitor/local-notifications', () => ({
     checkExactNotificationSetting: jest.fn(),
     schedule: jest.fn(),
     cancel: jest.fn(),
+    getPending: jest.fn(),
   },
 }));
 jest.mock('./profileService', () => ({ getProfile: jest.fn() }));
 
 const ln = LocalNotifications as unknown as Record<
-  'checkPermissions' | 'requestPermissions' | 'createChannel' | 'schedule' | 'cancel' | 'checkExactNotificationSetting',
+  | 'checkPermissions'
+  | 'requestPermissions'
+  | 'createChannel'
+  | 'schedule'
+  | 'cancel'
+  | 'getPending'
+  | 'checkExactNotificationSetting',
   jest.Mock
 >;
 const profileMock = getProfile as jest.Mock;
@@ -263,5 +271,24 @@ describe('describeOutcome / eventIdFromNotification', () => {
     expect(eventIdFromNotification({ eventId: 42 })).toBeNull();
     expect(eventIdFromNotification(undefined)).toBeNull();
     expect(eventIdFromNotification('x')).toBeNull();
+  });
+});
+
+describe('cancelAllReminders (sign-out, BUG-031)', () => {
+  it('cancels every pending notification', async () => {
+    ln.getPending.mockResolvedValue({ notifications: [{ id: 11 }, { id: 22 }] });
+    await cancelAllReminders();
+    expect(ln.cancel).toHaveBeenCalledWith({ notifications: [{ id: 11 }, { id: 22 }] });
+  });
+
+  it('does nothing when nothing is scheduled', async () => {
+    ln.getPending.mockResolvedValue({ notifications: [] });
+    await cancelAllReminders();
+    expect(ln.cancel).not.toHaveBeenCalled();
+  });
+
+  it('never throws when the plugin is unavailable', async () => {
+    ln.getPending.mockRejectedValue(new Error('unimplemented'));
+    await expect(cancelAllReminders()).resolves.toBeUndefined();
   });
 });

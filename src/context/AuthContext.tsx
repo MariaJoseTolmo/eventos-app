@@ -2,6 +2,8 @@ import type { Session } from '@supabase/supabase-js';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 
 import * as authService from '../services/authService';
+import { discardLocalData } from '../services/eventsRepository';
+import { cancelAllReminders } from '../services/reminderService';
 
 import { AuthContext, type AuthContextValue } from './authContextDef';
 
@@ -44,8 +46,12 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     await authService.signIn(email, password);
   }, []);
   const signOut = useCallback(async () => {
+    const userId = session?.user.id;
     await authService.signOut();
-  }, []);
+    // Privacy on shared devices: the previous user's reminders must not fire and their cached
+    // events must not stay readable. Failures here must not undo the sign-out.
+    await Promise.allSettled([cancelAllReminders(), userId ? discardLocalData(userId) : Promise.resolve(false)]);
+  }, [session]);
 
   const value = useMemo<AuthContextValue>(
     () => ({ session, user: session?.user ?? null, loading, signUp, signIn, signOut }),

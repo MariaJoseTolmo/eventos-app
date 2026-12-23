@@ -1,0 +1,132 @@
+
+> eventos-app@0.0.1 test:all
+> npm run lint && npm run test:coverage && npm run test:security && npm run build
+
+
+> eventos-app@0.0.1 lint
+> npm run eslint && npm run prettier -- --check
+
+
+> eventos-app@0.0.1 eslint
+> eslint --max-warnings 0
+
+
+> eventos-app@0.0.1 prettier
+> prettier "**/*.{ts,tsx}" --check
+
+Checking formatting...
+All matched files use Prettier code style!
+
+> eventos-app@0.0.1 test:coverage
+> jest --coverage --coverageReporters=text-summary --coverageReporters=lcov --coverageReporters=html --coverageReporters=json-summary
+
+PASS src/guards/guards.test.tsx
+PASS src/components/LocationPicker.test.tsx
+PASS src/services/shareService.test.ts
+PASS src/services/reminderService.test.ts
+PASS src/utils/eventDates.test.ts
+PASS src/components/PhotoPicker.test.tsx
+PASS src/services/eventImageService.test.ts
+PASS src/pages/LoginPage.test.tsx
+  ● Console
+
+    console.log
+      <ion-input data-testid="login-email" id="login-email" class="ion-invalid ion-touched sc-ion-input-h undefined label-floating input-fill-outline input-label-placement-stacked sc-ion-input hydrated skip-label-transition"><!----><label class="input-wrapper sc-ion-input" for="ion-input-2"><div class="input-start sc-ion-input sc-ion-input-s"></div><div class="input-control sc-ion-input"><div class="label-text-wrapper sc-ion-input" aria-hidden="true"><div class="label-text sc-ion-input" id="ion-input-2-label">Correo electrónico</div></div><div class="native-wrapper sc-ion-input"><input class="native-input sc-ion-input" id="ion-input-2" autocapitalize="off" autocomplete="email" autocorrect="off" inputmode="email" name="ion-input-2" placeholder="" type="email" aria-describedby="login-email-error" aria-invalid="true" aria-labelledby="ion-input-2-label"></div></div><div class="input-end sc-ion-input sc-ion-input-s"></div></label></ion-input>
+
+      at Object.<anonymous> (src/pages/LoginPage.test.tsx:45:13)
+
+PASS src/context/AuthContext.test.tsx
+PASS src/services/geocodingService.test.ts
+PASS src/services/profileService.test.ts
+PASS src/services/icsService.test.ts
+PASS src/utils/validators.test.ts
+PASS src/services/authService.test.ts
+PASS src/services/localCache.test.ts
+PASS src/services/eventsRepository.test.ts
+PASS src/services/geolocationService.test.ts
+PASS src/services/eventsApi.test.ts
+PASS src/lib/supabaseClient.test.ts
+PASS src/pages/ProfilePage.test.tsx
+PASS src/pages/EventsPage.test.tsx
+PASS src/App.test.tsx
+PASS src/a11y/pages.a11y.test.tsx
+
+=============================== Coverage summary ===============================
+Statements   : 82.87% ( 1365/1647 )
+Branches     : 69.45% ( 564/812 )
+Functions    : 78.15% ( 254/325 )
+Lines        : 85.25% ( 1226/1438 )
+================================================================================
+
+Test Suites: 23 passed, 23 total
+Tests:       259 passed, 259 total
+Snapshots:   0 total
+Time:        5.77 s
+Ran all test suites.
+
+> eventos-app@0.0.1 test:security
+> jest -c jest.security.config.cjs
+
+PASS test/security/rls.security.test.ts (15.045 s)
+  Row Level Security: events
+    ✓ the owner can read their own event (control) (267 ms)
+    ✓ user B cannot read user A's event by id (229 ms)
+    ✓ user B's full listing never contains user A rows (318 ms)
+    ✓ user B cannot update user A's event (0 rows affected, title unchanged) (458 ms)
+    ✓ user B cannot delete user A's event (669 ms)
+    ✓ user B cannot insert an event owned by user A (policy violation) (308 ms)
+    ✓ user B cannot hand over their event to user A by changing user_id (1065 ms)
+    ✓ the anonymous key cannot read events (178 ms)
+    ✓ the anonymous key cannot insert events (191 ms)
+  Row Level Security: profiles
+    ✓ each user sees only their own profile (192 ms)
+    ✓ user B cannot read user A's profile by id (193 ms)
+    ✓ user B cannot update user A's profile (529 ms)
+    ✓ user B cannot delete user A's profile (391 ms)
+    ✓ the anonymous key cannot read profiles (429 ms)
+  Storage policies: event-images bucket
+    ✓ the owner can create a signed URL for their image (control) (200 ms)
+    ✓ user B cannot sign or download user A's image (882 ms)
+    ✓ user B cannot list user A's folder (237 ms)
+    ✓ user B cannot upload into user A's folder (185 ms)
+    ✓ user B cannot overwrite or delete user A's image (2025 ms)
+    ✓ the anonymous key cannot read or list the bucket, and the bucket is not public (734 ms)
+  Session handling
+    ✓ a tampered access token is rejected (188 ms)
+    ✓ a wrong password does not authenticate and gives a generic error (1117 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       22 passed, 22 total
+Snapshots:   0 total
+Time:        15.292 s
+Ran all test suites.
+
+> eventos-app@0.0.1 build
+> tsc && vite build
+
+vite v8.4.5 building client environment for production...
+transforming...
+✓ 318 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                              1.00 kB │ gzip:   0.48 kB
+dist/assets/index-MjqaQmTE.css              49.18 kB │ gzip:   7.85 kB
+dist/assets/web-DwH0n3BK.js                  0.36 kB │ gzip:   0.25 kB
+dist/assets/p-DgfX_kGQ-DfzqkyEK.js           0.41 kB │ gzip:   0.29 kB
+dist/assets/p-DQIk47ka-wYWGAPhv.js           0.57 kB │ gzip:   0.41 kB
+dist/assets/web-CpoIA5au.js                  1.10 kB │ gzip:   0.54 kB
+dist/assets/web-U59iEKei.js                  1.19 kB │ gzip:   0.54 kB
+dist/assets/p-BnUNNOyH-CYd1Bwr_.js           1.52 kB │ gzip:   0.77 kB
+dist/assets/web-BioAe4pl.js                  2.22 kB │ gzip:   0.88 kB
+dist/assets/web-Dxw04n2V.js                  4.52 kB │ gzip:   1.33 kB
+dist/assets/p-DiBxeQ_C-B-fSEWyV.js           4.64 kB │ gzip:   2.00 kB
+dist/assets/web-CazjSKJZ.js                  8.47 kB │ gzip:   2.83 kB
+dist/assets/location-button-D1RXqyb1.js    230.68 kB │ gzip:  72.99 kB
+dist/assets/index-4WBX1hMz.js            1,726.96 kB │ gzip: 402.15 kB
+
+[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 378ms

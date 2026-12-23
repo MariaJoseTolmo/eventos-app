@@ -39,6 +39,8 @@ const state = (overrides: Partial<ReturnType<typeof useEvents>> = {}): ReturnTyp
   error: null,
   isOnline: true,
   pendingCount: 0,
+  syncFailures: [],
+  dismissSyncFailures: jest.fn(async () => undefined),
   refresh: jest.fn(async () => undefined),
   create: jest.fn(),
   update: jest.fn(),
@@ -111,6 +113,36 @@ describe('EventsPage', () => {
     const region = banner.closest('[aria-live]');
     expect(region).toHaveAttribute('aria-live', 'polite');
     expect(region).toContainElement(badge);
+  });
+
+  it('announces operations the server rejected and lets the user dismiss them', () => {
+    const dismissSyncFailures = jest.fn(async () => undefined);
+    renderPage({
+      dismissSyncFailures,
+      syncFailures: [
+        {
+          opId: 'o1',
+          eventId: 'e1',
+          type: 'create',
+          payload: { title: 'Charla', startsAt: '2030-01-01T10:00:00.000Z' },
+          queuedAt: '2030-01-01T00:00:00.000Z',
+          attempts: 3,
+          title: 'Charla',
+          failedAt: '2030-01-01T00:00:00.000Z',
+          reason: 'No se pudo crear el evento.',
+        },
+      ],
+    });
+    const notice = screen.getByTestId('events-sync-error');
+    expect(notice).toHaveTextContent("No se pudo sincronizar 'Charla': No se pudo crear el evento.");
+    expect(notice.closest('[aria-live="polite"]')).not.toBeNull();
+    fireEvent.click(screen.getByTestId('events-sync-error-dismiss'));
+    expect(dismissSyncFailures).toHaveBeenCalled();
+  });
+
+  it('shows no sync error notice when nothing failed', () => {
+    renderPage();
+    expect(screen.queryByTestId('events-sync-error')).not.toBeInTheDocument();
   });
 
   it('uses the singular form for one pending change', () => {

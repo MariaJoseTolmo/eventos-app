@@ -2,7 +2,10 @@ import { rawPreferences, resetPreferences } from '../../test/memoryPreferences';
 import type { EventItem } from '../types/event';
 
 import {
+  addFailedOperations,
   clearUserData,
+  clearUserDataOnSignOut,
+  getFailedOperations,
   coalesceOperation,
   enqueueOperation,
   getCachedEvents,
@@ -90,6 +93,35 @@ describe('events cache', () => {
     expect(await getCachedEvents('u1')).toEqual([]);
     expect(await getPendingOperations('u1')).toEqual([]);
     expect(await getCachedEvents('u2')).toHaveLength(1);
+  });
+});
+
+describe('clearUserDataOnSignOut (BUG-031)', () => {
+  const failed = {
+    ...del('f1', 'x'),
+    title: 'X',
+    failedAt: '2030-01-01T00:00:00.000Z',
+    reason: 'rechazado',
+  };
+
+  it('wipes everything of that user when nothing is pending', async () => {
+    await saveCachedEvents('u1', [event('a')]);
+    await addFailedOperations('u1', [failed]);
+    await saveCachedEvents('u2', [event('b')]);
+    expect(await clearUserDataOnSignOut('u1')).toBe(false);
+    expect(await getCachedEvents('u1')).toEqual([]);
+    expect(await getFailedOperations('u1')).toEqual([]);
+    expect(await getCachedEvents('u2')).toHaveLength(1);
+  });
+
+  it('keeps only the unsynced queue, and drops cached events and failure notices', async () => {
+    await saveCachedEvents('u1', [event('a')]);
+    await enqueueOperation('u1', del('o1', 'a'));
+    await addFailedOperations('u1', [failed]);
+    expect(await clearUserDataOnSignOut('u1')).toBe(true);
+    expect(await getCachedEvents('u1')).toEqual([]);
+    expect(await getFailedOperations('u1')).toEqual([]);
+    expect((await getPendingOperations('u1')).map((o) => o.opId)).toEqual(['o1']);
   });
 });
 

@@ -5,7 +5,7 @@ Todo se ejecuta desde la raíz con comandos de una línea; los resultados quedan
 | Capa | Comando | Qué cubre | Resultado (2026-12-22) |
 | --- | --- | --- | --- |
 | Lint y formato | `npm run lint` | ESLint (Ionic + hooks de React) sin advertencias y Prettier | sin errores |
-| Unitarias e integración de componentes | `npm run test:coverage` | 21 suites en jsdom: servicios, repositorio offline, validadores, páginas, guardas, componentes | 237 pruebas, todas pasan |
+| Unitarias e integración de componentes | `npm run test:coverage` | 23 suites en jsdom: servicios, repositorio offline, validadores, páginas, guardas, componentes | 259 pruebas, todas pasan (salida en `docs/evidencias/test-all-2026-12-22.txt`) |
 | Accesibilidad (jsdom) | `npm run test:a11y` | axe-core sobre Login, Registro, Eventos (con datos y vacío), Formulario y Perfil | 6 pruebas, 0 violaciones |
 | Seguridad | `npm run test:security` | RLS de `events` y `profiles`, políticas de Storage, clave anónima, token alterado (Supabase real) | 22 pruebas, todas pasan |
 | Compilación | `npm run build` | `tsc` y Vite | sin errores |

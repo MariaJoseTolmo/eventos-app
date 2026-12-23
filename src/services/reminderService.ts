@@ -117,6 +117,22 @@ export async function cancelReminder(eventId: string): Promise<void> {
 }
 
 /**
+ * Cancels every reminder scheduled on this device. Called on sign-out: reminders are local and
+ * not tied to the session, so on a shared device the previous user's notifications would otherwise
+ * keep firing for someone else (BUG-031). Only one account is ever signed in at a time and the
+ * app schedules nothing but event reminders, so "all pending" is exactly "this user's".
+ */
+export async function cancelAllReminders(): Promise<void> {
+  try {
+    const { notifications } = await LocalNotifications.getPending();
+    if (notifications.length === 0) return;
+    await LocalNotifications.cancel({ notifications: notifications.map(({ id }) => ({ id })) });
+  } catch {
+    // Plugin unavailable (web) or nothing scheduled: there is nothing to cancel.
+  }
+}
+
+/**
  * Schedules (or reschedules) the reminder of one event. Always cancels the previous one first,
  * so editing the start time or turning reminders off leaves no stale notification behind.
  */
