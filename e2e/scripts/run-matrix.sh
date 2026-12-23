@@ -7,6 +7,11 @@
 # Usage:  bash scripts/run-matrix.sh [AVD ...]
 # Default AVDs are the three of the evaluation matrix.
 # NOTE: any running emulator is shut down first, so each run starts from a clean state.
+#
+# GPU_MODE (default "host"): the emulator GPU backend. The API 37 image defaults to SwiftShader
+# (software rendering, "auto" mode), which made the same suite ~6.5x slower and crashed the WebView
+# renderer once (BUG-019). "host" uses the Mac GPU. Override with GPU_MODE=swiftshader_indirect to
+# reproduce the slow configuration.
 
 set -uo pipefail
 
@@ -46,7 +51,8 @@ wait_for_boot() {
 
 mkdir -p "$REPORTS"
 SUMMARY="$REPORTS/summary.txt"
-: > "$SUMMARY"
+# Appended (not truncated) so single-AVD reruns keep earlier lines.
+echo "# $(date '+%F %T') gpu=${GPU_MODE:-host}" >> "$SUMMARY"
 
 stop_all_emulators
 
@@ -54,7 +60,7 @@ for avd in "${AVDS[@]}"; do
   echo "=== $avd ==="
   rm -rf "${REPORTS:?}/$avd"
 
-  "$EMULATOR" -avd "$avd" -port "$PORT" -no-snapshot -no-boot-anim -no-audio >/dev/null 2>&1 &
+  "$EMULATOR" -avd "$avd" -port "$PORT" -gpu "${GPU_MODE:-host}" -no-snapshot -no-boot-anim -no-audio >/dev/null 2>&1 &
   wait_for_boot
 
   android=$("$ADB" -s "$SERIAL" shell getprop ro.build.version.release | tr -d '\r')
@@ -62,11 +68,19 @@ for avd in "${AVDS[@]}"; do
   webview=$("$ADB" -s "$SERIAL" shell dumpsys webviewupdate 2>/dev/null \
     | awk -F'[()]' '/Current WebView package/{print $4}' | tr -d '\r')
 
+  # Warnings and above of the whole device (ANRs, crashes, low-memory kills) for post-mortems.
+  "$ADB" -s "$SERIAL" logcat -c >/dev/null 2>&1 || true
+  "$ADB" -s "$SERIAL" logcat -b all -v threadtime '*:W' > "$REPORTS/$avd.logcat.txt" 2>/dev/null &
+  LOGCAT_PID=$!
+
   start=$(date +%s)
   (cd "$E2E_DIR" && DEVICE_NAME="$avd" UDID="$SERIAL" npx wdio run ./wdio.conf.ts) \
     > "$REPORTS/$avd.log" 2>&1
   status=$?
   duration=$(( $(date +%s) - start ))
+  kill "$LOGCAT_PID" >/dev/null 2>&1 || true
+  wait "$LOGCAT_PID" 2>/dev/null || true
+  anrs=$(grep -c 'ANR in' "$REPORTS/$avd.logcat.txt" || true)
 
   passed=$(grep -c '✓' "$REPORTS/$avd.log" || true)
   failed=$(grep -c '✖' "$REPORTS/$avd.log" || true)
@@ -74,7 +88,7 @@ for avd in "${AVDS[@]}"; do
   skipped=$(grep -cE '^\[[^]]+\] +- ' "$REPORTS/$avd.log" || true)
   result=$([ "$status" -eq 0 ] && echo PASS || echo FAIL)
 
-  line="$avd | Android $android (API $sdk) | WebView $webview | $passed passed | $failed failed | $skipped skipped | ${duration}s | $result"
+  line="$avd | Android $android (API $sdk) | WebView $webview | $passed passed | $failed failed | $skipped skipped | ${duration}s | ANR $anrs | $result"
   echo "$line" | tee -a "$SUMMARY"
 
   "$ADB" -s "$SERIAL" emu kill >/dev/null 2>&1 || true

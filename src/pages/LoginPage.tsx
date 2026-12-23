@@ -94,13 +94,7 @@ const LoginPage: React.FC = () => {
             {submitting ? 'Ingresando…' : 'Iniciar sesión'}
           </IonButton>
           <div className="form-links">
-            <IonButton
-              id="login-go-register"
-              data-testid="login-go-register"
-              fill="clear"
-              routerLink="/register"
-              aria-label="Ir a crear una cuenta"
-            >
+            <IonButton id="login-go-register" data-testid="login-go-register" fill="clear" routerLink="/register">
               ¿No tienes cuenta? Regístrate
             </IonButton>
           </div>

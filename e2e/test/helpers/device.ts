@@ -91,3 +91,48 @@ export function focusedWindow(): string {
       .find((line) => line.includes('mCurrentFocus')) ?? ''
   ).trim();
 }
+
+// ---------------------------------------------------------------------------------------------
+// Device simulation: conditions a real user has and a default emulator does not.
+// ---------------------------------------------------------------------------------------------
+
+/** System dark theme (`cmd uimode night`). The WebView reports it through prefers-color-scheme. */
+export function setSystemDarkMode(enabled: boolean): void {
+  adb('shell', 'cmd', 'uimode', 'night', enabled ? 'yes' : 'no');
+}
+
+/** Accessibility "font size" slider (1.0 default, 1.3 large, 2.0 largest). */
+export function setFontScale(scale: number): void {
+  adb('shell', 'settings', 'put', 'system', 'font_scale', String(scale));
+}
+
+/** Locks the screen in portrait (0) or landscape (1) regardless of the sensor. */
+export function setUserRotation(rotation: 0 | 1): void {
+  adb('shell', 'settings', 'put', 'system', 'accelerometer_rotation', '0');
+  adb('shell', 'settings', 'put', 'system', 'user_rotation', String(rotation));
+}
+
+/**
+ * Throttles the emulated radio (emulator console). speed: gsm, hscsd, gprs, edge, umts, hsdpa, lte,
+ * evdo, full. delay: gprs, edge, umts, none.
+ */
+export function setNetworkProfile(speed: string, delay: string): void {
+  adb('emu', 'network', 'speed', speed);
+  adb('emu', 'network', 'delay', delay);
+}
+
+/** Returns the emulator to its normal conditions. Safe to call when nothing was changed. */
+export function restoreDeviceConditions(): void {
+  for (const step of [
+    () => setSystemDarkMode(false),
+    () => setFontScale(1.0),
+    () => setUserRotation(0),
+    () => setNetworkProfile('full', 'none'),
+  ]) {
+    try {
+      step();
+    } catch {
+      // keep restoring the rest
+    }
+  }
+}

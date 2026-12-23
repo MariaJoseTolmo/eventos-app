@@ -1,0 +1,38 @@
+
+Execution of 1 workers started at 2026-12-22T23:10:06.215Z
+
+[0-0] RUNNING in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/events.e2e.ts
+[0-0] [perf] offline save took 985 ms
+[0-0] PASSED in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/events.e2e.ts
+
+ "spec" Reporter:
+------------------------------------------------------------------
+[current.apk Android #0-0] Running: current.apk on Android
+[current.apk Android #0-0] Session ID: eb918077-d486-4378-90dc-7c3908f4edd7
+[current.apk Android #0-0]
+[current.apk Android #0-0] » test/specs/events.e2e.ts
+[current.apk Android #0-0] Events
+[current.apk Android #0-0]     Empty state and validation
+[current.apk Android #0-0]        ✓ shows the empty state for a new user
+[current.apk Android #0-0]        ✓ rejects an empty title
+[current.apk Android #0-0]        ✓ rejects a title over 120 characters
+[current.apk Android #0-0]        ✓ rejects an end date before the start
+[current.apk Android #0-0]
+[current.apk Android #0-0]     CRUD online
+[current.apk Android #0-0]        ✓ creates an event and shows it in the list
+[current.apk Android #0-0]        ✓ opens the detail with the saved data
+[current.apk Android #0-0]        ✓ edits the event and reflects the change in detail and list
+[current.apk Android #0-0]        ✓ keeps the event when the delete confirmation is cancelled
+[current.apk Android #0-0]        ✓ deletes the event after confirming
+[current.apk Android #0-0]
+[current.apk Android #0-0]     Offline-first
+[current.apk Android #0-0]        ✓ shows the offline banner when connectivity is lost
+[current.apk Android #0-0]        ✓ creates an event offline: it appears at once with a pending badge
+[current.apk Android #0-0]        ✓ syncs automatically on reconnect: the badge and banner disappear
+[current.apk Android #0-0]        ✓ keeps the synced event after reloading the app
+[current.apk Android #0-0]
+[current.apk Android #0-0] 13 passing (42.2s)
+
+
+Spec Files:	 1 passed, 1 total (100% completed) in 00:00:56  
+

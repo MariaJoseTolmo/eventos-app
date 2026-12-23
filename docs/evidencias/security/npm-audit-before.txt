@@ -1,0 +1,49 @@
+# npm audit report
+
+domutils  <=4.0.2
+Severity: high
+domutils: Many nodes from deeply nested or wide documents cause excessive CPU use in removeSubsets() - https://github.com/advisories/GHSA-42h4-gpjh-8xhf
+domutils: Deeply nested documents make find() and findAll() take quadratic time - https://github.com/advisories/GHSA-qx47-vpjg-465w
+domutils: Deeply nested documents overflow the call stack during text extraction - https://github.com/advisories/GHSA-f3vc-4w2g-4762
+domutils: Deeply nested documents overflow the call stack in findOne(), existsOne() and getElementById() - https://github.com/advisories/GHSA-5pwf-qwq7-cwxj
+domutils: Comparing the positions of deeply nested nodes takes quadratic time - https://github.com/advisories/GHSA-pvqx-4ghw-x6gp
+domutils: Nested feed items multiply media objects in getFeed() - https://github.com/advisories/GHSA-67qx-9g9r-35qr
+fix available via `npm audit fix --force`
+Will install @ionic/react@8.8.21, which is a breaking change
+node_modules/domutils
+  htmlparser2  3.4.0 - 10.1.0
+  Depends on vulnerable versions of domutils
+  node_modules/htmlparser2
+    html-dom-parser  <=5.1.8
+    Depends on vulnerable versions of htmlparser2
+    node_modules/html-dom-parser
+      html-react-parser  0.1.0 - 5.2.17
+      Depends on vulnerable versions of html-dom-parser
+      node_modules/html-react-parser
+        @stencil/react-output-target  <=0.0.1-dev.11724191071.12bc82c8 || >=0.6.1-dev.11648179954.1c2dc085
+        Depends on vulnerable versions of html-react-parser
+        node_modules/@stencil/react-output-target
+          @ionic/react  8.8.4-dev.11775078622.1402ffa2 - 8.8.4-dev.11777318673.18d001f6 || 8.8.12-dev.11781793379.156d3260 - 8.8.12-dev.11782931922.18ba507c || 8.8.14-dev.11783455203.1cbca643 - 8.8.14-dev.11785507167.1f41b13b || 8.8.16-dev.11784840230.17f5a1f4 - 8.8.16-nightly.20260729 || 8.8.19-dev.11786610762.137bbb21 - 8.8.19-dev.11787076261.138d5922 || >=9.0.0
+          Depends on vulnerable versions of @stencil/react-output-target
+          node_modules/@ionic/react
+            @ionic/react-router  8.8.4-dev.11775078622.1402ffa2 - 8.8.4-dev.11777318673.18d001f6 || 8.8.9-dev.11779403760.13ea2a08 - 8.8.9-dev.11780604658.184bb991 || 8.8.12-dev.11781793379.156d3260 - 8.8.12-dev.11782931922.18ba507c || 8.8.14-dev.11783455203.1cbca643 - 8.8.14-dev.11785507167.1f41b13b || 8.8.16-dev.11784840230.17f5a1f4 - 8.8.16-nightly.20260729 || 8.8.19-dev.11786610762.137bbb21 - 8.8.19-dev.11787076261.138d5922 || >=9.0.0
+            Depends on vulnerable versions of @ionic/react
+            node_modules/@ionic/react-router
+
+react-router  6.0.0 - 7.18.2
+Severity: high
+React Router: Open redirect via backslash in <Link> and useNavigate (CVE-2025-68470 bypass) - https://github.com/advisories/GHSA-wrjc-x8rr-h8h6
+React Router: Arbitrary Constructor Injection via deserializeErrors() in React Router SSR Hydration - https://github.com/advisories/GHSA-337j-9hxr-rhxg
+React Router: Open redirect via tab character in redirect() paths — bypass of the CVE-2026-53669 / CVE-2026-40181 normalization - https://github.com/advisories/GHSA-7m2v-44vx-v55w
+React Router: Polynomial-time ReDoS in matchPath and matchRoutes trailing-slash handling - https://github.com/advisories/GHSA-x8j4-g9rr-8j87
+fix available via `npm audit fix --force`
+Will install react-router@8.5.5, which is a breaking change
+node_modules/react-router
+  react-router-dom  6.0.0-alpha.0 - 7.17.0
+  Depends on vulnerable versions of react-router
+  node_modules/react-router-dom
+
+9 vulnerabilities (1 moderate, 8 high)
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force

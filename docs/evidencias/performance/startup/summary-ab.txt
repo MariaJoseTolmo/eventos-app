@@ -1,0 +1,4 @@
+final-before {"n":15,"nativeLaunchMs":1963,"firstScreenMs":1065,"fcpMs":1316,"lcpMs":1316,"longTaskCount":1,"longTaskTotalMs":120,"domContentLoadedMs":948}
+final-nolegacy {"n":15,"nativeLaunchMs":1916,"firstScreenMs":1059,"fcpMs":1352,"lcpMs":1352,"longTaskCount":1,"longTaskTotalMs":117,"domContentLoadedMs":910}
+lazy-after {"n":15,"nativeLaunchMs":1907,"firstScreenMs":1231,"fcpMs":1496,"lcpMs":1496,"longTaskCount":2,"longTaskTotalMs":125,"domContentLoadedMs":823}
+lazy-before {"n":15,"nativeLaunchMs":1946,"firstScreenMs":1020,"fcpMs":1288,"lcpMs":1288,"longTaskCount":2,"longTaskTotalMs":183,"domContentLoadedMs":906}

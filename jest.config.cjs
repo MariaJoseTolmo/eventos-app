@@ -33,4 +33,5 @@ module.exports = {
   transformIgnorePatterns: ['/node_modules/(?!(@ionic|@stencil|@lit|lit|lit-html|lit-element|ionicons)/)'],
   collectCoverageFrom: ['src/**/*.{ts,tsx}', '!src/main.tsx', '!src/config/env.ts', '!src/**/*.d.ts'],
   coverageDirectory: 'coverage',
+  reporters: ['default', ['jest-junit', { outputDirectory: 'reports', outputName: 'unit-junit.xml' }]],
 };

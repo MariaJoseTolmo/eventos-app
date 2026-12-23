@@ -1,0 +1,13 @@
+# BUG-018 evidence (before fix): API 37 emulator, offline save of an event.
+# Capacitor plugin calls with timestamps. Event persisted at 19:29:25.37 (queue set); the reminder step only starts at 19:29:33.17: ~7.8 s blocked on the Supabase profile fetch while offline.
+12-22 19:29:24.768  3737  3737 V Capacitor: callback: 109500, pluginId: Preferences, methodName: get, methodData: {"key":"events:cache:6c05b97c-bd01-4ee1-92c9-82efb3c96d2b"}
+12-22 19:29:24.908  3737  3737 V Capacitor: callback: 109501, pluginId: Preferences, methodName: set, methodData: {"key":"events:cache:6c05b97c-bd01-4ee1-92c9-82efb3c96d2b","v
+12-22 19:29:25.125  3737  3737 V Capacitor: callback: 109502, pluginId: Preferences, methodName: get, methodData: {"key":"events:queue:6c05b97c-bd01-4ee1-92c9-82efb3c96d2b"}
+12-22 19:29:25.370  3737  3737 V Capacitor: callback: 109503, pluginId: Preferences, methodName: set, methodData: {"key":"events:queue:6c05b97c-bd01-4ee1-92c9-82efb3c96d2b","v
+12-22 19:29:25.512  3737  3737 V Capacitor: callback: 109504, pluginId: Preferences, methodName: get, methodData: {"key":"events:cache:6c05b97c-bd01-4ee1-92c9-82efb3c96d2b"}
+12-22 19:29:25.512  3737  3737 V Capacitor: callback: 109505, pluginId: Preferences, methodName: get, methodData: {"key":"events:queue:6c05b97c-bd01-4ee1-92c9-82efb3c96d2b"}
+12-22 19:29:33.174  3737  3737 V Capacitor: callback: 109506, pluginId: Preferences, methodName: get, methodData: {"key":"reminder_settings:6c05b97c-bd01-4ee1-92c9-82efb3c96d2
+12-22 19:29:33.564  3737  3737 V Capacitor: callback: 109507, pluginId: LocalNotifications, methodName: cancel, methodData: {"notifications":[{"id":1922645626}]}
+12-22 19:29:33.939  3737  3737 V Capacitor: callback: 109508, pluginId: LocalNotifications, methodName: checkPermissions, methodData: {}
+12-22 19:29:34.323  3737  3737 V Capacitor: callback: 109509, pluginId: LocalNotifications, methodName: checkExactNotificationSetting, methodData: {}
+12-22 19:29:34.567  3737  3737 V Capacitor: callback: 109510, pluginId: LocalNotifications, methodName: schedule, methodData: {"notifications":[{"id":1922645626,"title":"Event

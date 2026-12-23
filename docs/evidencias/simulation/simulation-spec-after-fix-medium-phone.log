@@ -1,0 +1,26 @@
+
+Execution of 1 workers started at 2026-12-22T23:46:57.325Z
+
+[0-0] RUNNING in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/simulation.e2e.ts
+[0-0] [sim] font 1.3x: button text 14px -> 18.2px, button height 36px -> 36px
+[0-0] [sim] font 2x: button text 14px -> 28px, button height 36px -> 44px
+[0-0] [sim] sign-up on UMTS took 5314 ms
+[0-0] PASSED in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/simulation.e2e.ts
+
+ "spec" Reporter:
+------------------------------------------------------------------
+[app-debug.apk Android #0-0] Running: app-debug.apk on Android
+[app-debug.apk Android #0-0] Session ID: fe701229-2ce2-4b31-a293-996bdb569b63
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] » test/specs/simulation.e2e.ts
+[app-debug.apk Android #0-0] Device simulation
+[app-debug.apk Android #0-0]    ✓ follows the system dark theme and keeps the login usable
+[app-debug.apk Android #0-0]    ✓ scales text live with the system font size (1.3x, 2.0x) without losing form data or breaking the layout
+[app-debug.apk Android #0-0]    ✓ works in landscape: the form is reachable and nothing overflows
+[app-debug.apk Android #0-0]    ✓ shows progress and still signs the user up on a slow 3G connection
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] 4 passing (19.8s)
+
+
+Spec Files:	 1 passed, 1 total (100% completed) in 00:00:33  
+

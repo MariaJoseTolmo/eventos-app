@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="13" failures="0" errors="0" skipped="13">
+  <testsuite name="Events" timestamp="2026-12-22T20:41:21" time="2.899" tests="0" failures="0" errors="0" skipped="0">
+    <properties>
+      <property name="specId" value="0"/>
+      <property name="suiteName" value="Events"/>
+      <property name="capabilities" value="android.emulator-5554"/>
+      <property name="file" value="file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/events.e2e.ts"/>
+    </properties>
+  </testsuite>
+  <testsuite name="Empty state and validation" timestamp="2026-12-22T20:41:22" time="0.001" tests="4" failures="0" errors="0" skipped="4">
+    <properties>
+      <property name="specId" value="0"/>
+      <property name="suiteName" value="Empty state and validation"/>
+      <property name="capabilities" value="android.emulator-5554"/>
+      <property name="file" value="file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/events.e2e.ts"/>
+    </properties>
+    <testcase classname="android.emulator-5554.Events.Empty_state_and_validation" name="shows the empty state for a new user" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname="android.emulator-5554.Events.Empty_state_and_validation" name="rejects an empty title" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname="android.emulator-5554.Events.Empty_state_and_validation" name="rejects a title over 120 characters" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname="android.emulator-5554.Events.Empty_state_and_validation" name="rejects an end date before the start" time="0">
+      <skipped/>
+    </testcase>
+  </testsuite>
+  <testsuite name="CRUD online" timestamp="2026-12-22T20:41:22" time="0.001" tests="5" failures="0" errors="0" skipped="5">
+    <properties>
+      <property name="specId" value="0"/>
+      <property name="suiteName" value="CRUD online"/>
+      <property name="capabilities" value="android.emulator-5554"/>
+      <property name="file" value="file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/events.e2e.ts"/>
+    </properties>
+    <testcase classname="android.emulator-5554.Events.CRUD_online" name="creates an event and shows it in the list" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname="android.emulator-5554.Events.CRUD_online" name="opens the detail with the saved data" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname="android.emulator-5554.Events.CRUD_online" name="edits the event and reflects the change in detail and list" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname="android.emulator-5554.Events.CRUD_online" name="keeps the event when the delete confirmation is cancelled" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname="android.emulator-5554.Events.CRUD_online" name="deletes the event after confirming" time="0">
+      <skipped/>
+    </testcase>
+  </testsuite>
+  <testsuite name="Offline first" timestamp="2026-12-22T20:41:22" time="0" tests="4" failures="0" errors="0" skipped="4">
+    <properties>
+      <property name="specId" value="0"/>
+      <property name="suiteName" value="Offline-first"/>
+      <property name="capabilities" value="android.emulator-5554"/>
+      <property name="file" value="file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/events.e2e.ts"/>
+    </properties>
+    <testcase classname="android.emulator-5554.Events.Offline-first" name="shows the offline banner when connectivity is lost" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname="android.emulator-5554.Events.Offline-first" name="creates an event offline it appears at once with a pending badge" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname="android.emulator-5554.Events.Offline-first" name="syncs automatically on reconnect the badge and banner disappear" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname="android.emulator-5554.Events.Offline-first" name="keeps the synced event after reloading the app" time="0">
+      <skipped/>
+      <system-out><![CDATA[
+COMMAND: POST /session/1a84cd64-a98b-49b6-b3c0-5445788d6396/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: DELETE /session/1a84cd64-a98b-49b6-b3c0-5445788d6396 - {}
+RESULT: {}
+]]></system-out>
+    </testcase>
+  </testsuite>
+</testsuites>

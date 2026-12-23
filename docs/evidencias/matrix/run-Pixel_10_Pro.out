@@ -1,0 +1,6 @@
+=== Pixel_10_Pro ===
+Pixel_10_Pro | Android 17 (API 37) | WebView com.google.android.webview, 149.0.7827.5 | 44 passed | 2 failed | 4 skipped | 1161s | FAIL
+
+Summary written to /Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/reports/summary.txt
+Pixel_10_Pro | Android 17 (API 37) | WebView com.google.android.webview, 149.0.7827.5 | 44 passed | 2 failed | 4 skipped | 1161s | FAIL
+bash scripts/run-matrix.sh Pixel_10_Pro  5646.46s user 2573.08s system 673% cpu 20:20.02 total

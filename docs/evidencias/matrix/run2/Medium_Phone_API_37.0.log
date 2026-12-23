@@ -1,0 +1,768 @@
+
+Execution of 6 workers started at 2026-12-22T23:32:15.404Z
+
+[0-0] RUNNING in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/auth.e2e.ts
+[0-0] PASSED in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/auth.e2e.ts
+[0-1] RUNNING in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/compat.e2e.ts
+[0-1] PASSED in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/compat.e2e.ts
+[0-2] RUNNING in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/events.e2e.ts
+[0-2] [perf] offline save took 1079 ms
+[0-2] PASSED in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/events.e2e.ts
+[0-3] RUNNING in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/peripherals.e2e.ts
+[0-3] Error in "Peripherals.Local reminders.delivers the notification and opens the event when it is tapped"
+Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: true
+Received: false
+    at Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/peripherals.e2e.ts:146:40)
+[0-3] Geocoding status: "Ubicación obtenida y dirección encontrada." -> place: "Virginia Opazo 17, Santiago"
+[0-3] Map link opened in: com.android.chrome
+[0-3] Captured photo: 960x1280
+[0-3] FAILED in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/peripherals.e2e.ts
+[0-4] RUNNING in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/simulation.e2e.ts
+[0-4] Error in "Device simulation.follows the system dark theme and keeps the login usable"
+Error: Page background did not turn dark
+    at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/simulation.e2e.ts:56:5)
+[0-4] TypeError in "Device simulation.copes with a large system font (1.3x and 2.0x) without breaking the layout"
+TypeError: Cannot read properties of null (reading 'buttonHeight')
+    at Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/simulation.e2e.ts:73:92)
+[0-4] 2026-12-22T23:39:27.869Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:28.373Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:28.376Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:28.380Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:28.884Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:28.897Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:28.901Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:29.404Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:29.408Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:29.413Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:29.918Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:29.923Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:29.928Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:30.433Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:30.438Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:30.444Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:30.949Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:30.953Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:30.958Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:31.462Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:31.467Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:31.474Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:31.978Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:31.983Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:31.989Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:32.494Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:32.497Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:32.501Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:33.006Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:33.011Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:33.017Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:33.523Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:33.528Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:33.533Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:34.037Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:34.042Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:34.048Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:34.551Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:34.555Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:34.559Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:35.063Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:35.068Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:35.073Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:35.578Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:35.584Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:35.589Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:36.094Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:36.099Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:36.104Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:36.608Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:36.611Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:36.615Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:37.120Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:37.125Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:37.131Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:37.635Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:37.640Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:37.644Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:38.148Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:38.153Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:38.158Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:38.663Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:38.668Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:38.675Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:39.180Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:39.185Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:39.190Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:39.694Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:39.698Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:39.704Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:40.210Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:40.215Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:40.221Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:40.724Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:40.729Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:40.735Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:41.241Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:41.246Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:41.253Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:41.760Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:41.765Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:41.770Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:42.275Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:42.280Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:42.285Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:42.789Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:42.793Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:42.799Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:43.445Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:43.758Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] Error in "Device simulation.works in landscape: the form is reachable and nothing overflows"
+Error: waitUntil condition failed with the following reason: WebDriverError: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+    ---
+from unknown error: web view not found
+  (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+    at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/simulation.e2e.ts:83:5)
+[0-4] 2026-12-22T23:39:45.176Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:45.678Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:45.683Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:45.689Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:46.194Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:46.199Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:46.205Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:46.710Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:46.715Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:46.721Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:47.226Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:47.231Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:47.235Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:47.739Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:47.743Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:47.748Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:48.252Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:48.256Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:48.261Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:48.764Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:48.769Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:48.775Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:49.278Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:49.283Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:49.289Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:49.794Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:49.799Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:49.805Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:50.311Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:50.316Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:50.322Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:50.826Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:50.830Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:50.836Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:51.341Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:51.346Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:51.351Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:51.856Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:51.861Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:51.865Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:52.368Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:52.372Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:52.376Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:52.880Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:52.884Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:52.891Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:53.396Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:53.400Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:53.405Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:53.909Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:53.913Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:53.919Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:54.424Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:54.428Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:54.434Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:54.938Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:54.943Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:54.950Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:55.457Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:55.462Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:55.467Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:55.971Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:55.977Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:55.983Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:56.487Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:56.492Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:56.497Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:57.002Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:57.007Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:57.012Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:57.517Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:57.522Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:57.527Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:58.030Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:58.035Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:58.041Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:58.545Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:58.549Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:58.554Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:59.059Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:59.064Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:59.072Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:59.576Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:59.580Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:39:59.586Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:40:00.092Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:40:00.096Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:40:00.100Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:40:00.759Z WARN webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] 2026-12-22T23:40:01.082Z ERROR webdriver: WebDriverError: no such window: target window already closed
+[0-4] from unknown error: web view not found
+[0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[0-4] Error in "Device simulation.shows progress and still signs the user up on a slow 3G connection"
+Error: waitUntil condition failed with the following reason: WebDriverError: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+    at async Browser.browser.waitUntil.timeout.timeout (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/ionic.ts:90:18)
+    ---
+from unknown error: web view not found
+  (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+    at async waitForPath (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/ionic.ts:89:3)
+    at async LoginPage.waitForOpen (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/pageobjects/login.page.ts:6:5)
+    at async signUpFreshUser (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/session.ts:10:3)
+    at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/simulation.e2e.ts:102:5)
+[0-4] FAILED in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/simulation.e2e.ts
+[0-5] RUNNING in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/smoke.e2e.ts
+[0-5] PASSED in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/smoke.e2e.ts
+
+ "spec" Reporter:
+------------------------------------------------------------------
+[app-debug.apk Android #0-0] Running: app-debug.apk on Android
+[app-debug.apk Android #0-0] Session ID: 4d8447b3-fb14-44f0-8e61-a84613f0a9d0
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] » test/specs/auth.e2e.ts
+[app-debug.apk Android #0-0] Authentication and profile
+[app-debug.apk Android #0-0]     Register validation
+[app-debug.apk Android #0-0]        ✓ rejects an empty form
+[app-debug.apk Android #0-0]        ✓ rejects a password shorter than 8 characters
+[app-debug.apk Android #0-0]        ✓ rejects mismatching password confirmation
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0]     Register and session
+[app-debug.apk Android #0-0]        ✓ registers a new user and lands on the events tab
+[app-debug.apk Android #0-0]        ✓ keeps a signed-in user out of the login page (GuestGuard)
+[app-debug.apk Android #0-0]        ✓ logs out from the profile tab and returns to login
+[app-debug.apk Android #0-0]        ✓ blocks the private area without a session (AuthGuard)
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0]     Login
+[app-debug.apk Android #0-0]        ✓ rejects an empty form
+[app-debug.apk Android #0-0]        ✓ rejects a wrong password with a friendly error
+[app-debug.apk Android #0-0]        ✓ rejects an unknown e-mail
+[app-debug.apk Android #0-0]        ✓ signs in with valid credentials
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0]     Profile
+[app-debug.apk Android #0-0]        ✓ shows the registered e-mail and display name
+[app-debug.apk Android #0-0]        ✓ persists profile changes after logging out and back in
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] 13 passing (1m 53.3s)
+------------------------------------------------------------------
+[app-debug.apk Android #0-1] Running: app-debug.apk on Android
+[app-debug.apk Android #0-1] Session ID: b4f3bbe8-768c-431f-8106-3050820e3782
+[app-debug.apk Android #0-1]
+[app-debug.apk Android #0-1] » test/specs/compat.e2e.ts
+[app-debug.apk Android #0-1] WebView compatibility guard
+[app-debug.apk Android #0-1]    - shows the "update WebView" page instead of the app
+[app-debug.apk Android #0-1]    - tells the user the detected and the required WebView version
+[app-debug.apk Android #0-1]    - offers a link to update Android System WebView
+[app-debug.apk Android #0-1]    - does not load the Ionic app at all
+[app-debug.apk Android #0-1]
+[app-debug.apk Android #0-1] 4 skipped (3.5s)
+------------------------------------------------------------------
+[app-debug.apk Android #0-2] Running: app-debug.apk on Android
+[app-debug.apk Android #0-2] Session ID: ed97d3ec-d3dc-4cde-85d1-35b806f15acd
+[app-debug.apk Android #0-2]
+[app-debug.apk Android #0-2] » test/specs/events.e2e.ts
+[app-debug.apk Android #0-2] Events
+[app-debug.apk Android #0-2]     Empty state and validation
+[app-debug.apk Android #0-2]        ✓ shows the empty state for a new user
+[app-debug.apk Android #0-2]        ✓ rejects an empty title
+[app-debug.apk Android #0-2]        ✓ rejects a title over 120 characters
+[app-debug.apk Android #0-2]        ✓ rejects an end date before the start
+[app-debug.apk Android #0-2]
+[app-debug.apk Android #0-2]     CRUD online
+[app-debug.apk Android #0-2]        ✓ creates an event and shows it in the list
+[app-debug.apk Android #0-2]        ✓ opens the detail with the saved data
+[app-debug.apk Android #0-2]        ✓ edits the event and reflects the change in detail and list
+[app-debug.apk Android #0-2]        ✓ keeps the event when the delete confirmation is cancelled
+[app-debug.apk Android #0-2]        ✓ deletes the event after confirming
+[app-debug.apk Android #0-2]
+[app-debug.apk Android #0-2]     Offline-first
+[app-debug.apk Android #0-2]        ✓ shows the offline banner when connectivity is lost
+[app-debug.apk Android #0-2]        ✓ creates an event offline: it appears at once with a pending badge
+[app-debug.apk Android #0-2]        ✓ syncs automatically on reconnect: the badge and banner disappear
+[app-debug.apk Android #0-2]        ✓ keeps the synced event after reloading the app
+[app-debug.apk Android #0-2]
+[app-debug.apk Android #0-2] 13 passing (47s)
+------------------------------------------------------------------
+[app-debug.apk Android #0-3] Running: app-debug.apk on Android
+[app-debug.apk Android #0-3] Session ID: 8e2a252a-8ff0-4be0-b66b-648b5c6a6c20
+[app-debug.apk Android #0-3]
+[app-debug.apk Android #0-3] » test/specs/peripherals.e2e.ts
+[app-debug.apk Android #0-3] Peripherals
+[app-debug.apk Android #0-3]     Local reminders
+[app-debug.apk Android #0-3]        ✓ saves the event and explains the problem when the notification permission is denied
+[app-debug.apk Android #0-3]        ✓ schedules the reminder once the permission is granted
+[app-debug.apk Android #0-3]        ✓ reschedules (does not duplicate) the reminder when the event is edited
+[app-debug.apk Android #0-3]        ✓ cancels the reminder when the event is deleted
+[app-debug.apk Android #0-3]        ✖ delivers the notification and opens the event when it is tapped
+[app-debug.apk Android #0-3]
+[app-debug.apk Android #0-3]     GPS and reverse geocoding
+[app-debug.apk Android #0-3]        ✓ shows a clear message and keeps the form usable when the location permission is denied
+[app-debug.apk Android #0-3]        ✓ fills the coordinates and the place name from the emulator GPS
+[app-debug.apk Android #0-3]        ✓ shows the saved coordinates and an OpenStreetMap link in the detail
+[app-debug.apk Android #0-3]        ✓ opens the map link outside the app (system browser)
+[app-debug.apk Android #0-3]        ✓ falls back to "lat, lng" as the place when there is no connection to look the address up
+[app-debug.apk Android #0-3]        ✓ does not overwrite a place name the user typed by hand
+[app-debug.apk Android #0-3]
+[app-debug.apk Android #0-3]     Share and calendar export
+[app-debug.apk Android #0-3]        ✓ opens the system share sheet
+[app-debug.apk Android #0-3]        ✓ writes a valid RFC 5545 file to the cache and offers it to the calendar apps
+[app-debug.apk Android #0-3]
+[app-debug.apk Android #0-3]     Camera and event photo
+[app-debug.apk Android #0-3]        ✓ explains the problem and offers a retry when the camera permission is denied
+[app-debug.apk Android #0-3]        ✓ takes a photo with the emulator camera and shows the preview
+[app-debug.apk Android #0-3]        ✓ uploads the photo on save and shows it in the detail through a signed URL
+[app-debug.apk Android #0-3]        ✓ shows the thumbnail in the list
+[app-debug.apk Android #0-3]        ✓ disables the photo controls with an explanation while offline
+[app-debug.apk Android #0-3]
+[app-debug.apk Android #0-3] 17 passing (2m 33s)
+[app-debug.apk Android #0-3] 1 failing
+[app-debug.apk Android #0-3]
+[app-debug.apk Android #0-3] 1) Local reminders delivers the notification and opens the event when it is tapped
+[app-debug.apk Android #0-3] expect(received).toBe(expected) // Object.is equality
+
+Expected: true
+Received: false
+[app-debug.apk Android #0-3] Error: expect(received).toBe(expected) // Object.is equality
+[app-debug.apk Android #0-3]
+[app-debug.apk Android #0-3] Expected: true
+[app-debug.apk Android #0-3] Received: false
+[app-debug.apk Android #0-3]     at Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/peripherals.e2e.ts:146:40)
+------------------------------------------------------------------
+[app-debug.apk Android #0-4] Running: app-debug.apk on Android
+[app-debug.apk Android #0-4] Session ID: 6d1c2b64-1a01-4348-a1ca-f93725536551
+[app-debug.apk Android #0-4]
+[app-debug.apk Android #0-4] » test/specs/simulation.e2e.ts
+[app-debug.apk Android #0-4] Device simulation
+[app-debug.apk Android #0-4]    ✖ follows the system dark theme and keeps the login usable
+[app-debug.apk Android #0-4]    ✖ copes with a large system font (1.3x and 2.0x) without breaking the layout
+[app-debug.apk Android #0-4]    ✖ works in landscape: the form is reachable and nothing overflows
+[app-debug.apk Android #0-4]    ✖ shows progress and still signs the user up on a slow 3G connection
+[app-debug.apk Android #0-4]
+[app-debug.apk Android #0-4] 4 failing (56.6s)
+[app-debug.apk Android #0-4]
+[app-debug.apk Android #0-4] 1) Device simulation follows the system dark theme and keeps the login usable
+[app-debug.apk Android #0-4] Page background did not turn dark
+[app-debug.apk Android #0-4] Error: Page background did not turn dark
+[app-debug.apk Android #0-4]     at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/simulation.e2e.ts:56:5)
+[app-debug.apk Android #0-4]
+[app-debug.apk Android #0-4] 2) Device simulation copes with a large system font (1.3x and 2.0x) without breaking the layout
+[app-debug.apk Android #0-4] Cannot read properties of null (reading 'buttonHeight')
+[app-debug.apk Android #0-4] TypeError: Cannot read properties of null (reading 'buttonHeight')
+[app-debug.apk Android #0-4]     at Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/simulation.e2e.ts:73:92)
+[app-debug.apk Android #0-4]
+[app-debug.apk Android #0-4] 3) Device simulation works in landscape: the form is reachable and nothing overflows
+[app-debug.apk Android #0-4] waitUntil condition failed with the following reason: WebDriverError: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[app-debug.apk Android #0-4] Error: waitUntil condition failed with the following reason: WebDriverError: no such window: target window already closed
+[app-debug.apk Android #0-4] from unknown error: web view not found
+[app-debug.apk Android #0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[app-debug.apk Android #0-4]     ---
+[app-debug.apk Android #0-4] from unknown error: web view not found
+[app-debug.apk Android #0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[app-debug.apk Android #0-4]     at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/simulation.e2e.ts:83:5)
+[app-debug.apk Android #0-4]
+[app-debug.apk Android #0-4] 4) Device simulation shows progress and still signs the user up on a slow 3G connection
+[app-debug.apk Android #0-4] waitUntil condition failed with the following reason: WebDriverError: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[app-debug.apk Android #0-4] Error: waitUntil condition failed with the following reason: WebDriverError: no such window: target window already closed
+[app-debug.apk Android #0-4] from unknown error: web view not found
+[app-debug.apk Android #0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[app-debug.apk Android #0-4]     at async Browser.browser.waitUntil.timeout.timeout (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/ionic.ts:90:18)
+[app-debug.apk Android #0-4]     ---
+[app-debug.apk Android #0-4] from unknown error: web view not found
+[app-debug.apk Android #0-4]   (Session info: chrome=145.0.7632.218) when running "execute/sync" with method "POST"
+[app-debug.apk Android #0-4]     at async waitForPath (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/ionic.ts:89:3)
+[app-debug.apk Android #0-4]     at async LoginPage.waitForOpen (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/pageobjects/login.page.ts:6:5)
+[app-debug.apk Android #0-4]     at async signUpFreshUser (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/session.ts:10:3)
+[app-debug.apk Android #0-4]     at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/simulation.e2e.ts:102:5)
+------------------------------------------------------------------
+[app-debug.apk Android #0-5] Running: app-debug.apk on Android
+[app-debug.apk Android #0-5] Session ID: c5c0a589-e569-4d0d-b7a1-08f869454a40
+[app-debug.apk Android #0-5]
+[app-debug.apk Android #0-5] » test/specs/smoke.e2e.ts
+[app-debug.apk Android #0-5] Smoke: app launch
+[app-debug.apk Android #0-5]    ✓ exposes a debuggable WebView context
+[app-debug.apk Android #0-5]    ✓ renders the Ionic app shell
+[app-debug.apk Android #0-5]
+[app-debug.apk Android #0-5] 2 passing (4.1s)
+
+
+Spec Files:	 4 passed, 2 failed, 6 total (100% completed) in 00:08:06  
+

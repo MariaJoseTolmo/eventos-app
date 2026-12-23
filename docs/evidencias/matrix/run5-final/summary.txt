@@ -1,0 +1,4 @@
+# 2026-12-22 21:50:14 gpu=host
+Pixel_7_API_34 | Android 14 (API 34) | WebView com.google.android.webview, 113.0.5672.136 | 50 passed | 0 failed | 4 skipped | 527s | ANR 0 | PASS
+Pixel_10_Pro | Android 17 (API 37) | WebView com.google.android.webview, 159.0.8154.107 | 50 passed | 0 failed | 4 skipped | 477s | ANR 0 | PASS
+Pixel_3a_API_29 | Android 10 (API 29) | WebView com.google.android.webview, 74.0.3729.185 | 5 passed | 0 failed | 49 skipped | 51s | ANR 0 | PASS

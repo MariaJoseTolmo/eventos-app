@@ -1,0 +1,190 @@
+
+Execution of 2 workers started at 2026-12-22T22:44:46.226Z
+
+[0-0] RUNNING in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/auth.e2e.ts
+[0-0] Error in "Authentication and profile.Register and session.registers a new user and lands on the events tab"
+Error: .ion-page:not(.ion-page-hidden) [data-testid="events-page"] not visible after 15000ms
+    at async waitForVisible (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/visibility.ts:79:3)
+    at async EventsPage.waitForOpen (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/pageobjects/events.page.ts:13:5)
+    at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/auth.e2e.ts:59:7)
+[0-0] Error in "Authentication and profile.Register and session.keeps a signed-in user out of the login page (GuestGuard)"
+Error: Expected route /app/events
+    at async waitForPath (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/ionic.ts:89:3)
+    at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/auth.e2e.ts:64:7)
+[0-0] Error in "Authentication and profile.Register and session.logs out from the profile tab and returns to login"
+Error: .ion-page:not(.ion-page-hidden) [data-testid="tab-profile"] not clickable after 15000ms
+    at async waitForClickable (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/visibility.ts:86:3)
+    at async clickWhenReady (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/visibility.ts:94:3)
+    at async tap (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/ionic.ts:84:3)
+    at async EventsPage.openProfileTab (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/pageobjects/events.page.ts:17:5)
+    at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/auth.e2e.ts:68:7)
+[0-0] Error in "Authentication and profile.Register and session.blocks the private area without a session (AuthGuard)"
+Error: Expected route /login
+    at async waitForPath (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/ionic.ts:89:3)
+    at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/auth.e2e.ts:76:7)
+[0-0] Error in "Authentication and profile.Login.rejects an empty form"
+Error: .ion-page:not(.ion-page-hidden) [data-testid="login-email"] input not clickable after 15000ms
+    at async waitForClickable (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/visibility.ts:86:3)
+    at async fillIonInput (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/ionic.ts:24:3)
+    at async LoginPage.login (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/pageobjects/login.page.ts:11:5)
+    at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/auth.e2e.ts:82:7)
+[0-0] Error in "Authentication and profile.Login.rejects a wrong password with a friendly error"
+Error: .ion-page:not(.ion-page-hidden) [data-testid="login-email"] input not clickable after 15000ms
+    at async waitForClickable (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/visibility.ts:86:3)
+    at async fillIonInput (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/ionic.ts:24:3)
+    at async LoginPage.login (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/pageobjects/login.page.ts:11:5)
+    at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/auth.e2e.ts:88:7)
+[0-0] Error in "Authentication and profile.Login.rejects an unknown e-mail"
+Error: .ion-page:not(.ion-page-hidden) [data-testid="login-email"] input not clickable after 15000ms
+    at async waitForClickable (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/visibility.ts:86:3)
+    at async fillIonInput (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/ionic.ts:24:3)
+    at async LoginPage.login (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/pageobjects/login.page.ts:11:5)
+    at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/auth.e2e.ts:93:7)
+[0-0] Error in "Authentication and profile.Login.signs in with valid credentials"
+Error: .ion-page:not(.ion-page-hidden) [data-testid="login-email"] input not clickable after 15000ms
+    at async waitForClickable (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/visibility.ts:86:3)
+    at async fillIonInput (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/ionic.ts:24:3)
+    at async LoginPage.login (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/pageobjects/login.page.ts:11:5)
+    at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/auth.e2e.ts:98:7)
+[0-0] Error in "Authentication and profile.Profile.shows the registered e-mail and display name"
+Error: .ion-page:not(.ion-page-hidden) [data-testid="tab-profile"] not clickable after 15000ms
+    at async waitForClickable (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/visibility.ts:86:3)
+    at async clickWhenReady (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/visibility.ts:94:3)
+    at async tap (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/ionic.ts:84:3)
+    at async EventsPage.openProfileTab (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/pageobjects/events.page.ts:17:5)
+    at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/auth.e2e.ts:105:7)
+[0-0] Error in "Authentication and profile.Profile.persists profile changes after logging out and back in"
+Error: .ion-page:not(.ion-page-hidden) [data-testid="profile-name"] input not clickable after 15000ms
+    at async waitForClickable (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/visibility.ts:86:3)
+    at async fillIonInput (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/ionic.ts:24:3)
+    at async ProfilePage.update (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/pageobjects/profile.page.ts:21:5)
+    at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/auth.e2e.ts:112:7)
+[0-0] FAILED in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/auth.e2e.ts
+[0-1] RUNNING in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/smoke.e2e.ts
+[0-1] PASSED in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/smoke.e2e.ts
+
+ "spec" Reporter:
+------------------------------------------------------------------
+[app-debug.apk Android #0-0] Running: app-debug.apk on Android
+[app-debug.apk Android #0-0] Session ID: 8ad62099-fc2c-4ee8-979f-40cdb5899f5d
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] » test/specs/auth.e2e.ts
+[app-debug.apk Android #0-0] Authentication and profile
+[app-debug.apk Android #0-0]     Register validation
+[app-debug.apk Android #0-0]        ✓ rejects an empty form
+[app-debug.apk Android #0-0]        ✓ rejects a password shorter than 8 characters
+[app-debug.apk Android #0-0]        ✓ rejects mismatching password confirmation
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0]     Register and session
+[app-debug.apk Android #0-0]        ✖ registers a new user and lands on the events tab
+[app-debug.apk Android #0-0]        ✖ keeps a signed-in user out of the login page (GuestGuard)
+[app-debug.apk Android #0-0]        ✖ logs out from the profile tab and returns to login
+[app-debug.apk Android #0-0]        ✖ blocks the private area without a session (AuthGuard)
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0]     Login
+[app-debug.apk Android #0-0]        ✖ rejects an empty form
+[app-debug.apk Android #0-0]        ✖ rejects a wrong password with a friendly error
+[app-debug.apk Android #0-0]        ✖ rejects an unknown e-mail
+[app-debug.apk Android #0-0]        ✖ signs in with valid credentials
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0]     Profile
+[app-debug.apk Android #0-0]        ✖ shows the registered e-mail and display name
+[app-debug.apk Android #0-0]        ✖ persists profile changes after logging out and back in
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] 3 passing (3m 5.8s)
+[app-debug.apk Android #0-0] 10 failing
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] 1) Register and session registers a new user and lands on the events tab
+[app-debug.apk Android #0-0] .ion-page:not(.ion-page-hidden) [data-testid="events-page"] not visible after 15000ms
+[app-debug.apk Android #0-0] Error: .ion-page:not(.ion-page-hidden) [data-testid="events-page"] not visible after 15000ms
+[app-debug.apk Android #0-0]     at async waitForVisible (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/visibility.ts:79:3)
+[app-debug.apk Android #0-0]     at async EventsPage.waitForOpen (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/pageobjects/events.page.ts:13:5)
+[app-debug.apk Android #0-0]     at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/auth.e2e.ts:59:7)
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] 2) Register and session keeps a signed-in user out of the login page (GuestGuard)
+[app-debug.apk Android #0-0] Expected route /app/events
+[app-debug.apk Android #0-0] Error: Expected route /app/events
+[app-debug.apk Android #0-0]     at async waitForPath (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/ionic.ts:89:3)
+[app-debug.apk Android #0-0]     at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/auth.e2e.ts:64:7)
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] 3) Register and session logs out from the profile tab and returns to login
+[app-debug.apk Android #0-0] .ion-page:not(.ion-page-hidden) [data-testid="tab-profile"] not clickable after 15000ms
+[app-debug.apk Android #0-0] Error: .ion-page:not(.ion-page-hidden) [data-testid="tab-profile"] not clickable after 15000ms
+[app-debug.apk Android #0-0]     at async waitForClickable (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/visibility.ts:86:3)
+[app-debug.apk Android #0-0]     at async clickWhenReady (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/visibility.ts:94:3)
+[app-debug.apk Android #0-0]     at async tap (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/ionic.ts:84:3)
+[app-debug.apk Android #0-0]     at async EventsPage.openProfileTab (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/pageobjects/events.page.ts:17:5)
+[app-debug.apk Android #0-0]     at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/auth.e2e.ts:68:7)
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] 4) Register and session blocks the private area without a session (AuthGuard)
+[app-debug.apk Android #0-0] Expected route /login
+[app-debug.apk Android #0-0] Error: Expected route /login
+[app-debug.apk Android #0-0]     at async waitForPath (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/ionic.ts:89:3)
+[app-debug.apk Android #0-0]     at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/auth.e2e.ts:76:7)
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] 5) Login rejects an empty form
+[app-debug.apk Android #0-0] .ion-page:not(.ion-page-hidden) [data-testid="login-email"] input not clickable after 15000ms
+[app-debug.apk Android #0-0] Error: .ion-page:not(.ion-page-hidden) [data-testid="login-email"] input not clickable after 15000ms
+[app-debug.apk Android #0-0]     at async waitForClickable (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/visibility.ts:86:3)
+[app-debug.apk Android #0-0]     at async fillIonInput (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/ionic.ts:24:3)
+[app-debug.apk Android #0-0]     at async LoginPage.login (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/pageobjects/login.page.ts:11:5)
+[app-debug.apk Android #0-0]     at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/auth.e2e.ts:82:7)
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] 6) Login rejects a wrong password with a friendly error
+[app-debug.apk Android #0-0] .ion-page:not(.ion-page-hidden) [data-testid="login-email"] input not clickable after 15000ms
+[app-debug.apk Android #0-0] Error: .ion-page:not(.ion-page-hidden) [data-testid="login-email"] input not clickable after 15000ms
+[app-debug.apk Android #0-0]     at async waitForClickable (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/visibility.ts:86:3)
+[app-debug.apk Android #0-0]     at async fillIonInput (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/ionic.ts:24:3)
+[app-debug.apk Android #0-0]     at async LoginPage.login (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/pageobjects/login.page.ts:11:5)
+[app-debug.apk Android #0-0]     at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/auth.e2e.ts:88:7)
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] 7) Login rejects an unknown e-mail
+[app-debug.apk Android #0-0] .ion-page:not(.ion-page-hidden) [data-testid="login-email"] input not clickable after 15000ms
+[app-debug.apk Android #0-0] Error: .ion-page:not(.ion-page-hidden) [data-testid="login-email"] input not clickable after 15000ms
+[app-debug.apk Android #0-0]     at async waitForClickable (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/visibility.ts:86:3)
+[app-debug.apk Android #0-0]     at async fillIonInput (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/ionic.ts:24:3)
+[app-debug.apk Android #0-0]     at async LoginPage.login (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/pageobjects/login.page.ts:11:5)
+[app-debug.apk Android #0-0]     at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/auth.e2e.ts:93:7)
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] 8) Login signs in with valid credentials
+[app-debug.apk Android #0-0] .ion-page:not(.ion-page-hidden) [data-testid="login-email"] input not clickable after 15000ms
+[app-debug.apk Android #0-0] Error: .ion-page:not(.ion-page-hidden) [data-testid="login-email"] input not clickable after 15000ms
+[app-debug.apk Android #0-0]     at async waitForClickable (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/visibility.ts:86:3)
+[app-debug.apk Android #0-0]     at async fillIonInput (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/ionic.ts:24:3)
+[app-debug.apk Android #0-0]     at async LoginPage.login (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/pageobjects/login.page.ts:11:5)
+[app-debug.apk Android #0-0]     at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/auth.e2e.ts:98:7)
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] 9) Profile shows the registered e-mail and display name
+[app-debug.apk Android #0-0] .ion-page:not(.ion-page-hidden) [data-testid="tab-profile"] not clickable after 15000ms
+[app-debug.apk Android #0-0] Error: .ion-page:not(.ion-page-hidden) [data-testid="tab-profile"] not clickable after 15000ms
+[app-debug.apk Android #0-0]     at async waitForClickable (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/visibility.ts:86:3)
+[app-debug.apk Android #0-0]     at async clickWhenReady (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/visibility.ts:94:3)
+[app-debug.apk Android #0-0]     at async tap (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/ionic.ts:84:3)
+[app-debug.apk Android #0-0]     at async EventsPage.openProfileTab (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/pageobjects/events.page.ts:17:5)
+[app-debug.apk Android #0-0]     at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/auth.e2e.ts:105:7)
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] 10) Profile persists profile changes after logging out and back in
+[app-debug.apk Android #0-0] .ion-page:not(.ion-page-hidden) [data-testid="profile-name"] input not clickable after 15000ms
+[app-debug.apk Android #0-0] Error: .ion-page:not(.ion-page-hidden) [data-testid="profile-name"] input not clickable after 15000ms
+[app-debug.apk Android #0-0]     at async waitForClickable (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/visibility.ts:86:3)
+[app-debug.apk Android #0-0]     at async fillIonInput (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/ionic.ts:24:3)
+[app-debug.apk Android #0-0]     at async ProfilePage.update (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/pageobjects/profile.page.ts:21:5)
+[app-debug.apk Android #0-0]     at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/auth.e2e.ts:112:7)
+------------------------------------------------------------------
+[app-debug.apk Android #0-1] Running: app-debug.apk on Android
+[app-debug.apk Android #0-1] Session ID: ad8e4885-76e7-48a7-bee2-9cab29507f62
+[app-debug.apk Android #0-1]
+[app-debug.apk Android #0-1] » test/specs/smoke.e2e.ts
+[app-debug.apk Android #0-1] Smoke: app launch
+[app-debug.apk Android #0-1]    ✓ exposes a debuggable WebView context
+[app-debug.apk Android #0-1]    ✓ renders the Ionic app shell
+[app-debug.apk Android #0-1]
+[app-debug.apk Android #0-1] 2 passing (4.9s)
+
+
+Spec Files:	 1 passed, 1 failed, 2 total (100% completed) in 00:03:38  
+
+
+real	3m43.887s
+user	0m11.205s
+sys	0m1.859s

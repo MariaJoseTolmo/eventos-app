@@ -169,27 +169,47 @@ export function describeOutcome(outcome: ReminderOutcome): string | null {
 
 const settingsKey = (userId: string) => `reminder_settings:${userId}`;
 
+const DEFAULT_SETTINGS: ReminderSettings = { minutes: DEFAULT_REMINDER_MINUTES, enabled: true };
+
+async function readCachedSettings(userId: string): Promise<ReminderSettings | null> {
+  const { value } = await Preferences.get({ key: settingsKey(userId) });
+  if (!value) return null;
+  try {
+    return JSON.parse(value) as ReminderSettings;
+  } catch {
+    return null; // corrupted: treat as missing
+  }
+}
+
+/** Remembers the reminder preferences on the device (called whenever the profile is read or saved). */
+export async function cacheReminderSettings(userId: string, settings: ReminderSettings): Promise<void> {
+  await Preferences.set({ key: settingsKey(userId), value: JSON.stringify(settings) });
+}
+
+/** Reads the profile and refreshes the local copy. Throws when the profile cannot be reached. */
+async function fetchReminderSettings(userId: string): Promise<ReminderSettings> {
+  const profile = await getProfile(userId);
+  const settings = { minutes: profile.reminder_minutes, enabled: profile.notifications_enabled };
+  await cacheReminderSettings(userId, settings);
+  return settings;
+}
+
 /**
- * Reminder preferences from the profile. The last value read is kept on the device so a reminder
- * can still be scheduled (with the right lead time) while offline.
+ * Reminder preferences, local copy first (stale-while-revalidate).
+ * Saving an event used to wait for a Supabase round-trip just to learn the lead time: online it
+ * added latency to every save and offline it blocked the save button until the request timed out
+ * (about 8 s on the API 37 emulator, BUG-018). The device copy is kept fresh by the profile
+ * screen, and a background refresh picks up changes made on another device.
+ * Only a user with no local copy waits for the network, and not even then when the device is offline.
  */
 export async function getReminderSettings(userId: string): Promise<ReminderSettings> {
-  try {
-    const profile = await getProfile(userId);
-    const settings = { minutes: profile.reminder_minutes, enabled: profile.notifications_enabled };
-    await Preferences.set({ key: settingsKey(userId), value: JSON.stringify(settings) });
-    return settings;
-  } catch {
-    const { value } = await Preferences.get({ key: settingsKey(userId) });
-    if (value) {
-      try {
-        return JSON.parse(value) as ReminderSettings;
-      } catch {
-        // corrupted: fall through to the defaults
-      }
-    }
-    return { minutes: DEFAULT_REMINDER_MINUTES, enabled: true };
+  const cached = await readCachedSettings(userId);
+  if (cached) {
+    void fetchReminderSettings(userId).catch(() => undefined);
+    return cached;
   }
+  if (typeof navigator !== 'undefined' && navigator.onLine === false) return DEFAULT_SETTINGS;
+  return fetchReminderSettings(userId).catch(() => DEFAULT_SETTINGS);
 }
 
 /** Profile-aware convenience used after saving an event. */

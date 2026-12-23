@@ -1,0 +1,1 @@
+GLES: Google (ATI Technologies Inc.), Android Emulator OpenGL ES Translator (AMD Radeon Pro 5300M OpenGL Engine), OpenGL ES 3.0 (4.1 ATI-6.1.13)

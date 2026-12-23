@@ -1,0 +1,85 @@
+{
+  "base": "http://localhost:4173",
+  "scheme": "light",
+  "tags": [
+    "wcag2a",
+    "wcag2aa",
+    "wcag21a",
+    "wcag21aa",
+    "wcag22aa"
+  ],
+  "results": [
+    {
+      "screen": "login",
+      "url": "/login",
+      "passes": 19,
+      "violations": [
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "help": "Elements must have their visible text as part of their accessible name",
+          "nodes": [
+            "#login-go-register,a"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "screen": "register",
+      "url": "/register",
+      "passes": 21,
+      "violations": [
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "help": "Elements must have their visible text as part of their accessible name",
+          "nodes": [
+            "#login-go-register,a"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "screen": "events (empty)",
+      "url": "/app/events",
+      "passes": 22,
+      "violations": []
+    },
+    {
+      "screen": "event form",
+      "url": "/app/events/new",
+      "passes": 24,
+      "violations": []
+    },
+    {
+      "screen": "events (with item)",
+      "url": "/app/events",
+      "passes": 23,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": [
+            "ion-label > p"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "screen": "event detail",
+      "url": "/app/events/add14f28-e3a2-40e8-ae04-4f453154e7fb",
+      "passes": 26,
+      "violations": []
+    },
+    {
+      "screen": "profile",
+      "url": "/app/profile",
+      "passes": 24,
+      "violations": []
+    }
+  ]
+}

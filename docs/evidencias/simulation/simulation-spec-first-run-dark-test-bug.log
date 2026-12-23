@@ -1,0 +1,47 @@
+
+Execution of 1 workers started at 2026-12-22T23:45:57.332Z
+
+[0-0] RUNNING in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/simulation.e2e.ts
+[0-0] Error in "Device simulation.follows the system dark theme and keeps the login usable"
+Error: expect(received).toBeGreaterThan(expected)
+
+Matcher error: received value must be a number or bigint
+
+Received has value: null
+    at Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/simulation.e2e.ts:54:39)
+[0-0] [sim] font 1.3x: button text 14px -> 18.2px, button height 36px -> 36px
+[0-0] [sim] font 2x: button text 14px -> 28px, button height 36px -> 44px
+[0-0] [sim] sign-up on UMTS took 6978 ms
+[0-0] FAILED in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/simulation.e2e.ts
+
+ "spec" Reporter:
+------------------------------------------------------------------
+[app-debug.apk Android #0-0] Running: app-debug.apk on Android
+[app-debug.apk Android #0-0] Session ID: 61166d4d-aa49-418e-ae63-66b7d78e2ed5
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] » test/specs/simulation.e2e.ts
+[app-debug.apk Android #0-0] Device simulation
+[app-debug.apk Android #0-0]    ✖ follows the system dark theme and keeps the login usable
+[app-debug.apk Android #0-0]    ✓ scales text live with the system font size (1.3x, 2.0x) without losing form data or breaking the layout
+[app-debug.apk Android #0-0]    ✓ works in landscape: the form is reachable and nothing overflows
+[app-debug.apk Android #0-0]    ✓ shows progress and still signs the user up on a slow 3G connection
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] 3 passing (23.6s)
+[app-debug.apk Android #0-0] 1 failing
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] 1) Device simulation follows the system dark theme and keeps the login usable
+[app-debug.apk Android #0-0] expect(received).toBeGreaterThan(expected)
+
+Matcher error: received value must be a number or bigint
+
+Received has value: null
+[app-debug.apk Android #0-0] Error: expect(received).toBeGreaterThan(expected)
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] Matcher error: received value must be a number or bigint
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] Received has value: null
+[app-debug.apk Android #0-0]     at Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/simulation.e2e.ts:54:39)
+
+
+Spec Files:	 0 passed, 1 failed, 1 total (100% completed) in 00:00:41  
+

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="2" failures="0" errors="0" skipped="0">
+  <testsuite name="Smoke app launch" timestamp="2026-12-22T19:22:23" time="6.174" tests="2" failures="0" errors="0" skipped="0">
+    <properties>
+      <property name="specId" value="0"/>
+      <property name="suiteName" value="Smoke: app launch"/>
+      <property name="capabilities" value="android.emulator-5554"/>
+      <property name="file" value="file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/smoke.e2e.ts"/>
+    </properties>
+    <testcase classname="android.emulator-5554.Smoke:_app_launch" name="exposes a debuggable WebView context" time="5.073">
+      <system-out><![CDATA[
+COMMAND: GET /session/efa65b79-6f19-4fdc-a812-77089f9281f1/contexts - {}
+RESULT: {}
+COMMAND: POST /session/efa65b79-6f19-4fdc-a812-77089f9281f1/context - {"name":"WEBVIEW_cl.ipss.eventos"}
+RESULT: {"name":"WEBVIEW_cl.ipss.eventos"}
+COMMAND: GET /session/efa65b79-6f19-4fdc-a812-77089f9281f1/context - {}
+RESULT: {}
+COMMAND: GET /session/efa65b79-6f19-4fdc-a812-77089f9281f1/contexts - {}
+RESULT: {}
+COMMAND: POST /session/efa65b79-6f19-4fdc-a812-77089f9281f1/context - {"name":"WEBVIEW_cl.ipss.eventos"}
+RESULT: {"name":"WEBVIEW_cl.ipss.eventos"}
+]]></system-out>
+    </testcase>
+    <testcase classname="android.emulator-5554.Smoke:_app_launch" name="renders the Ionic app shell" time="1.099">
+      <system-out><![CDATA[
+COMMAND: GET /session/efa65b79-6f19-4fdc-a812-77089f9281f1/contexts - {}
+RESULT: {}
+COMMAND: POST /session/efa65b79-6f19-4fdc-a812-77089f9281f1/context - {"name":"WEBVIEW_cl.ipss.eventos"}
+RESULT: {"name":"WEBVIEW_cl.ipss.eventos"}
+COMMAND: POST /session/efa65b79-6f19-4fdc-a812-77089f9281f1/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/efa65b79-6f19-4fdc-a812-77089f9281f1/elements - {"using":"css selector","value":"ion-app"}
+RESULT: {"using":"css selector","value":"ion-app"}
+COMMAND: POST /session/efa65b79-6f19-4fdc-a812-77089f9281f1/elements - {"using":"css selector","value":"ion-app"}
+RESULT: {"using":"css selector","value":"ion-app"}
+COMMAND: GET /session/efa65b79-6f19-4fdc-a812-77089f9281f1/element/f.6E6BE73E21BC40A5D70018519F265552.d.3C9E88BDB340459BC610E58158B58D24.e.8/name - {}
+RESULT: {}
+COMMAND: POST /session/efa65b79-6f19-4fdc-a812-77089f9281f1/elements - {"using":"css selector","value":"ion-app"}
+RESULT: {"using":"css selector","value":"ion-app"}
+COMMAND: GET /session/efa65b79-6f19-4fdc-a812-77089f9281f1/contexts - {}
+RESULT: {}
+COMMAND: POST /session/efa65b79-6f19-4fdc-a812-77089f9281f1/context - {"name":"WEBVIEW_cl.ipss.eventos"}
+RESULT: {"name":"WEBVIEW_cl.ipss.eventos"}
+COMMAND: DELETE /session/efa65b79-6f19-4fdc-a812-77089f9281f1 - {}
+RESULT: {}
+]]></system-out>
+    </testcase>
+  </testsuite>
+</testsuites>

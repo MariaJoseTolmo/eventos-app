@@ -1,0 +1,5 @@
+12-22 19:26:21.576  2234  2234 F DEBUG   : pid: 2218, ppid: 1, tid: 2218, name: android.hardwar  >>> /vendor/bin/hw/android.hardware.uwb-service <<<
+12-22 19:26:21.576  2234  2234 F DEBUG   : Abort message: 'failed to open the serial device: Os { code: 6, kind: Uncategorized, message: "No such device or address" }'
+12-22 19:26:26.939  2326  2326 F DEBUG   : pid: 2300, ppid: 1, tid: 2300, name: android.hardwar  >>> /vendor/bin/hw/android.hardware.uwb-service <<<
+12-22 19:26:26.939  2326  2326 F DEBUG   : Abort message: 'failed to open the serial device: Os { code: 6, kind: Uncategorized, message: "No such device or address" }'
+71 crashes (SIGABRT, android.hardware.uwb-service) in a ~5-minute events spec run on Pixel_10_Pro API 37

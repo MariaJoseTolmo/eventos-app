@@ -1,0 +1,196 @@
+
+Execution of 5 workers started at 2026-12-22T22:03:19.893Z
+
+[0-0] RUNNING in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/auth.e2e.ts
+[0-0] 2026-12-22T22:07:16.270Z ERROR webdriver: WebDriverError: invalid session id: session deleted as the browser has closed the connection
+[0-0] from disconnected: Unable to receive message from renderer
+[0-0]   (Session info: chrome=149.0.7827.5) when running "element/f.ED7B95F7F3B3A6CE48C12C5C6F088F34.d.0D1A2763CE7E71A108BB34FEAC406AB9.e.1023/clear" with method "POST"
+[0-0] Could not capture failure screenshot: <ref *1> Error: spawnSync /Users/mariajosetolmo/Library/Android/sdk/platform-tools/adb ENOBUFS
+[0-0]     at Object.spawnSync (node:internal/child_process:1160:20)
+[0-0]     at spawnSync (node:child_process:928:24)
+[0-0]     at execFileSync (node:child_process:971:15)
+[0-0]     at Object.afterTest (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/wdio.conf.ts:76:21)
+[0-0]     at <anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/node_modules/@wdio/utils/build/index.js:1213:22)
+[0-0]     at new Promise (<anonymous>)
+[0-0]     at <anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/node_modules/@wdio/utils/build/index.js:1210:45)
+[0-0]     at Array.map (<anonymous>)
+[0-0]     at executeHooksWithArgs (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/node_modules/@wdio/utils/build/index.js:1210:31)
+[0-0]     at Context.testFrameworkFnWrapper (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/node_modules/@wdio/utils/build/index.js:1763:44) {
+[0-0]   errno: -55,
+[0-0]   code: 'ENOBUFS',
+[0-0]   syscall: 'spawnSync /Users/mariajosetolmo/Library/Android/sdk/platform-tools/adb',
+[0-0]   path: '/Users/mariajosetolmo/Library/Android/sdk/platform-tools/adb',
+[0-0]   spawnargs: [ '-s', 'emulator-5554', 'exec-out', 'screencap', '-p' ],
+[0-0]   error: [Circular *1],
+[0-0]   status: null,
+[0-0]   signal: 'SIGTERM',
+[0-0]   output: [
+[0-0]     null,
+[0-0]     <Buffer 89 50 4e 47 0d 0a 1a 0a 00 00 00 0d 49 48 44 52 00 00 05 00 00 00 0b 28 08 06 00 00 00 a3 24 03 f1 00 00 00 04 73 42 49 54 08 08 08 08 7c 08 64 88 00 ... 1066532 more bytes>,
+[0-0]     <Buffer >
+[0-0]   ],
+[0-0]   pid: 47315,
+[0-0]   stdout: <Buffer 89 50 4e 47 0d 0a 1a 0a 00 00 00 0d 49 48 44 52 00 00 05 00 00 00 0b 28 08 06 00 00 00 a3 24 03 f1 00 00 00 04 73 42 49 54 08 08 08 08 7c 08 64 88 00 ... 1066532 more bytes>,
+[0-0]   stderr: <Buffer >
+[0-0] }
+[0-0] invalid session id in "Authentication and profile.Profile.persists profile changes after logging out and back in"
+invalid session id: WebDriverError: invalid session id: session deleted as the browser has closed the connection
+from disconnected: Unable to receive message from renderer
+  (Session info: chrome=149.0.7827.5) when running "element/f.ED7B95F7F3B3A6CE48C12C5C6F088F34.d.0D1A2763CE7E71A108BB34FEAC406AB9.e.1023/clear" with method "POST"
+    at async fillIonInput (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/ionic.ts:26:3)
+    at async ProfilePage.update (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/pageobjects/profile.page.ts:22:5)
+    at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/auth.e2e.ts:112:7)
+[0-0] FAILED in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/auth.e2e.ts
+[0-1] RUNNING in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/compat.e2e.ts
+[0-1] PASSED in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/compat.e2e.ts
+[0-2] RUNNING in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/events.e2e.ts
+[0-2] Error in "Events.Offline-first.creates an event offline: it appears at once with a pending badge"
+Error: Expected route /app/events
+    at async waitForPath (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/ionic.ts:89:3)
+    at async EventsPage.waitForOpen (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/pageobjects/events.page.ts:12:5)
+    at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/events.e2e.ts:129:7)
+[0-2] FAILED in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/events.e2e.ts
+[0-3] RUNNING in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/peripherals.e2e.ts
+[0-3] 2026-12-22T22:16:07.155Z WARN webdriver: Request encountered a stale element - terminating request
+[0-3] 2026-12-22T22:16:19.040Z WARN webdriver: Request encountered a stale element - terminating request
+[0-3] Geocoding status: "Ubicación obtenida y dirección encontrada." -> place: "Virginia Opazo 17, Santiago"
+[0-3] Map link opened in: com.android.chrome
+[0-3] Captured photo: 960x1280
+[0-3] PASSED in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/peripherals.e2e.ts
+[0-4] RUNNING in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/smoke.e2e.ts
+[0-4] PASSED in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/smoke.e2e.ts
+
+ "spec" Reporter:
+------------------------------------------------------------------
+[app-debug.apk Android #0-0] Running: app-debug.apk on Android
+[app-debug.apk Android #0-0] Session ID: 0673ac00-1922-4891-94e1-c7f3d9a1554d
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] » test/specs/auth.e2e.ts
+[app-debug.apk Android #0-0] Authentication and profile
+[app-debug.apk Android #0-0]     Register validation
+[app-debug.apk Android #0-0]        ✓ rejects an empty form
+[app-debug.apk Android #0-0]        ✓ rejects a password shorter than 8 characters
+[app-debug.apk Android #0-0]        ✓ rejects mismatching password confirmation
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0]     Register and session
+[app-debug.apk Android #0-0]        ✓ registers a new user and lands on the events tab
+[app-debug.apk Android #0-0]        ✓ keeps a signed-in user out of the login page (GuestGuard)
+[app-debug.apk Android #0-0]        ✓ logs out from the profile tab and returns to login
+[app-debug.apk Android #0-0]        ✓ blocks the private area without a session (AuthGuard)
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0]     Login
+[app-debug.apk Android #0-0]        ✓ rejects an empty form
+[app-debug.apk Android #0-0]        ✓ rejects a wrong password with a friendly error
+[app-debug.apk Android #0-0]        ✓ rejects an unknown e-mail
+[app-debug.apk Android #0-0]        ✓ signs in with valid credentials
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0]     Profile
+[app-debug.apk Android #0-0]        ✓ shows the registered e-mail and display name
+[app-debug.apk Android #0-0]        ✖ persists profile changes after logging out and back in
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] 12 passing (3m 0.8s)
+[app-debug.apk Android #0-0] 1 failing
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] 1) Profile persists profile changes after logging out and back in
+[app-debug.apk Android #0-0] WebDriverError: invalid session id: session deleted as the browser has closed the connection
+from disconnected: Unable to receive message from renderer
+  (Session info: chrome=149.0.7827.5) when running "element/f.ED7B95F7F3B3A6CE48C12C5C6F088F34.d.0D1A2763CE7E71A108BB34FEAC406AB9.e.1023/clear" with method "POST"
+[app-debug.apk Android #0-0] invalid session id: WebDriverError: invalid session id: session deleted as the browser has closed the connection
+[app-debug.apk Android #0-0] from disconnected: Unable to receive message from renderer
+[app-debug.apk Android #0-0]   (Session info: chrome=149.0.7827.5) when running "element/f.ED7B95F7F3B3A6CE48C12C5C6F088F34.d.0D1A2763CE7E71A108BB34FEAC406AB9.e.1023/clear" with method "POST"
+[app-debug.apk Android #0-0]     at async fillIonInput (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/ionic.ts:26:3)
+[app-debug.apk Android #0-0]     at async ProfilePage.update (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/pageobjects/profile.page.ts:22:5)
+[app-debug.apk Android #0-0]     at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/auth.e2e.ts:112:7)
+------------------------------------------------------------------
+[app-debug.apk Android #0-1] Running: app-debug.apk on Android
+[app-debug.apk Android #0-1] Session ID: e6bed6b0-712f-49f9-b85d-1cd52db23af9
+[app-debug.apk Android #0-1]
+[app-debug.apk Android #0-1] » test/specs/compat.e2e.ts
+[app-debug.apk Android #0-1] WebView compatibility guard
+[app-debug.apk Android #0-1]    - shows the "update WebView" page instead of the app
+[app-debug.apk Android #0-1]    - tells the user the detected and the required WebView version
+[app-debug.apk Android #0-1]    - offers a link to update Android System WebView
+[app-debug.apk Android #0-1]    - does not load the Ionic app at all
+[app-debug.apk Android #0-1]
+[app-debug.apk Android #0-1] 4 skipped (36.5s)
+------------------------------------------------------------------
+[app-debug.apk Android #0-2] Running: app-debug.apk on Android
+[app-debug.apk Android #0-2] Session ID: aff852ba-b94e-43f8-933b-d97e3722ece5
+[app-debug.apk Android #0-2]
+[app-debug.apk Android #0-2] » test/specs/events.e2e.ts
+[app-debug.apk Android #0-2] Events
+[app-debug.apk Android #0-2]     Empty state and validation
+[app-debug.apk Android #0-2]        ✓ shows the empty state for a new user
+[app-debug.apk Android #0-2]        ✓ rejects an empty title
+[app-debug.apk Android #0-2]        ✓ rejects a title over 120 characters
+[app-debug.apk Android #0-2]        ✓ rejects an end date before the start
+[app-debug.apk Android #0-2]
+[app-debug.apk Android #0-2]     CRUD online
+[app-debug.apk Android #0-2]        ✓ creates an event and shows it in the list
+[app-debug.apk Android #0-2]        ✓ opens the detail with the saved data
+[app-debug.apk Android #0-2]        ✓ edits the event and reflects the change in detail and list
+[app-debug.apk Android #0-2]        ✓ keeps the event when the delete confirmation is cancelled
+[app-debug.apk Android #0-2]        ✓ deletes the event after confirming
+[app-debug.apk Android #0-2]
+[app-debug.apk Android #0-2]     Offline-first
+[app-debug.apk Android #0-2]        ✓ shows the offline banner when connectivity is lost
+[app-debug.apk Android #0-2]        ✖ creates an event offline: it appears at once with a pending badge
+[app-debug.apk Android #0-2]        ✓ syncs automatically on reconnect: the badge and banner disappear
+[app-debug.apk Android #0-2]        ✓ keeps the synced event after reloading the app
+[app-debug.apk Android #0-2]
+[app-debug.apk Android #0-2] 12 passing (2m 54.5s)
+[app-debug.apk Android #0-2] 1 failing
+[app-debug.apk Android #0-2]
+[app-debug.apk Android #0-2] 1) Offline-first creates an event offline: it appears at once with a pending badge
+[app-debug.apk Android #0-2] Expected route /app/events
+[app-debug.apk Android #0-2] Error: Expected route /app/events
+[app-debug.apk Android #0-2]     at async waitForPath (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/ionic.ts:89:3)
+[app-debug.apk Android #0-2]     at async EventsPage.waitForOpen (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/pageobjects/events.page.ts:12:5)
+[app-debug.apk Android #0-2]     at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/events.e2e.ts:129:7)
+------------------------------------------------------------------
+[app-debug.apk Android #0-3] Running: app-debug.apk on Android
+[app-debug.apk Android #0-3] Session ID: 4531b074-5428-4d48-b0a0-9b1bd48338e7
+[app-debug.apk Android #0-3]
+[app-debug.apk Android #0-3] » test/specs/peripherals.e2e.ts
+[app-debug.apk Android #0-3] Peripherals
+[app-debug.apk Android #0-3]     Local reminders
+[app-debug.apk Android #0-3]        ✓ saves the event and explains the problem when the notification permission is denied
+[app-debug.apk Android #0-3]        ✓ schedules the reminder once the permission is granted
+[app-debug.apk Android #0-3]        ✓ reschedules (does not duplicate) the reminder when the event is edited
+[app-debug.apk Android #0-3]        ✓ cancels the reminder when the event is deleted
+[app-debug.apk Android #0-3]        ✓ delivers the notification and opens the event when it is tapped
+[app-debug.apk Android #0-3]
+[app-debug.apk Android #0-3]     GPS and reverse geocoding
+[app-debug.apk Android #0-3]        ✓ shows a clear message and keeps the form usable when the location permission is denied
+[app-debug.apk Android #0-3]        ✓ fills the coordinates and the place name from the emulator GPS
+[app-debug.apk Android #0-3]        ✓ shows the saved coordinates and an OpenStreetMap link in the detail
+[app-debug.apk Android #0-3]        ✓ opens the map link outside the app (system browser)
+[app-debug.apk Android #0-3]        ✓ falls back to "lat, lng" as the place when there is no connection to look the address up
+[app-debug.apk Android #0-3]        ✓ does not overwrite a place name the user typed by hand
+[app-debug.apk Android #0-3]
+[app-debug.apk Android #0-3]     Share and calendar export
+[app-debug.apk Android #0-3]        ✓ opens the system share sheet
+[app-debug.apk Android #0-3]        ✓ writes a valid RFC 5545 file to the cache and offers it to the calendar apps
+[app-debug.apk Android #0-3]
+[app-debug.apk Android #0-3]     Camera and event photo
+[app-debug.apk Android #0-3]        ✓ explains the problem and offers a retry when the camera permission is denied
+[app-debug.apk Android #0-3]        ✓ takes a photo with the emulator camera and shows the preview
+[app-debug.apk Android #0-3]        ✓ uploads the photo on save and shows it in the detail through a signed URL
+[app-debug.apk Android #0-3]        ✓ shows the thumbnail in the list
+[app-debug.apk Android #0-3]        ✓ disables the photo controls with an explanation while offline
+[app-debug.apk Android #0-3]
+[app-debug.apk Android #0-3] 18 passing (9m 29s)
+------------------------------------------------------------------
+[app-debug.apk Android #0-4] Running: app-debug.apk on Android
+[app-debug.apk Android #0-4] Session ID: efa65b79-6f19-4fdc-a812-77089f9281f1
+[app-debug.apk Android #0-4]
+[app-debug.apk Android #0-4] » test/specs/smoke.e2e.ts
+[app-debug.apk Android #0-4] Smoke: app launch
+[app-debug.apk Android #0-4]    ✓ exposes a debuggable WebView context
+[app-debug.apk Android #0-4]    ✓ renders the Ionic app shell
+[app-debug.apk Android #0-4]
+[app-debug.apk Android #0-4] 2 passing (8.9s)
+
+
+Spec Files:	 3 passed, 2 failed, 5 total (100% completed) in 00:19:12  
+

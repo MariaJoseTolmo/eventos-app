@@ -8,10 +8,9 @@ const REPORTS_DIR = path.resolve(__dirname, 'reports', DEVICE_NAME);
 const ADB = path.join(process.env.ANDROID_HOME ?? '', 'platform-tools', 'adb');
 const APP_WEBVIEW = 'WEBVIEW_cl.ipss.eventos';
 
-const APK_PATH = path.resolve(
-  __dirname,
-  '../android/app/build/outputs/apk/debug/app-debug.apk',
-);
+// APK_PATH lets a run target another build (e.g. the previous APK for a before/after comparison).
+const APK_PATH =
+  process.env.APK_PATH ?? path.resolve(__dirname, '../android/app/build/outputs/apk/debug/app-debug.apk');
 
 export const config: WebdriverIO.Config = {
   runner: 'local',
@@ -73,7 +72,10 @@ export const config: WebdriverIO.Config = {
       const stamp = new Date().toISOString().replace(/[-:]/g, '').replace(/\..+/, '');
       const name = `${stamp}_${test.parent} - ${test.title}`.replace(/[^\w-]+/g, '_').slice(0, 140);
       try {
-        const png = execFileSync(ADB, ['-s', UDID, 'exec-out', 'screencap', '-p']);
+        const png = execFileSync(ADB, ['-s', UDID, 'exec-out', 'screencap', '-p'], {
+          // A 1280x2856 PNG is ~1 MB: above the 1 MiB default it fails with ENOBUFS (BUG-018).
+          maxBuffer: 32 * 1024 * 1024,
+        });
         writeFileSync(path.join(dir, `${name}.png`), png);
       } catch (err) {
         console.warn('Could not capture failure screenshot:', err);

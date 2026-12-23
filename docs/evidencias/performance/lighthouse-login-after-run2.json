@@ -1,0 +1,20 @@
+{
+  "lighthouse": "13.9.1",
+  "url": "http://localhost:4173/login",
+  "form": "mobile",
+  "throttling": "simulate",
+  "scores": {
+    "performance": 1,
+    "accessibility": 1,
+    "bestPractices": 1
+  },
+  "metrics": {
+    "fcp_ms": 755.4293,
+    "lcp_ms": 755.4293,
+    "tbt_ms": 41.5,
+    "speedIndex_ms": 1695.0004743101838,
+    "cls": 0,
+    "transfer_bytes": 487249,
+    "bootup_ms": 322.68000000000035
+  }
+}

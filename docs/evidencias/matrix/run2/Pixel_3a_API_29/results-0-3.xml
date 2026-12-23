@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="18" failures="0" errors="0" skipped="18">
+  <testsuite name="Peripherals" timestamp="2026-12-22T20:41:30" time="0.681" tests="0" failures="0" errors="0" skipped="0">
+    <properties>
+      <property name="specId" value="0"/>
+      <property name="suiteName" value="Peripherals"/>
+      <property name="capabilities" value="android.emulator-5554"/>
+      <property name="file" value="file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/peripherals.e2e.ts"/>
+    </properties>
+  </testsuite>
+  <testsuite name="Local reminders" timestamp="2026-12-22T20:41:30" time="0.001" tests="5" failures="0" errors="0" skipped="5">
+    <properties>
+      <property name="specId" value="0"/>
+      <property name="suiteName" value="Local reminders"/>
+      <property name="capabilities" value="android.emulator-5554"/>
+      <property name="file" value="file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/peripherals.e2e.ts"/>
+    </properties>
+    <testcase classname="android.emulator-5554.Peripherals.Local_reminders" name="saves the event and explains the problem when the notification permission is denied" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname="android.emulator-5554.Peripherals.Local_reminders" name="schedules the reminder once the permission is granted" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname="android.emulator-5554.Peripherals.Local_reminders" name="reschedules does not duplicate the reminder when the event is edited" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname="android.emulator-5554.Peripherals.Local_reminders" name="cancels the reminder when the event is deleted" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname="android.emulator-5554.Peripherals.Local_reminders" name="delivers the notification and opens the event when it is tapped" time="0">
+      <skipped/>
+    </testcase>
+  </testsuite>
+  <testsuite name="GPS and reverse geocoding" timestamp="2026-12-22T20:41:30" time="0.001" tests="6" failures="0" errors="0" skipped="6">
+    <properties>
+      <property name="specId" value="0"/>
+      <property name="suiteName" value="GPS and reverse geocoding"/>
+      <property name="capabilities" value="android.emulator-5554"/>
+      <property name="file" value="file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/peripherals.e2e.ts"/>
+    </properties>
+    <testcase classname="android.emulator-5554.Peripherals.GPS_and_reverse_geocoding" name="shows a clear message and keeps the form usable when the location permission is denied" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname="android.emulator-5554.Peripherals.GPS_and_reverse_geocoding" name="fills the coordinates and the place name from the emulator GPS" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname="android.emulator-5554.Peripherals.GPS_and_reverse_geocoding" name="shows the saved coordinates and an OpenStreetMap link in the detail" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname="android.emulator-5554.Peripherals.GPS_and_reverse_geocoding" name="opens the map link outside the app system browser" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname="android.emulator-5554.Peripherals.GPS_and_reverse_geocoding" name="falls back to lat lng as the place when there is no connection to look the address up" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname="android.emulator-5554.Peripherals.GPS_and_reverse_geocoding" name="does not overwrite a place name the user typed by hand" time="0">
+      <skipped/>
+    </testcase>
+  </testsuite>
+  <testsuite name="Share and calendar export" timestamp="2026-12-22T20:41:30" time="0" tests="2" failures="0" errors="0" skipped="2">
+    <properties>
+      <property name="specId" value="0"/>
+      <property name="suiteName" value="Share and calendar export"/>
+      <property name="capabilities" value="android.emulator-5554"/>
+      <property name="file" value="file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/peripherals.e2e.ts"/>
+    </properties>
+    <testcase classname="android.emulator-5554.Peripherals.Share_and_calendar_export" name="opens the system share sheet" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname="android.emulator-5554.Peripherals.Share_and_calendar_export" name="writes a valid RFC 5545 file to the cache and offers it to the calendar apps" time="0">
+      <skipped/>
+    </testcase>
+  </testsuite>
+  <testsuite name="Camera and event photo" timestamp="2026-12-22T20:41:30" time="0" tests="5" failures="0" errors="0" skipped="5">
+    <properties>
+      <property name="specId" value="0"/>
+      <property name="suiteName" value="Camera and event photo"/>
+      <property name="capabilities" value="android.emulator-5554"/>
+      <property name="file" value="file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/peripherals.e2e.ts"/>
+    </properties>
+    <testcase classname="android.emulator-5554.Peripherals.Camera_and_event_photo" name="explains the problem and offers a retry when the camera permission is denied" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname="android.emulator-5554.Peripherals.Camera_and_event_photo" name="takes a photo with the emulator camera and shows the preview" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname="android.emulator-5554.Peripherals.Camera_and_event_photo" name="uploads the photo on save and shows it in the detail through a signed URL" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname="android.emulator-5554.Peripherals.Camera_and_event_photo" name="shows the thumbnail in the list" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname="android.emulator-5554.Peripherals.Camera_and_event_photo" name="disables the photo controls with an explanation while offline" time="0">
+      <skipped/>
+      <system-out><![CDATA[
+COMMAND: DELETE /session/ce7e94db-7d89-403a-a3f5-2f4b18971865 - {}
+RESULT: {}
+]]></system-out>
+    </testcase>
+  </testsuite>
+</testsuites>

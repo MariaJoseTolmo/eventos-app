@@ -1,0 +1,40 @@
+dist/assets/location-button-legacy-CbFFzp-6.js    234.45 kB │ gzip:  74.25 kB
+dist/assets/index-legacy-Dcy4Iqwv.js            1,772.07 kB │ gzip: 410.55 kB
+
+[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+transforming...
+✓ 318 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                              2.87 kB │ gzip:   1.13 kB
+dist/assets/index-DDjGjPr2.css              51.78 kB │ gzip:   7.96 kB
+dist/assets/web-ImMvlHbb.js                  0.36 kB │ gzip:   0.24 kB
+dist/assets/p-DgfX_kGQ-BheXXTm7.js           0.41 kB │ gzip:   0.29 kB
+dist/assets/p-DQIk47ka-Ux_3YgVg.js           0.57 kB │ gzip:   0.41 kB
+dist/assets/web-Bl2Y589y.js                  1.10 kB │ gzip:   0.54 kB
+dist/assets/web-BSbFq7Vj.js                  1.19 kB │ gzip:   0.54 kB
+dist/assets/p-BnUNNOyH-_jpW_9cj.js           1.53 kB │ gzip:   0.77 kB
+dist/assets/web-Di3SJNKT.js                  2.14 kB │ gzip:   0.87 kB
+dist/assets/web-D7xY6kD4.js                  4.43 kB │ gzip:   1.28 kB
+dist/assets/p-DiBxeQ_C-IO_5w3mn.js           4.59 kB │ gzip:   1.97 kB
+dist/assets/web-DIkccumX.js                  8.43 kB │ gzip:   2.81 kB
+dist/assets/location-button-DehciwIE.js    226.44 kB │ gzip:  71.88 kB
+dist/assets/index-CU1NoQ2n.js            1,709.82 kB │ gzip: 397.38 kB
+
+[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 8.60s
+[PLUGIN_TIMINGS] JavaScript callbacks ran for 8.0s of the 8.6s build (93%).
+
+  total  %build  calls    avg   max  callback
+   7.8s     90%     24  323ms  6.2s  plugin vite:legacy-post-process · renderChunk
+
+Learn more at https://rolldown.rs/reference/InputOptions.checks#bundlertimings
+

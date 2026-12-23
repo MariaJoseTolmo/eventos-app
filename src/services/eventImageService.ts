@@ -156,14 +156,59 @@ const signedUrlCache = new Map<string, CachedUrl>();
 /** Refresh a minute early so an image never starts loading with an about-to-expire URL. */
 const EXPIRY_MARGIN_MS = 60_000;
 
-/** Signed URL for a stored path, cached in memory so list rows do not re-sign on every render. */
-export async function getSignedImageUrl(path: string, now = Date.now()): Promise<string | null> {
+interface PendingSign {
+  resolvers: ((url: string | null) => void)[];
+}
+let pendingSigns = new Map<string, PendingSign>();
+
+function cacheSigned(path: string, url: string, now: number): void {
+  signedUrlCache.set(path, { url, expiresAt: now + SIGNED_URL_TTL_SECONDS * 1000 });
+}
+
+/** Signs every path requested during the same tick with ONE request (createSignedUrls). */
+async function flushSignQueue(now: number): Promise<void> {
+  const batch = pendingSigns;
+  pendingSigns = new Map();
+  const paths = [...batch.keys()];
+  const settle = (path: string, url: string | null) => batch.get(path)?.resolvers.forEach((resolve) => resolve(url));
+  try {
+    const storage = supabase.storage.from(IMAGE_BUCKET);
+    if (paths.length === 1) {
+      const { data, error } = await storage.createSignedUrl(paths[0], SIGNED_URL_TTL_SECONDS);
+      if (!error && data?.signedUrl) cacheSigned(paths[0], data.signedUrl, now);
+      settle(paths[0], !error && data?.signedUrl ? data.signedUrl : null);
+      return;
+    }
+    const { data, error } = await storage.createSignedUrls(paths, SIGNED_URL_TTL_SECONDS);
+    const byPath = new Map((error ? [] : (data ?? [])).map((item) => [item.path, item.signedUrl]));
+    for (const path of paths) {
+      const url = byPath.get(path) ?? null;
+      if (url) cacheSigned(path, url, now);
+      settle(path, url);
+    }
+  } catch {
+    paths.forEach((path) => settle(path, null));
+  }
+}
+
+/**
+ * Signed URL for a stored path, cached in memory so list rows do not re-sign on every render.
+ * Requests made in the same tick (every row of the events list mounts together) are coalesced into
+ * a single createSignedUrls call: N rows cost 1 round-trip instead of N.
+ */
+export function getSignedImageUrl(path: string, now = Date.now()): Promise<string | null> {
   const cached = signedUrlCache.get(path);
-  if (cached && cached.expiresAt - EXPIRY_MARGIN_MS > now) return cached.url;
-  const { data, error } = await supabase.storage.from(IMAGE_BUCKET).createSignedUrl(path, SIGNED_URL_TTL_SECONDS);
-  if (error || !data?.signedUrl) return null;
-  signedUrlCache.set(path, { url: data.signedUrl, expiresAt: now + SIGNED_URL_TTL_SECONDS * 1000 });
-  return data.signedUrl;
+  if (cached && cached.expiresAt - EXPIRY_MARGIN_MS > now) return Promise.resolve(cached.url);
+  return new Promise((resolve) => {
+    const queued = pendingSigns.get(path);
+    if (queued) {
+      queued.resolvers.push(resolve);
+      return;
+    }
+    const first = pendingSigns.size === 0;
+    pendingSigns.set(path, { resolvers: [resolve] });
+    if (first) queueMicrotask(() => void flushSignQueue(now));
+  });
 }
 
 export const clearSignedUrlCache = (): void => signedUrlCache.clear();

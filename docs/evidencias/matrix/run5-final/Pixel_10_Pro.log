@@ -1,0 +1,149 @@
+
+Execution of 6 workers started at 2026-12-23T01:00:44.759Z
+
+[0-0] RUNNING in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/auth.e2e.ts
+[0-0] PASSED in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/auth.e2e.ts
+[0-1] RUNNING in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/compat.e2e.ts
+[0-1] PASSED in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/compat.e2e.ts
+[0-2] RUNNING in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/events.e2e.ts
+[0-2] [perf] offline save took 1891 ms
+[0-2] PASSED in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/events.e2e.ts
+[0-3] RUNNING in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/peripherals.e2e.ts
+[0-3] Geocoding status: "Ubicación obtenida y dirección encontrada." -> place: "Virginia Opazo 17, Santiago"
+[0-3] Map link opened in: com.android.chrome
+[0-3] Captured photo: 960x1280
+[0-3] PASSED in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/peripherals.e2e.ts
+[0-4] RUNNING in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/simulation.e2e.ts
+[0-4] [sim] font 1.3x: button text 14px -> 18.2px, button height 36px -> 36px
+[0-4] [sim] font 2x: button text 14px -> 28px, button height 36px -> 44px
+[0-4] [sim] sign-up on UMTS took 5571 ms
+[0-4] PASSED in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/simulation.e2e.ts
+[0-5] RUNNING in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/smoke.e2e.ts
+[0-5] PASSED in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/smoke.e2e.ts
+
+ "spec" Reporter:
+------------------------------------------------------------------
+[app-debug.apk Android #0-0] Running: app-debug.apk on Android
+[app-debug.apk Android #0-0] Session ID: 7d1ac5fd-aa68-44b1-bc52-8c2564998b1f
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] » test/specs/auth.e2e.ts
+[app-debug.apk Android #0-0] Authentication and profile
+[app-debug.apk Android #0-0]     Register validation
+[app-debug.apk Android #0-0]        ✓ rejects an empty form
+[app-debug.apk Android #0-0]        ✓ rejects a password shorter than 8 characters
+[app-debug.apk Android #0-0]        ✓ rejects mismatching password confirmation
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0]     Register and session
+[app-debug.apk Android #0-0]        ✓ registers a new user and lands on the events tab
+[app-debug.apk Android #0-0]        ✓ keeps a signed-in user out of the login page (GuestGuard)
+[app-debug.apk Android #0-0]        ✓ logs out from the profile tab and returns to login
+[app-debug.apk Android #0-0]        ✓ blocks the private area without a session (AuthGuard)
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0]     Login
+[app-debug.apk Android #0-0]        ✓ rejects an empty form
+[app-debug.apk Android #0-0]        ✓ rejects a wrong password with a friendly error
+[app-debug.apk Android #0-0]        ✓ rejects an unknown e-mail
+[app-debug.apk Android #0-0]        ✓ signs in with valid credentials
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0]     Profile
+[app-debug.apk Android #0-0]        ✓ shows the registered e-mail and display name
+[app-debug.apk Android #0-0]        ✓ persists profile changes after logging out and back in
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] 13 passing (53.2s)
+------------------------------------------------------------------
+[app-debug.apk Android #0-1] Running: app-debug.apk on Android
+[app-debug.apk Android #0-1] Session ID: 356737c3-1896-40d8-9430-c8939de96367
+[app-debug.apk Android #0-1]
+[app-debug.apk Android #0-1] » test/specs/compat.e2e.ts
+[app-debug.apk Android #0-1] WebView compatibility guard
+[app-debug.apk Android #0-1]    - shows the "update WebView" page instead of the app
+[app-debug.apk Android #0-1]    - tells the user the detected and the required WebView version
+[app-debug.apk Android #0-1]    - offers a link to update Android System WebView
+[app-debug.apk Android #0-1]    - does not load the Ionic app at all
+[app-debug.apk Android #0-1]
+[app-debug.apk Android #0-1] 4 skipped (3.1s)
+------------------------------------------------------------------
+[app-debug.apk Android #0-2] Running: app-debug.apk on Android
+[app-debug.apk Android #0-2] Session ID: 71fdf5da-900f-4011-bc9c-2c40531467d7
+[app-debug.apk Android #0-2]
+[app-debug.apk Android #0-2] » test/specs/events.e2e.ts
+[app-debug.apk Android #0-2] Events
+[app-debug.apk Android #0-2]     Empty state and validation
+[app-debug.apk Android #0-2]        ✓ shows the empty state for a new user
+[app-debug.apk Android #0-2]        ✓ rejects an empty title
+[app-debug.apk Android #0-2]        ✓ rejects a title over 120 characters
+[app-debug.apk Android #0-2]        ✓ rejects an end date before the start
+[app-debug.apk Android #0-2]
+[app-debug.apk Android #0-2]     CRUD online
+[app-debug.apk Android #0-2]        ✓ creates an event and shows it in the list
+[app-debug.apk Android #0-2]        ✓ opens the detail with the saved data
+[app-debug.apk Android #0-2]        ✓ edits the event and reflects the change in detail and list
+[app-debug.apk Android #0-2]        ✓ keeps the event when the delete confirmation is cancelled
+[app-debug.apk Android #0-2]        ✓ deletes the event after confirming
+[app-debug.apk Android #0-2]
+[app-debug.apk Android #0-2]     Offline-first
+[app-debug.apk Android #0-2]        ✓ shows the offline banner when connectivity is lost
+[app-debug.apk Android #0-2]        ✓ creates an event offline: it appears at once with a pending badge
+[app-debug.apk Android #0-2]        ✓ syncs automatically on reconnect: the badge and banner disappear
+[app-debug.apk Android #0-2]        ✓ keeps the synced event after reloading the app
+[app-debug.apk Android #0-2]
+[app-debug.apk Android #0-2] 13 passing (45.2s)
+------------------------------------------------------------------
+[app-debug.apk Android #0-3] Running: app-debug.apk on Android
+[app-debug.apk Android #0-3] Session ID: ffc5f6e4-c9cb-4fcf-b502-21c296957656
+[app-debug.apk Android #0-3]
+[app-debug.apk Android #0-3] » test/specs/peripherals.e2e.ts
+[app-debug.apk Android #0-3] Peripherals
+[app-debug.apk Android #0-3]     Local reminders
+[app-debug.apk Android #0-3]        ✓ saves the event and explains the problem when the notification permission is denied
+[app-debug.apk Android #0-3]        ✓ schedules the reminder once the permission is granted
+[app-debug.apk Android #0-3]        ✓ reschedules (does not duplicate) the reminder when the event is edited
+[app-debug.apk Android #0-3]        ✓ cancels the reminder when the event is deleted
+[app-debug.apk Android #0-3]        ✓ delivers the notification and opens the event when it is tapped
+[app-debug.apk Android #0-3]
+[app-debug.apk Android #0-3]     GPS and reverse geocoding
+[app-debug.apk Android #0-3]        ✓ shows a clear message and keeps the form usable when the location permission is denied
+[app-debug.apk Android #0-3]        ✓ fills the coordinates and the place name from the emulator GPS
+[app-debug.apk Android #0-3]        ✓ shows the saved coordinates and an OpenStreetMap link in the detail
+[app-debug.apk Android #0-3]        ✓ opens the map link outside the app (system browser)
+[app-debug.apk Android #0-3]        ✓ falls back to "lat, lng" as the place when there is no connection to look the address up
+[app-debug.apk Android #0-3]        ✓ does not overwrite a place name the user typed by hand
+[app-debug.apk Android #0-3]
+[app-debug.apk Android #0-3]     Share and calendar export
+[app-debug.apk Android #0-3]        ✓ opens the system share sheet
+[app-debug.apk Android #0-3]        ✓ writes a valid RFC 5545 file to the cache and offers it to the calendar apps
+[app-debug.apk Android #0-3]
+[app-debug.apk Android #0-3]     Camera and event photo
+[app-debug.apk Android #0-3]        ✓ explains the problem and offers a retry when the camera permission is denied
+[app-debug.apk Android #0-3]        ✓ takes a photo with the emulator camera and shows the preview
+[app-debug.apk Android #0-3]        ✓ uploads the photo on save and shows it in the detail through a signed URL
+[app-debug.apk Android #0-3]        ✓ shows the thumbnail in the list
+[app-debug.apk Android #0-3]        ✓ disables the photo controls with an explanation while offline
+[app-debug.apk Android #0-3]
+[app-debug.apk Android #0-3] 18 passing (4m 19.9s)
+------------------------------------------------------------------
+[app-debug.apk Android #0-4] Running: app-debug.apk on Android
+[app-debug.apk Android #0-4] Session ID: 33e77863-ca12-46c5-805a-80641615246d
+[app-debug.apk Android #0-4]
+[app-debug.apk Android #0-4] » test/specs/simulation.e2e.ts
+[app-debug.apk Android #0-4] Device simulation
+[app-debug.apk Android #0-4]    ✓ follows the system dark theme and keeps the login usable
+[app-debug.apk Android #0-4]    ✓ scales text live with the system font size (1.3x, 2.0x) without losing form data or breaking the layout
+[app-debug.apk Android #0-4]    ✓ works in landscape: the form is reachable and nothing overflows
+[app-debug.apk Android #0-4]    ✓ shows progress and still signs the user up on a slow 3G connection
+[app-debug.apk Android #0-4]
+[app-debug.apk Android #0-4] 4 passing (20.6s)
+------------------------------------------------------------------
+[app-debug.apk Android #0-5] Running: app-debug.apk on Android
+[app-debug.apk Android #0-5] Session ID: 1ed99db8-0281-4b19-a1b9-1d88fad59e4b
+[app-debug.apk Android #0-5]
+[app-debug.apk Android #0-5] » test/specs/smoke.e2e.ts
+[app-debug.apk Android #0-5] Smoke: app launch
+[app-debug.apk Android #0-5]    ✓ exposes a debuggable WebView context
+[app-debug.apk Android #0-5]    ✓ renders the Ionic app shell
+[app-debug.apk Android #0-5]
+[app-debug.apk Android #0-5] 2 passing (4.5s)
+
+
+Spec Files:	 6 passed, 6 total (100% completed) in 00:07:51  
+

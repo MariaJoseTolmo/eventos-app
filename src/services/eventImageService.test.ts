@@ -30,7 +30,7 @@ const camera = Camera as unknown as Record<
   jest.Mock
 >;
 const storageFrom = supabase.storage.from as unknown as jest.Mock;
-const bucket = { upload: jest.fn(), remove: jest.fn(), createSignedUrl: jest.fn() };
+const bucket = { upload: jest.fn(), remove: jest.fn(), createSignedUrl: jest.fn(), createSignedUrls: jest.fn() };
 
 const USER = 'u-1';
 const EVENT = 'e-1';
@@ -222,6 +222,36 @@ describe('getSignedImageUrl', () => {
     await getSignedImageUrl('u-1/e-1.jpg', 1);
 
     expect(bucket.createSignedUrl).toHaveBeenCalledTimes(2);
+  });
+
+  it('coalesces the rows of one list into a single createSignedUrls request (BUG-021)', async () => {
+    const paths = Array.from({ length: 10 }, (_, i) => `u-1/e-${i}.jpg`);
+    bucket.createSignedUrls.mockResolvedValue({
+      data: paths.map((path) => ({ path, signedUrl: `https://signed/${path}`, error: null })),
+      error: null,
+    });
+
+    const urls = await Promise.all(paths.map((path) => getSignedImageUrl(path, 0)));
+
+    expect(urls).toEqual(paths.map((path) => `https://signed/${path}`));
+    expect(bucket.createSignedUrls).toHaveBeenCalledTimes(1);
+    expect(bucket.createSignedUrl).not.toHaveBeenCalled();
+    // and they are cached afterwards
+    await getSignedImageUrl(paths[3], 1);
+    expect(bucket.createSignedUrls).toHaveBeenCalledTimes(1);
+  });
+
+  it('shares one request between callers asking for the same path in the same tick', async () => {
+    bucket.createSignedUrl.mockResolvedValue({ data: { signedUrl: 'https://signed/1' }, error: null });
+    const results = await Promise.all([getSignedImageUrl('same.jpg', 0), getSignedImageUrl('same.jpg', 0)]);
+    expect(results).toEqual(['https://signed/1', 'https://signed/1']);
+    expect(bucket.createSignedUrl).toHaveBeenCalledTimes(1);
+  });
+
+  it('resolves every row with null when the batch request fails', async () => {
+    bucket.createSignedUrls.mockResolvedValue({ data: null, error: { message: 'offline' } });
+    const urls = await Promise.all([getSignedImageUrl('a.jpg', 0), getSignedImageUrl('b.jpg', 0)]);
+    expect(urls).toEqual([null, null]);
   });
 
   it('returns null when signing fails (e.g. offline)', async () => {

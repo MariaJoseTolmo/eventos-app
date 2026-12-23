@@ -1,0 +1,55 @@
+{
+  "base": "http://localhost:4173",
+  "scheme": "dark",
+  "tags": [
+    "wcag2a",
+    "wcag2aa",
+    "wcag21a",
+    "wcag21aa",
+    "wcag22aa"
+  ],
+  "results": [
+    {
+      "screen": "login",
+      "url": "/login",
+      "passes": 19,
+      "violations": []
+    },
+    {
+      "screen": "register",
+      "url": "/register",
+      "passes": 20,
+      "violations": []
+    },
+    {
+      "screen": "events (empty)",
+      "url": "/app/events",
+      "passes": 22,
+      "violations": []
+    },
+    {
+      "screen": "event form",
+      "url": "/app/events/new",
+      "passes": 24,
+      "violations": []
+    },
+    {
+      "screen": "events (with item)",
+      "url": "/app/events",
+      "passes": 23,
+      "violations": []
+    },
+    {
+      "screen": "event detail",
+      "url": "/app/events/16c80055-197b-4676-a84a-f2c9a301e516",
+      "passes": 25,
+      "violations": []
+    },
+    {
+      "screen": "profile",
+      "url": "/app/profile",
+      "passes": 24,
+      "violations": []
+    }
+  ]
+}

@@ -22,7 +22,7 @@ class EventDetailPage {
   async mapLinkHref(): Promise<string> {
     const selector = byTestId('event-detail-map-link');
     await waitForVisible(selector);
-    return (await $(selector)).getAttribute('href');
+    return (await (await $(selector)).getAttribute('href')) ?? '';
   }
 
   async share(): Promise<void> {

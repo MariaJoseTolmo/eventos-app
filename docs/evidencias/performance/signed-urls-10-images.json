@@ -1,0 +1,30 @@
+{
+  "images": 10,
+  "rounds": 7,
+  "perRowParallel": {
+    "requests": 10,
+    "medianMs": 447,
+    "samples": [
+      469,
+      649,
+      212,
+      262,
+      447,
+      239,
+      464
+    ]
+  },
+  "batched": {
+    "requests": 1,
+    "medianMs": 202,
+    "samples": [
+      180,
+      184,
+      738,
+      202,
+      172,
+      205,
+      326
+    ]
+  }
+}

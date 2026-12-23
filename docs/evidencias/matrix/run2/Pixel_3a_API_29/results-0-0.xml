@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="13" failures="0" errors="0" skipped="13">
+  <testsuite name="Authentication and profile" timestamp="2026-12-22T20:41:07" time="0.906" tests="0" failures="0" errors="0" skipped="0">
+    <properties>
+      <property name="specId" value="0"/>
+      <property name="suiteName" value="Authentication and profile"/>
+      <property name="capabilities" value="android.emulator-5554"/>
+      <property name="file" value="file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/auth.e2e.ts"/>
+    </properties>
+  </testsuite>
+  <testsuite name="Register validation" timestamp="2026-12-22T20:41:08" time="0.002" tests="3" failures="0" errors="0" skipped="3">
+    <properties>
+      <property name="specId" value="0"/>
+      <property name="suiteName" value="Register validation"/>
+      <property name="capabilities" value="android.emulator-5554"/>
+      <property name="file" value="file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/auth.e2e.ts"/>
+    </properties>
+    <testcase classname="android.emulator-5554.Authentication_and_profile.Register_validation" name="rejects an empty form" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname="android.emulator-5554.Authentication_and_profile.Register_validation" name="rejects a password shorter than 8 characters" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname="android.emulator-5554.Authentication_and_profile.Register_validation" name="rejects mismatching password confirmation" time="0">
+      <skipped/>
+    </testcase>
+  </testsuite>
+  <testsuite name="Register and session" timestamp="2026-12-22T20:41:08" time="0" tests="4" failures="0" errors="0" skipped="4">
+    <properties>
+      <property name="specId" value="0"/>
+      <property name="suiteName" value="Register and session"/>
+      <property name="capabilities" value="android.emulator-5554"/>
+      <property name="file" value="file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/auth.e2e.ts"/>
+    </properties>
+    <testcase classname="android.emulator-5554.Authentication_and_profile.Register_and_session" name="registers a new user and lands on the events tab" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname="android.emulator-5554.Authentication_and_profile.Register_and_session" name="keeps a signed in user out of the login page GuestGuard" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname="android.emulator-5554.Authentication_and_profile.Register_and_session" name="logs out from the profile tab and returns to login" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname="android.emulator-5554.Authentication_and_profile.Register_and_session" name="blocks the private area without a session AuthGuard" time="0">
+      <skipped/>
+    </testcase>
+  </testsuite>
+  <testsuite name="Login" timestamp="2026-12-22T20:41:08" time="0" tests="4" failures="0" errors="0" skipped="4">
+    <properties>
+      <property name="specId" value="0"/>
+      <property name="suiteName" value="Login"/>
+      <property name="capabilities" value="android.emulator-5554"/>
+      <property name="file" value="file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/auth.e2e.ts"/>
+    </properties>
+    <testcase classname="android.emulator-5554.Authentication_and_profile.Login" name="rejects an empty form" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname="android.emulator-5554.Authentication_and_profile.Login" name="rejects a wrong password with a friendly error" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname="android.emulator-5554.Authentication_and_profile.Login" name="rejects an unknown e mail" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname="android.emulator-5554.Authentication_and_profile.Login" name="signs in with valid credentials" time="0">
+      <skipped/>
+    </testcase>
+  </testsuite>
+  <testsuite name="Profile" timestamp="2026-12-22T20:41:08" time="0" tests="2" failures="0" errors="0" skipped="2">
+    <properties>
+      <property name="specId" value="0"/>
+      <property name="suiteName" value="Profile"/>
+      <property name="capabilities" value="android.emulator-5554"/>
+      <property name="file" value="file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/auth.e2e.ts"/>
+    </properties>
+    <testcase classname="android.emulator-5554.Authentication_and_profile.Profile" name="shows the registered e mail and display name" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname="android.emulator-5554.Authentication_and_profile.Profile" name="persists profile changes after logging out and back in" time="0">
+      <skipped/>
+      <system-out><![CDATA[
+COMMAND: DELETE /session/b796bf78-9851-4a80-992b-03d60d6238f7 - {}
+RESULT: {}
+]]></system-out>
+    </testcase>
+  </testsuite>
+</testsuites>

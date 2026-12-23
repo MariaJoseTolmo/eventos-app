@@ -1,0 +1,16 @@
+WebView    name='Eventos'                                  focusable
+View       name=''                                         clickable
+TextView   name='Iniciar sesión'                           
+View       name=''                                         clickable
+View       name=''                                         clickable
+View       name=''                                         clickable
+EditText   name='Correo electrónico'                       clickable,focusable
+View       name=''                                         clickable
+View       name=''                                         clickable
+View       name=''                                         clickable
+EditText   name='Contraseña'                               clickable,focusable,password
+View       name=''                                         clickable
+Button     name='INICIAR SESIÓN'                           clickable,focusable
+View       name=''                                         clickable
+View       name='¿NO TIENES CUENTA? REGÍSTRATE'            clickable,focusable
+TextView   name='¿NO TIENES CUENTA? REGÍSTRATE'            

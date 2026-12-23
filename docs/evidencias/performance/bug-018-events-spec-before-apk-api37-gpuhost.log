@@ -1,0 +1,56 @@
+
+Execution of 1 workers started at 2026-12-22T23:07:00.508Z
+
+[0-0] RUNNING in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/events.e2e.ts
+[0-0] [perf] offline save took 14349 ms
+[0-0] Error in "Events.Offline-first.creates an event offline: it appears at once with a pending badge"
+Error: expect(received).toBeLessThan(expected)
+
+Expected: < 5000
+Received:   14349
+    at Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/events.e2e.ts:137:22)
+[0-0] FAILED in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/events.e2e.ts
+
+ "spec" Reporter:
+------------------------------------------------------------------
+[before.apk Android #0-0] Running: before.apk on Android
+[before.apk Android #0-0] Session ID: 1637c6bc-2fd0-4470-8626-9fad3c668db3
+[before.apk Android #0-0]
+[before.apk Android #0-0] » test/specs/events.e2e.ts
+[before.apk Android #0-0] Events
+[before.apk Android #0-0]     Empty state and validation
+[before.apk Android #0-0]        ✓ shows the empty state for a new user
+[before.apk Android #0-0]        ✓ rejects an empty title
+[before.apk Android #0-0]        ✓ rejects a title over 120 characters
+[before.apk Android #0-0]        ✓ rejects an end date before the start
+[before.apk Android #0-0]
+[before.apk Android #0-0]     CRUD online
+[before.apk Android #0-0]        ✓ creates an event and shows it in the list
+[before.apk Android #0-0]        ✓ opens the detail with the saved data
+[before.apk Android #0-0]        ✓ edits the event and reflects the change in detail and list
+[before.apk Android #0-0]        ✓ keeps the event when the delete confirmation is cancelled
+[before.apk Android #0-0]        ✓ deletes the event after confirming
+[before.apk Android #0-0]
+[before.apk Android #0-0]     Offline-first
+[before.apk Android #0-0]        ✓ shows the offline banner when connectivity is lost
+[before.apk Android #0-0]        ✖ creates an event offline: it appears at once with a pending badge
+[before.apk Android #0-0]        ✓ syncs automatically on reconnect: the badge and banner disappear
+[before.apk Android #0-0]        ✓ keeps the synced event after reloading the app
+[before.apk Android #0-0]
+[before.apk Android #0-0] 12 passing (55.6s)
+[before.apk Android #0-0] 1 failing
+[before.apk Android #0-0]
+[before.apk Android #0-0] 1) Offline-first creates an event offline: it appears at once with a pending badge
+[before.apk Android #0-0] expect(received).toBeLessThan(expected)
+
+Expected: < 5000
+Received:   14349
+[before.apk Android #0-0] Error: expect(received).toBeLessThan(expected)
+[before.apk Android #0-0]
+[before.apk Android #0-0] Expected: < 5000
+[before.apk Android #0-0] Received:   14349
+[before.apk Android #0-0]     at Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/events.e2e.ts:137:22)
+
+
+Spec Files:	 0 passed, 1 failed, 1 total (100% completed) in 00:01:10  
+

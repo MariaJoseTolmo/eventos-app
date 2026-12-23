@@ -1,0 +1,66 @@
+
+Execution of 1 workers started at 2026-12-22T23:49:26.897Z
+
+[0-0] RUNNING in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/peripherals.e2e.ts
+[0-0] [diag] shade source around notification: <?xml version='1.0' encoding='UTF-8' standalone='yes' ?> <hierarchy index="0" class="hierarchy" rotation="0" width="1080" height="2400"> <android.widget.FrameLayout index="0" package="com.android.systemui" class="android.widget.FrameLayout" text="" resource-id="com.android.systemui:id/legacy_window_root" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" long-clickable="false" password="false" scrollable="false" selected="false" bounds="[0,0][1080,2400]" displayed="true" a11y-important="true" screen-reader-focusable="false" drawing-order="0" showing-hint="false" text-entry-key="false" dismissable="false" a11y-focused="false" heading="false" live-region="0" context-clickable="false" content-invalid="false" pane-title="Notification shade." window-id="51"> <android.view.View index="0" package="com.android.systemui" class="android.v
+[0-0] Error in "Peripherals.Local reminders.delivers the notification and opens the event when it is tapped"
+Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: true
+Received: false
+    at Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/peripherals.e2e.ts:151:40)
+[0-0] Geocoding status: "Ubicación obtenida y dirección encontrada." -> place: "Virginia Opazo 17, Santiago"
+[0-0] Map link opened in: com.android.chrome
+[0-0] Captured photo: 960x1280
+[0-0] FAILED in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/peripherals.e2e.ts
+
+ "spec" Reporter:
+------------------------------------------------------------------
+[app-debug.apk Android #0-0] Running: app-debug.apk on Android
+[app-debug.apk Android #0-0] Session ID: ba9908d2-07b5-4d79-9661-b82fdf678658
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] » test/specs/peripherals.e2e.ts
+[app-debug.apk Android #0-0] Peripherals
+[app-debug.apk Android #0-0]     Local reminders
+[app-debug.apk Android #0-0]        ✓ saves the event and explains the problem when the notification permission is denied
+[app-debug.apk Android #0-0]        ✓ schedules the reminder once the permission is granted
+[app-debug.apk Android #0-0]        ✓ reschedules (does not duplicate) the reminder when the event is edited
+[app-debug.apk Android #0-0]        ✓ cancels the reminder when the event is deleted
+[app-debug.apk Android #0-0]        ✖ delivers the notification and opens the event when it is tapped
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0]     GPS and reverse geocoding
+[app-debug.apk Android #0-0]        ✓ shows a clear message and keeps the form usable when the location permission is denied
+[app-debug.apk Android #0-0]        ✓ fills the coordinates and the place name from the emulator GPS
+[app-debug.apk Android #0-0]        ✓ shows the saved coordinates and an OpenStreetMap link in the detail
+[app-debug.apk Android #0-0]        ✓ opens the map link outside the app (system browser)
+[app-debug.apk Android #0-0]        ✓ falls back to "lat, lng" as the place when there is no connection to look the address up
+[app-debug.apk Android #0-0]        ✓ does not overwrite a place name the user typed by hand
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0]     Share and calendar export
+[app-debug.apk Android #0-0]        ✓ opens the system share sheet
+[app-debug.apk Android #0-0]        ✓ writes a valid RFC 5545 file to the cache and offers it to the calendar apps
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0]     Camera and event photo
+[app-debug.apk Android #0-0]        ✓ explains the problem and offers a retry when the camera permission is denied
+[app-debug.apk Android #0-0]        ✓ takes a photo with the emulator camera and shows the preview
+[app-debug.apk Android #0-0]        ✓ uploads the photo on save and shows it in the detail through a signed URL
+[app-debug.apk Android #0-0]        ✓ shows the thumbnail in the list
+[app-debug.apk Android #0-0]        ✓ disables the photo controls with an explanation while offline
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] 17 passing (2m 22.2s)
+[app-debug.apk Android #0-0] 1 failing
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] 1) Local reminders delivers the notification and opens the event when it is tapped
+[app-debug.apk Android #0-0] expect(received).toBe(expected) // Object.is equality
+
+Expected: true
+Received: false
+[app-debug.apk Android #0-0] Error: expect(received).toBe(expected) // Object.is equality
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] Expected: true
+[app-debug.apk Android #0-0] Received: false
+[app-debug.apk Android #0-0]     at Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/peripherals.e2e.ts:151:40)
+
+
+Spec Files:	 0 passed, 1 failed, 1 total (100% completed) in 00:02:34  
+

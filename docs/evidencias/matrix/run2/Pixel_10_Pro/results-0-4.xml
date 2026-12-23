@@ -1,0 +1,415 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="4" failures="4" errors="0" skipped="0">
+  <testsuite name="Device simulation" timestamp="2026-12-22T20:29:17" time="55.574" tests="4" failures="4" errors="0" skipped="0">
+    <properties>
+      <property name="specId" value="0"/>
+      <property name="suiteName" value="Device simulation"/>
+      <property name="capabilities" value="android.emulator-5554"/>
+      <property name="file" value="file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/simulation.e2e.ts"/>
+    </properties>
+    <testcase classname="android.emulator-5554.Device_simulation" name="follows the system dark theme and keeps the login usable" time="11.633">
+      <failure message="Page background did not turn dark"/>
+      <system-out><![CDATA[
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: GET /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/contexts - {}
+RESULT: {}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/context - {"name":"WEBVIEW_cl.ipss.eventos"}
+RESULT: {"name":"WEBVIEW_cl.ipss.eventos"}
+]]></system-out>
+      <system-err><![CDATA[
+Error: Page background did not turn dark
+    at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/simulation.e2e.ts:56:5)
+]]></system-err>
+    </testcase>
+    <testcase classname="android.emulator-5554.Device_simulation" name="copes with a large system font 1 3x and 2 0x without breaking the layout" time="3.958">
+      <failure message="Cannot read properties of null (reading 'buttonHeight')"/>
+      <system-out><![CDATA[
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"login-submit\"]"]}
+RESULT: {"script":"<script> [20 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"login-submit\"]"]}
+COMMAND: GET /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/contexts - {}
+RESULT: {}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/context - {"name":"WEBVIEW_cl.ipss.eventos"}
+RESULT: {"name":"WEBVIEW_cl.ipss.eventos"}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"login-submit\"]"]}
+RESULT: {"script":"<script> [20 bytes]","args":[".ion-page:not(.ion-page-hidden) [data-testid=\"login-submit\"]"]}
+COMMAND: GET /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/contexts - {}
+RESULT: {}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/context - {"name":"WEBVIEW_cl.ipss.eventos"}
+RESULT: {"name":"WEBVIEW_cl.ipss.eventos"}
+]]></system-out>
+      <system-err><![CDATA[
+TypeError: Cannot read properties of null (reading 'buttonHeight')
+    at Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/simulation.e2e.ts:73:92)
+]]></system-err>
+    </testcase>
+    <testcase classname="android.emulator-5554.Device_simulation" name="works in landscape the form is reachable and nothing overflows" time="16.224">
+      <failure message="waitUntil condition failed with the following reason: WebDriverError: no such window: target window already closed&#xA;from unknown error: web view not found&#xA;  (Session info: chrome=159.0.8154.107) when running &quot;execute/sync&quot; with method &quot;POST&quot;"/>
+      <system-out><![CDATA[
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+COMMAND: GET /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/contexts - {}
+RESULT: {}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/context - {"name":"WEBVIEW_cl.ipss.eventos"}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"name":"WEBVIEW_cl.ipss.eventos"}
+]]></system-out>
+      <system-err><![CDATA[
+Error: waitUntil condition failed with the following reason: WebDriverError: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=159.0.8154.107) when running "execute/sync" with method "POST"
+    ---
+from unknown error: web view not found
+  (Session info: chrome=159.0.8154.107) when running "execute/sync" with method "POST"
+    at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/simulation.e2e.ts:83:5)
+]]></system-err>
+    </testcase>
+    <testcase classname="android.emulator-5554.Device_simulation" name="shows progress and still signs the user up on a slow 3G connection" time="16.391">
+      <failure message="waitUntil condition failed with the following reason: WebDriverError: no such window: target window already closed&#xA;from unknown error: web view not found&#xA;  (Session info: chrome=159.0.8154.107) when running &quot;execute/sync&quot; with method &quot;POST&quot;"/>
+      <system-out><![CDATA[
+COMMAND: GET /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/contexts - {}
+RESULT: {}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/context - {"name":"WEBVIEW_cl.ipss.eventos"}
+RESULT: {"name":"WEBVIEW_cl.ipss.eventos"}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+COMMAND: GET /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/contexts - {}
+RESULT: {}
+COMMAND: POST /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd/context - {"name":"WEBVIEW_cl.ipss.eventos"}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"name":"WEBVIEW_cl.ipss.eventos"}
+COMMAND: DELETE /session/c5608c44-ba41-4f17-86f3-13efa2a4b7cd - {}
+RESULT: {}
+]]></system-out>
+      <system-err><![CDATA[
+Error: waitUntil condition failed with the following reason: WebDriverError: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=159.0.8154.107) when running "execute/sync" with method "POST"
+    at async Browser.browser.waitUntil.timeout.timeout (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/ionic.ts:90:18)
+    ---
+from unknown error: web view not found
+  (Session info: chrome=159.0.8154.107) when running "execute/sync" with method "POST"
+    at async waitForPath (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/ionic.ts:89:3)
+    at async LoginPage.waitForOpen (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/pageobjects/login.page.ts:6:5)
+    at async signUpFreshUser (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/helpers/session.ts:10:3)
+    at async Context.<anonymous> (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/e2e/test/specs/simulation.e2e.ts:102:5)
+]]></system-err>
+    </testcase>
+  </testsuite>
+</testsuites>

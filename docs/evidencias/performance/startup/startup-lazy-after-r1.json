@@ -1,0 +1,85 @@
+{
+  "label": "ab-after-r1",
+  "udid": "emulator-5554",
+  "runs": 5,
+  "median": {
+    "nativeLaunchMs": 1948,
+    "firstScreenMs": 1262,
+    "domContentLoadedMs": 877,
+    "loadEventMs": 878,
+    "fcpMs": 1520,
+    "lcpMs": 1520,
+    "longTaskCount": 1,
+    "longTaskTotalMs": 75,
+    "scriptRequests": 8,
+    "scriptBytes": 0,
+    "jsHeapMB": 10
+  },
+  "samples": [
+    {
+      "nativeLaunchMs": 1873,
+      "firstScreenMs": 1262,
+      "domContentLoadedMs": 877,
+      "loadEventMs": 878,
+      "fcpMs": 1520,
+      "lcpMs": 1520,
+      "longTaskCount": 1,
+      "longTaskTotalMs": 61,
+      "scriptRequests": 8,
+      "scriptBytes": 0,
+      "jsHeapMB": 10
+    },
+    {
+      "nativeLaunchMs": 2108,
+      "firstScreenMs": 1157,
+      "domContentLoadedMs": 749,
+      "loadEventMs": 750,
+      "fcpMs": 1404,
+      "lcpMs": 1404,
+      "longTaskCount": 1,
+      "longTaskTotalMs": 75,
+      "scriptRequests": 8,
+      "scriptBytes": 0,
+      "jsHeapMB": 10
+    },
+    {
+      "nativeLaunchMs": 1948,
+      "firstScreenMs": 1285,
+      "domContentLoadedMs": 894,
+      "loadEventMs": 895,
+      "fcpMs": 1556,
+      "lcpMs": 1556,
+      "longTaskCount": 2,
+      "longTaskTotalMs": 136,
+      "scriptRequests": 8,
+      "scriptBytes": 0,
+      "jsHeapMB": 10
+    },
+    {
+      "nativeLaunchMs": 1880,
+      "firstScreenMs": 1277,
+      "domContentLoadedMs": 882,
+      "loadEventMs": 882,
+      "fcpMs": 1540,
+      "lcpMs": 1540,
+      "longTaskCount": 2,
+      "longTaskTotalMs": 163,
+      "scriptRequests": 8,
+      "scriptBytes": 0,
+      "jsHeapMB": 10
+    },
+    {
+      "nativeLaunchMs": 2096,
+      "firstScreenMs": 1207,
+      "domContentLoadedMs": 803,
+      "loadEventMs": 804,
+      "fcpMs": 1476,
+      "lcpMs": 1476,
+      "longTaskCount": 1,
+      "longTaskTotalMs": 73,
+      "scriptRequests": 8,
+      "scriptBytes": 0,
+      "jsHeapMB": 10
+    }
+  ]
+}

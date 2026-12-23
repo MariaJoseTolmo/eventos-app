@@ -9,6 +9,7 @@ import {
   computeReminderTime,
   describeOutcome,
   eventIdFromNotification,
+  cacheReminderSettings,
   getReminderSettings,
   notificationIdFor,
   reminderBody,
@@ -202,12 +203,34 @@ describe('cancelReminder', () => {
 });
 
 describe('getReminderSettings / syncReminderForEvent', () => {
-  it('uses the profile and remembers it for offline use', async () => {
+  it('uses the profile the first time and remembers it for offline use', async () => {
     profileMock.mockResolvedValue({ reminder_minutes: 15, notifications_enabled: false });
     await expect(getReminderSettings('u1')).resolves.toEqual({ minutes: 15, enabled: false });
 
     profileMock.mockRejectedValue(new Error('offline'));
     await expect(getReminderSettings('u1')).resolves.toEqual({ minutes: 15, enabled: false });
+  });
+
+  it('answers from the device copy without waiting for the network (BUG-018)', async () => {
+    await cacheReminderSettings('u2', { minutes: 10, enabled: true });
+    profileMock.mockReturnValue(new Promise(() => undefined)); // a request that never answers
+    await expect(getReminderSettings('u2')).resolves.toEqual({ minutes: 10, enabled: true });
+  });
+
+  it('refreshes the device copy in the background for the next save', async () => {
+    await cacheReminderSettings('u3', { minutes: 10, enabled: true });
+    profileMock.mockResolvedValue({ reminder_minutes: 45, notifications_enabled: true });
+    await getReminderSettings('u3');
+    await new Promise((resolve) => setTimeout(resolve, 0));
+    await expect(getReminderSettings('u3')).resolves.toEqual({ minutes: 45, enabled: true });
+  });
+
+  it('does not touch the network when offline with no device copy', async () => {
+    const online = jest.spyOn(navigator, 'onLine', 'get').mockReturnValue(false);
+    profileMock.mockClear();
+    await expect(getReminderSettings('u4')).resolves.toEqual({ minutes: 30, enabled: true });
+    expect(profileMock).not.toHaveBeenCalled();
+    online.mockRestore();
   });
 
   it('falls back to 30 minutes enabled when the profile was never read', async () => {

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="4" failures="0" errors="0" skipped="4">
+  <testsuite name="Device simulation" timestamp="2026-12-22T22:09:51" time="1.225" tests="4" failures="0" errors="0" skipped="4">
+    <properties>
+      <property name="specId" value="0"/>
+      <property name="suiteName" value="Device simulation"/>
+      <property name="capabilities" value="android.emulator-5554"/>
+      <property name="file" value="file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/simulation.e2e.ts"/>
+    </properties>
+    <testcase classname="android.emulator-5554.Device_simulation" name="follows the system dark theme and keeps the login usable" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname="android.emulator-5554.Device_simulation" name="scales text live with the system font size 1 3x 2 0x without losing form data or breaking the layout" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname="android.emulator-5554.Device_simulation" name="works in landscape the form is reachable and nothing overflows" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname="android.emulator-5554.Device_simulation" name="shows progress and still signs the user up on a slow 3G connection" time="0">
+      <skipped/>
+      <system-out><![CDATA[
+COMMAND: DELETE /session/9c81592b-ed53-4024-8c99-1959c3c49f6b - {}
+RESULT: {}
+]]></system-out>
+    </testcase>
+  </testsuite>
+</testsuites>

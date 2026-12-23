@@ -1,0 +1,88 @@
+
+Execution of 1 workers started at 2026-12-22T23:52:24.122Z
+
+[0-0] RUNNING in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/peripherals.e2e.ts
+[0-0] 2026-12-22T23:53:24.747Z WARN webdriver: Request encountered a stale element - terminating request
+[0-0] 2026-12-22T23:53:35.918Z WARN webdriver: Request encountered a stale element - terminating request
+[0-0] [diag] dumpsys idx 27     NotificationRecord(0x04c0b099: pkg=cl.ipss.eventos user=UserHandle{0} id=757912461 tag=null importance=4 key=0|cl.ipss.eventos|757912461|null|10238: Notification(channel=reminders shortcut=null contentView=null vibrate=null sound=null defaults=0 flags=ONLY_ALERT_ONCE|AUTO_CANCEL color=0x00000000 vis=PRIVATE))
+[0-0]       uid=10238 userId=0
+[0-0]       opPkg=cl.ipss.eventos
+[0-0]       icon=Icon(typ=RESOURCE pkg=cl.ipss.eventos id=0x0108009b)
+[0-0]       flags=ONLY_ALERT_ONCE|AUTO_CANCEL
+[0-0]       originalFlags=ONLY_ALERT_ONCE|AUTO_CANCEL
+[0-0]       pri=0
+[0-0]       key=0|cl.ipss.eventos|757912461|null|10238
+[0-0]       seen=true
+[0-0]       groupKey=0|cl.ipss.eventos|757912461|null|10238
+[0-0]       notification=
+[0-0]             fullscreenIntent=null
+[0-0]             contentIntent=PendingIntent{b2fff5e: PendingIntentRecord{657887b cl.ipss.eventos startActivity (allowlist: 5dccbf6:+30s0ms/0/NOTIFICATION_SERVICE/NotificationManagerService)}}
+[0-0]             deleteIntent=PendingIntent{3f28f3f: PendingIntentRecord{8fcc698 cl.ipss.eventos broadcastIntent (allowlist: 5dccbf6:+30s0ms/0/NOTIFICATION_SERVICE/NotificationManagerService)}}
+[0-0]             number=0
+[0-0]             groupAlertBehavior=0
+[0-0]             when=1797983764771/1797983764771
+[0-0]             tickerText=null
+[0-0]             vis=0
+[0-0]             contentView=null
+[0-0]             bigContentView=null
+[0-0]             headsUpContentView=null
+[0-0]             color=0x00000000
+[0-0]             timeout=PT72H
+[0-0]             extras={
+[0-0]                 android.title=String (Aviso inminente)
+[0-0]                 android.reduced.images=Boolean (true)
+[0-0]                 android.subText=null
+[0-0]                 android.showChronometer=Boolean (false)
+[0-0]                 android.text=String (Comienza en 1 minuto)
+[0-0]                 android.progress=Integer (0)
+[0-0]                 android.progressMax=Integer (0)
+[0-0]                 android.appInfo=ApplicationInfo (ApplicationInfo{fa6600c cl.ipss.eventos})
+[0-0]                 android.showWhen=Boolean (true)
+[0-0]                 android.largeIcon=null
+[0-0]                 android.infoText=null
+[0-0]                 android.progressIndeterminate=Boolean (false)
+[0-0] [diag] exact-alarm / dnd / cooldown: 0 null
+[0-0] [diag] shade has title? true body? true
+[0-0] Geocoding status: "Ubicación obtenida y dirección encontrada." -> place: "Virginia Opazo 17, Santiago"
+[0-0] Map link opened in: com.android.chrome
+[0-0] Captured photo: 960x1280
+[0-0] PASSED in Android on Android - file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/peripherals.e2e.ts
+
+ "spec" Reporter:
+------------------------------------------------------------------
+[app-debug.apk Android #0-0] Running: app-debug.apk on Android
+[app-debug.apk Android #0-0] Session ID: 0191ffa3-7f65-4f99-a060-96754266d988
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] » test/specs/peripherals.e2e.ts
+[app-debug.apk Android #0-0] Peripherals
+[app-debug.apk Android #0-0]     Local reminders
+[app-debug.apk Android #0-0]        ✓ saves the event and explains the problem when the notification permission is denied
+[app-debug.apk Android #0-0]        ✓ schedules the reminder once the permission is granted
+[app-debug.apk Android #0-0]        ✓ reschedules (does not duplicate) the reminder when the event is edited
+[app-debug.apk Android #0-0]        ✓ cancels the reminder when the event is deleted
+[app-debug.apk Android #0-0]        ✓ delivers the notification and opens the event when it is tapped
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0]     GPS and reverse geocoding
+[app-debug.apk Android #0-0]        ✓ shows a clear message and keeps the form usable when the location permission is denied
+[app-debug.apk Android #0-0]        ✓ fills the coordinates and the place name from the emulator GPS
+[app-debug.apk Android #0-0]        ✓ shows the saved coordinates and an OpenStreetMap link in the detail
+[app-debug.apk Android #0-0]        ✓ opens the map link outside the app (system browser)
+[app-debug.apk Android #0-0]        ✓ falls back to "lat, lng" as the place when there is no connection to look the address up
+[app-debug.apk Android #0-0]        ✓ does not overwrite a place name the user typed by hand
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0]     Share and calendar export
+[app-debug.apk Android #0-0]        ✓ opens the system share sheet
+[app-debug.apk Android #0-0]        ✓ writes a valid RFC 5545 file to the cache and offers it to the calendar apps
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0]     Camera and event photo
+[app-debug.apk Android #0-0]        ✓ explains the problem and offers a retry when the camera permission is denied
+[app-debug.apk Android #0-0]        ✓ takes a photo with the emulator camera and shows the preview
+[app-debug.apk Android #0-0]        ✓ uploads the photo on save and shows it in the detail through a signed URL
+[app-debug.apk Android #0-0]        ✓ shows the thumbnail in the list
+[app-debug.apk Android #0-0]        ✓ disables the photo controls with an explanation while offline
+[app-debug.apk Android #0-0]
+[app-debug.apk Android #0-0] 18 passing (5m 16.1s)
+
+
+Spec Files:	 1 passed, 1 total (100% completed) in 00:05:28  
+

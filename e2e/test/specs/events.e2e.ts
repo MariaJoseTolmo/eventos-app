@@ -125,10 +125,16 @@ describe('Events', () => {
       await EventsPage.openNewEventForm();
       await EventFormPage.waitForOpen();
       await EventFormPage.fill({ title: 'Evento sin conexión', location: 'Metro', start: START, end: END });
+      const startedAt = Date.now();
       await EventFormPage.save();
       await EventsPage.waitForOpen();
+      const saveMs = Date.now() - startedAt;
       await EventsPage.waitForEvent('Evento sin conexión');
       await EventsPage.waitForPendingBadge('1 cambio pendiente de sincronizar');
+      // Offline-first means the save must not wait for the network. Before BUG-018 it waited ~8 s for a
+      // profile request to fail; the budget leaves room for Appium's own polling overhead.
+      console.log(`[perf] offline save took ${saveMs} ms`);
+      expect(saveMs).toBeLessThan(5000);
     });
 
     it('syncs automatically on reconnect: the badge and banner disappear', async () => {

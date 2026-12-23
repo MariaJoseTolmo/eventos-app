@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="4" failures="0" errors="0" skipped="4">
+  <testsuite name="WebView compatibility guard" timestamp="2026-12-22T21:52:33" time="3.611" tests="4" failures="0" errors="0" skipped="4">
+    <properties>
+      <property name="specId" value="0"/>
+      <property name="suiteName" value="WebView compatibility guard"/>
+      <property name="capabilities" value="android.emulator-5554"/>
+      <property name="file" value="file:///Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo%20movil/examen/eventos-app/e2e/test/specs/compat.e2e.ts"/>
+    </properties>
+    <testcase classname="android.emulator-5554.WebView_compatibility_guard" name="shows the update WebView page instead of the app" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname="android.emulator-5554.WebView_compatibility_guard" name="tells the user the detected and the required WebView version" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname="android.emulator-5554.WebView_compatibility_guard" name="offers a link to update Android System WebView" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname="android.emulator-5554.WebView_compatibility_guard" name="does not load the Ionic app at all" time="0">
+      <skipped/>
+      <system-out><![CDATA[
+COMMAND: DELETE /session/538a6b57-0a7c-4c6a-a1b3-0de1c1314ff1 - {}
+RESULT: {}
+]]></system-out>
+    </testcase>
+  </testsuite>
+</testsuites>

@@ -1,6 +1,7 @@
 import { expect } from '@wdio/globals';
 import { switchToNative, switchToWebView } from '../helpers/context';
 import {
+  adb,
   APP_ID,
   collapseStatusBar,
   focusedWindow,
@@ -138,14 +139,25 @@ describe('Peripherals', () => {
       await EventsPage.waitForEvent('Aviso inminente');
       expect(pendingAlarmCount()).toBe(1);
 
+      // Wait for the system to post it (dumpsys is the source of truth) and only then open the shade.
+      // Opening it beforehand made the result depend on where the notification landed while the shade
+      // was animating: heads-up view, shade, or neither (BUG-028).
+      await browser.waitUntil(async () => adb('shell', 'dumpsys', 'notification', '--noredact').includes('Aviso inminente'), {
+        timeout: 240000,
+        interval: 3000,
+        timeoutMsg: 'The reminder notification was never posted',
+      });
       await switchToNative();
       await driver.openNotifications();
-      const notification = await $('android=new UiSelector().textContains("Aviso inminente")');
-      await notification.waitForDisplayed({ timeout: 240000, interval: 3000 });
-      const body = await $('android=new UiSelector().textContains("Comienza en 1 minuto")');
-      expect(await body.isDisplayed()).toBe(true);
-
-      await notification.click();
+      const title = 'android=new UiSelector().textContains("Aviso inminente")';
+      const body = 'android=new UiSelector().textContains("Comienza en 1 minuto")';
+      // $$ because the title can match twice (shade row and expanded content): any visible match will do.
+      await browser.waitUntil(async () => (await $$(title)).length > 0 && (await $$(body)).length > 0, {
+        timeout: 30000,
+        interval: 1000,
+        timeoutMsg: 'Reminder "Aviso inminente / Comienza en 1 minuto" is not in the notification shade',
+      });
+      await (await $$(title))[0].click();
       await switchToWebView();
       await browser.waitUntil(
         async () => /^\/app\/events\/[0-9a-f-]{36}$/.test(await browser.execute(() => window.location.pathname)),

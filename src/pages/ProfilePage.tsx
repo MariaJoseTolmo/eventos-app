@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import FormField from '../components/FormField';
 import { useAuth } from '../hooks/useAuth';
 import { getProfile, updateProfile } from '../services/profileService';
+import { cacheReminderSettings } from '../services/reminderService';
 import { validateDisplayName, validateReminderMinutes } from '../utils/validators';
 
 const ProfilePage: React.FC = () => {
@@ -33,6 +34,10 @@ const ProfilePage: React.FC = () => {
         setName(profile.display_name ?? '');
         setMinutes(String(profile.reminder_minutes));
         setNotifications(profile.notifications_enabled);
+        void cacheReminderSettings(userId, {
+          minutes: profile.reminder_minutes,
+          enabled: profile.notifications_enabled,
+        }).catch(() => undefined);
       })
       .catch((error: Error) => active && setLoadError(error.message))
       .finally(() => active && setLoading(false));
@@ -61,6 +66,11 @@ const ProfilePage: React.FC = () => {
         reminder_minutes: Number(minutes),
         notifications_enabled: notifications,
       });
+      // Event saves read the lead time from the device copy, so it must change with the profile.
+      await cacheReminderSettings(userId, {
+        minutes: Number(minutes),
+        enabled: notifications,
+      }).catch(() => undefined);
       setSaved(true);
     } catch (error) {
       setSaveError(error instanceof Error ? error.message : 'No se pudieron guardar los cambios.');

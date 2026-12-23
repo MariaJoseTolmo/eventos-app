@@ -1,0 +1,111 @@
+{
+  "label": "api37-before-gpuhost",
+  "udid": "emulator-5554",
+  "runs": 7,
+  "median": {
+    "nativeLaunchMs": 2399,
+    "firstScreenMs": 1513,
+    "domContentLoadedMs": 1312,
+    "loadEventMs": 1313,
+    "fcpMs": 1452,
+    "lcpMs": 1656,
+    "longTaskCount": 3,
+    "longTaskTotalMs": 220,
+    "scriptRequests": 5,
+    "scriptBytes": 0,
+    "jsHeapMB": 10
+  },
+  "samples": [
+    {
+      "nativeLaunchMs": 2399,
+      "firstScreenMs": 1520,
+      "domContentLoadedMs": 1312,
+      "loadEventMs": 1313,
+      "fcpMs": 1452,
+      "lcpMs": 1656,
+      "longTaskCount": 4,
+      "longTaskTotalMs": 302,
+      "scriptRequests": 5,
+      "scriptBytes": 0,
+      "jsHeapMB": 10
+    },
+    {
+      "nativeLaunchMs": 2498,
+      "firstScreenMs": 1513,
+      "domContentLoadedMs": 1347,
+      "loadEventMs": 1347,
+      "fcpMs": 1620,
+      "lcpMs": 1716,
+      "longTaskCount": 3,
+      "longTaskTotalMs": 238,
+      "scriptRequests": 5,
+      "scriptBytes": 0,
+      "jsHeapMB": 10
+    },
+    {
+      "nativeLaunchMs": 2480,
+      "firstScreenMs": 1834,
+      "domContentLoadedMs": 1662,
+      "loadEventMs": 1662,
+      "fcpMs": 1928,
+      "lcpMs": 2120,
+      "longTaskCount": 3,
+      "longTaskTotalMs": 220,
+      "scriptRequests": 5,
+      "scriptBytes": 0,
+      "jsHeapMB": 10
+    },
+    {
+      "nativeLaunchMs": 3467,
+      "firstScreenMs": 3028,
+      "domContentLoadedMs": 2239,
+      "loadEventMs": 2245,
+      "fcpMs": 2944,
+      "lcpMs": 3168,
+      "longTaskCount": 8,
+      "longTaskTotalMs": 1102,
+      "scriptRequests": 5,
+      "scriptBytes": 0,
+      "jsHeapMB": 10
+    },
+    {
+      "nativeLaunchMs": 2386,
+      "firstScreenMs": 1357,
+      "domContentLoadedMs": 1223,
+      "loadEventMs": 1224,
+      "fcpMs": 1440,
+      "lcpMs": 1524,
+      "longTaskCount": 1,
+      "longTaskTotalMs": 94,
+      "scriptRequests": 5,
+      "scriptBytes": 0,
+      "jsHeapMB": 10
+    },
+    {
+      "nativeLaunchMs": 2256,
+      "firstScreenMs": 1119,
+      "domContentLoadedMs": 975,
+      "loadEventMs": 976,
+      "fcpMs": 1092,
+      "lcpMs": 1292,
+      "longTaskCount": 1,
+      "longTaskTotalMs": 113,
+      "scriptRequests": 5,
+      "scriptBytes": 0,
+      "jsHeapMB": 10
+    },
+    {
+      "nativeLaunchMs": 2235,
+      "firstScreenMs": 1085,
+      "domContentLoadedMs": 949,
+      "loadEventMs": 949,
+      "fcpMs": 1156,
+      "lcpMs": 1112,
+      "longTaskCount": 1,
+      "longTaskTotalMs": 96,
+      "scriptRequests": 5,
+      "scriptBytes": 0,
+      "jsHeapMB": 10
+    }
+  ]
+}

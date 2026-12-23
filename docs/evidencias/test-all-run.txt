@@ -1,0 +1,1778 @@
+
+> eventos-app@0.0.1 test:all
+> npm run lint && npm run test:coverage && npm run test:security && npm run build
+
+
+> eventos-app@0.0.1 lint
+> npm run eslint && npm run prettier -- --check
+
+
+> eventos-app@0.0.1 eslint
+> eslint --max-warnings 0
+
+
+> eventos-app@0.0.1 prettier
+> prettier "**/*.{ts,tsx}" --check
+
+Checking formatting...
+All matched files use Prettier code style!
+
+> eventos-app@0.0.1 test:coverage
+> jest --coverage --coverageReporters=text-summary --coverageReporters=lcov --coverageReporters=html --coverageReporters=json-summary
+
+PASS src/services/eventImageService.test.ts
+PASS src/services/shareService.test.ts
+PASS src/services/reminderService.test.ts
+PASS src/lib/supabaseClient.test.ts
+PASS src/services/eventsRepository.test.ts
+PASS src/utils/validators.test.ts
+PASS src/services/localCache.test.ts
+PASS src/services/geolocationService.test.ts
+PASS src/services/geocodingService.test.ts
+PASS src/services/icsService.test.ts
+PASS src/services/eventsApi.test.ts
+PASS src/services/authService.test.ts
+PASS src/services/profileService.test.ts
+PASS src/utils/eventDates.test.ts
+PASS src/guards/guards.test.tsx
+PASS src/components/LocationPicker.test.tsx
+PASS src/components/PhotoPicker.test.tsx
+PASS src/pages/LoginPage.test.tsx
+  ● Console
+
+    console.log
+      <ion-input data-testid="login-email" id="login-email" class="ion-invalid ion-touched sc-ion-input-h undefined label-floating input-fill-outline input-label-placement-stacked sc-ion-input hydrated skip-label-transition"><!----><label class="input-wrapper sc-ion-input" for="ion-input-2"><div class="input-start sc-ion-input sc-ion-input-s"></div><div class="input-control sc-ion-input"><div class="label-text-wrapper sc-ion-input" aria-hidden="true"><div class="label-text sc-ion-input" id="ion-input-2-label">Correo electrónico</div></div><div class="native-wrapper sc-ion-input"><input class="native-input sc-ion-input" id="ion-input-2" autocapitalize="off" autocomplete="email" autocorrect="off" inputmode="email" name="ion-input-2" placeholder="" type="email" aria-describedby="login-email-error" aria-invalid="true" aria-labelledby="ion-input-2-label"></div></div><div class="input-end sc-ion-input sc-ion-input-s"></div></label></ion-input>
+
+      at Object.<anonymous> (src/pages/LoginPage.test.tsx:45:13)
+
+PASS src/pages/EventsPage.test.tsx
+PASS src/App.test.tsx
+PASS src/a11y/pages.a11y.test.tsx
+  ● Console
+
+    console.error
+      ReferenceError: IntersectionObserver is not defined
+          at m.disabled.componentWillLoad (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-CGap25pB.js:4:5632)
+          at qn (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:31682)
+          at _n (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30408)
+          at e (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30008)
+          at /Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30055
+          at invokeTheCallbackFunction (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/jsdom/lib/jsdom/living/generated/Function.js:19:26)
+          at /Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/jsdom/lib/jsdom/browser/Window.js:613:9
+          at node:internal/process/task_queues:151:7
+          at AsyncResource.runInAsyncScope (node:async_hooks:227:14)
+          at AsyncResource.runMicrotask (node:internal/process/task_queues:148:8) HTMLElement {
+        's-p': [
+          Promise { <pending> },
+          Promise { <pending> },
+          Promise { <pending> },
+          Promise { <pending> },
+          Promise { <pending> },
+          Promise { <pending> },
+          Promise { <pending> },
+          Promise { <pending> },
+          Promise { <pending> },
+          Promise { <pending> },
+          Promise { <pending> },
+          Promise { <pending> }
+        ],
+        's-rc': [
+          [Function: l], [Function: l],
+          [Function: l], [Function: l],
+          [Function: l], [Function: l],
+          [Function: l], [Function: l],
+          [Function: l], [Function: l],
+          [Function: l], [Function: l]
+        ],
+        __stencil__getHostRef: [Function (anonymous)],
+        ionChange: { emit: [Function: emit] },
+        isScrolling: false,
+        isColumnVisible: false,
+        canExitInputMode: true,
+        updateValueTextOnScroll: false,
+        isUserScroll: false,
+        enableHaptics: false,
+        centerPickerItemInView: [Function (anonymous)],
+        setPickerItemActiveState: [Function (anonymous)],
+        inputModeChange: [Function (anonymous)],
+        setInputModeActive: [Function (anonymous)],
+        clearScrollEndTimeout: [Function (anonymous)],
+        resetScrollEndTimeout: [Function (anonymous)],
+        watchForOutsidePress: [Function (anonymous)],
+        stopWatchingForOutsidePress: [Function (anonymous)],
+        discardScroll: [Function (anonymous)],
+        settle: [Function (anonymous)],
+        onPointerDownOutside: [Function (anonymous)],
+        initializeScrollListener: [Function (anonymous)],
+        exitInputMode: [Function (anonymous)],
+        findNextOption: [Function (anonymous)],
+        findPreviousOption: [Function (anonymous)],
+        onKeyDown: [Function (anonymous)],
+        getOptionValueText: [Function (anonymous)],
+        's-hn': 'ION-DATETIME',
+        __hasHostListenerAttached: true,
+        parentEl: HTMLElement {
+          's-p': [],
+          's-rc': undefined,
+          __stencil__getHostRef: [Function (anonymous)],
+          ionInputModeChange: { emit: [Function: emit] },
+          useInputMode: false,
+          isInHighlightBounds: [Function (anonymous)],
+          onFocusOut: [Function (anonymous)],
+          onFocusIn: [Function (anonymous)],
+          onClick: [Function (anonymous)],
+          onPointerDown: [Function (anonymous)],
+          enterInputMode: [Function (anonymous)],
+          onKeyPress: [Function (anonymous)],
+          selectSingleColumn: [Function (anonymous)],
+          searchColumn: [Function (anonymous)],
+          multiColumnSearch: [Function (anonymous)],
+          selectMultiColumn: [Function (anonymous)],
+          onInputChange: [Function (anonymous)],
+          emitInputModeChange: [Function (anonymous)],
+          's-hn': 'ION-DATETIME',
+          __hasHostListenerAttached: true,
+          inputEl: HTMLInputElement {
+            's-hn': 'ION-PICKER',
+            Symbol(SameObject caches): [Object: null prototype]
+          },
+          highlightEl: HTMLDivElement {
+            's-hn': 'ION-PICKER',
+            Symbol(SameObject caches): [Object: null prototype]
+          },
+          Symbol(SameObject caches): [Object: null prototype] {
+            classList: DOMTokenList {},
+            childNodes: NodeList {}
+          }
+        },
+        Symbol(SameObject caches): [Object: null prototype] {
+          classList: DOMTokenList {},
+          childNodes: NodeList {}
+        }
+      }
+
+      at x (node_modules/@ionic/core/components/p-D5PHz5l0.js:4:2390)
+      at qn (node_modules/@ionic/core/components/p-D5PHz5l0.js:4:31695)
+      at _n (node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30408)
+      at e (node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30008)
+      at node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30055
+      at invokeTheCallbackFunction (node_modules/jsdom/lib/jsdom/living/generated/Function.js:19:26)
+      at node_modules/jsdom/lib/jsdom/browser/Window.js:613:9
+
+    console.error
+      ReferenceError: IntersectionObserver is not defined
+          at m.disabled.componentWillLoad (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-CGap25pB.js:4:5632)
+          at qn (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:31682)
+          at _n (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30408)
+          at e (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30008)
+          at /Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30055
+          at invokeTheCallbackFunction (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/jsdom/lib/jsdom/living/generated/Function.js:19:26)
+          at /Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/jsdom/lib/jsdom/browser/Window.js:613:9
+          at node:internal/process/task_queues:151:7
+          at AsyncResource.runInAsyncScope (node:async_hooks:227:14)
+          at AsyncResource.runMicrotask (node:internal/process/task_queues:148:8) HTMLElement {
+        's-p': [
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> },
+          ... 1 more item
+        ],
+        's-rc': [
+          [Function: l], [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l], [Function: l],
+          ... 1 more item
+        ],
+        __stencil__getHostRef: [Function (anonymous)],
+        ionChange: { emit: [Function: emit] },
+        isScrolling: false,
+        isColumnVisible: false,
+        canExitInputMode: true,
+        updateValueTextOnScroll: false,
+        isUserScroll: false,
+        enableHaptics: false,
+        centerPickerItemInView: [Function (anonymous)],
+        setPickerItemActiveState: [Function (anonymous)],
+        inputModeChange: [Function (anonymous)],
+        setInputModeActive: [Function (anonymous)],
+        clearScrollEndTimeout: [Function (anonymous)],
+        resetScrollEndTimeout: [Function (anonymous)],
+        watchForOutsidePress: [Function (anonymous)],
+        stopWatchingForOutsidePress: [Function (anonymous)],
+        discardScroll: [Function (anonymous)],
+        settle: [Function (anonymous)],
+        onPointerDownOutside: [Function (anonymous)],
+        initializeScrollListener: [Function (anonymous)],
+        exitInputMode: [Function (anonymous)],
+        findNextOption: [Function (anonymous)],
+        findPreviousOption: [Function (anonymous)],
+        onKeyDown: [Function (anonymous)],
+        getOptionValueText: [Function (anonymous)],
+        's-hn': 'ION-DATETIME',
+        __hasHostListenerAttached: true,
+        parentEl: HTMLElement {
+          's-p': [],
+          's-rc': undefined,
+          __stencil__getHostRef: [Function (anonymous)],
+          ionInputModeChange: { emit: [Function: emit] },
+          useInputMode: false,
+          isInHighlightBounds: [Function (anonymous)],
+          onFocusOut: [Function (anonymous)],
+          onFocusIn: [Function (anonymous)],
+          onClick: [Function (anonymous)],
+          onPointerDown: [Function (anonymous)],
+          enterInputMode: [Function (anonymous)],
+          onKeyPress: [Function (anonymous)],
+          selectSingleColumn: [Function (anonymous)],
+          searchColumn: [Function (anonymous)],
+          multiColumnSearch: [Function (anonymous)],
+          selectMultiColumn: [Function (anonymous)],
+          onInputChange: [Function (anonymous)],
+          emitInputModeChange: [Function (anonymous)],
+          's-hn': 'ION-DATETIME',
+          __hasHostListenerAttached: true,
+          inputEl: HTMLInputElement {
+            's-hn': 'ION-PICKER',
+            Symbol(SameObject caches): [Object: null prototype]
+          },
+          highlightEl: HTMLDivElement {
+            's-hn': 'ION-PICKER',
+            Symbol(SameObject caches): [Object: null prototype]
+          },
+          Symbol(SameObject caches): [Object: null prototype] {
+            classList: DOMTokenList {},
+            childNodes: NodeList {}
+          }
+        },
+        Symbol(SameObject caches): [Object: null prototype] {
+          classList: DOMTokenList {},
+          childNodes: NodeList {}
+        }
+      }
+
+      at x (node_modules/@ionic/core/components/p-D5PHz5l0.js:4:2390)
+      at qn (node_modules/@ionic/core/components/p-D5PHz5l0.js:4:31695)
+      at _n (node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30408)
+      at e (node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30008)
+      at node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30055
+      at invokeTheCallbackFunction (node_modules/jsdom/lib/jsdom/living/generated/Function.js:19:26)
+      at node_modules/jsdom/lib/jsdom/browser/Window.js:613:9
+
+    console.error
+      ReferenceError: IntersectionObserver is not defined
+          at m.disabled.componentWillLoad (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-CGap25pB.js:4:5632)
+          at qn (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:31682)
+          at _n (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30408)
+          at e (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30008)
+          at /Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30055
+          at invokeTheCallbackFunction (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/jsdom/lib/jsdom/living/generated/Function.js:19:26)
+          at /Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/jsdom/lib/jsdom/browser/Window.js:613:9
+          at node:internal/process/task_queues:151:7
+          at AsyncResource.runInAsyncScope (node:async_hooks:227:14)
+          at AsyncResource.runMicrotask (node:internal/process/task_queues:148:8) HTMLElement {
+        's-p': [
+          Promise { <pending> },
+          Promise { <pending> },
+          Promise { <pending> },
+          Promise { <pending> },
+          Promise { <pending> },
+          Promise { <pending> },
+          Promise { <pending> },
+          Promise { <pending> },
+          Promise { <pending> },
+          Promise { <pending> },
+          Promise { <pending> },
+          Promise { <pending> }
+        ],
+        's-rc': [
+          [Function: l], [Function: l],
+          [Function: l], [Function: l],
+          [Function: l], [Function: l],
+          [Function: l], [Function: l],
+          [Function: l], [Function: l],
+          [Function: l], [Function: l]
+        ],
+        __stencil__getHostRef: [Function (anonymous)],
+        ionChange: { emit: [Function: emit] },
+        isScrolling: false,
+        isColumnVisible: false,
+        canExitInputMode: true,
+        updateValueTextOnScroll: false,
+        isUserScroll: false,
+        enableHaptics: false,
+        centerPickerItemInView: [Function (anonymous)],
+        setPickerItemActiveState: [Function (anonymous)],
+        inputModeChange: [Function (anonymous)],
+        setInputModeActive: [Function (anonymous)],
+        clearScrollEndTimeout: [Function (anonymous)],
+        resetScrollEndTimeout: [Function (anonymous)],
+        watchForOutsidePress: [Function (anonymous)],
+        stopWatchingForOutsidePress: [Function (anonymous)],
+        discardScroll: [Function (anonymous)],
+        settle: [Function (anonymous)],
+        onPointerDownOutside: [Function (anonymous)],
+        initializeScrollListener: [Function (anonymous)],
+        exitInputMode: [Function (anonymous)],
+        findNextOption: [Function (anonymous)],
+        findPreviousOption: [Function (anonymous)],
+        onKeyDown: [Function (anonymous)],
+        getOptionValueText: [Function (anonymous)],
+        's-hn': 'ION-DATETIME',
+        __hasHostListenerAttached: true,
+        parentEl: HTMLElement {
+          's-p': [],
+          's-rc': undefined,
+          __stencil__getHostRef: [Function (anonymous)],
+          ionInputModeChange: { emit: [Function: emit] },
+          useInputMode: false,
+          isInHighlightBounds: [Function (anonymous)],
+          onFocusOut: [Function (anonymous)],
+          onFocusIn: [Function (anonymous)],
+          onClick: [Function (anonymous)],
+          onPointerDown: [Function (anonymous)],
+          enterInputMode: [Function (anonymous)],
+          onKeyPress: [Function (anonymous)],
+          selectSingleColumn: [Function (anonymous)],
+          searchColumn: [Function (anonymous)],
+          multiColumnSearch: [Function (anonymous)],
+          selectMultiColumn: [Function (anonymous)],
+          onInputChange: [Function (anonymous)],
+          emitInputModeChange: [Function (anonymous)],
+          's-hn': 'ION-DATETIME',
+          __hasHostListenerAttached: true,
+          inputEl: HTMLInputElement {
+            's-hn': 'ION-PICKER',
+            Symbol(SameObject caches): [Object: null prototype]
+          },
+          highlightEl: HTMLDivElement {
+            's-hn': 'ION-PICKER',
+            Symbol(SameObject caches): [Object: null prototype]
+          },
+          Symbol(SameObject caches): [Object: null prototype] {
+            classList: DOMTokenList {},
+            childNodes: NodeList {}
+          }
+        },
+        Symbol(SameObject caches): [Object: null prototype] {
+          classList: DOMTokenList {},
+          childNodes: NodeList {}
+        }
+      }
+
+      at x (node_modules/@ionic/core/components/p-D5PHz5l0.js:4:2390)
+      at qn (node_modules/@ionic/core/components/p-D5PHz5l0.js:4:31695)
+      at _n (node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30408)
+      at e (node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30008)
+      at node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30055
+      at invokeTheCallbackFunction (node_modules/jsdom/lib/jsdom/living/generated/Function.js:19:26)
+      at node_modules/jsdom/lib/jsdom/browser/Window.js:613:9
+
+    console.error
+      ReferenceError: IntersectionObserver is not defined
+          at m.disabled.componentWillLoad (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-CGap25pB.js:4:5632)
+          at qn (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:31682)
+          at _n (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30408)
+          at e (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30008)
+          at /Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30055
+          at invokeTheCallbackFunction (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/jsdom/lib/jsdom/living/generated/Function.js:19:26)
+          at /Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/jsdom/lib/jsdom/browser/Window.js:613:9
+          at node:internal/process/task_queues:151:7
+          at AsyncResource.runInAsyncScope (node:async_hooks:227:14)
+          at AsyncResource.runMicrotask (node:internal/process/task_queues:148:8) HTMLElement {
+        's-p': [
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> },
+          ... 1 more item
+        ],
+        's-rc': [
+          [Function: l], [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l], [Function: l],
+          ... 1 more item
+        ],
+        __stencil__getHostRef: [Function (anonymous)],
+        ionChange: { emit: [Function: emit] },
+        isScrolling: false,
+        isColumnVisible: false,
+        canExitInputMode: true,
+        updateValueTextOnScroll: false,
+        isUserScroll: false,
+        enableHaptics: false,
+        centerPickerItemInView: [Function (anonymous)],
+        setPickerItemActiveState: [Function (anonymous)],
+        inputModeChange: [Function (anonymous)],
+        setInputModeActive: [Function (anonymous)],
+        clearScrollEndTimeout: [Function (anonymous)],
+        resetScrollEndTimeout: [Function (anonymous)],
+        watchForOutsidePress: [Function (anonymous)],
+        stopWatchingForOutsidePress: [Function (anonymous)],
+        discardScroll: [Function (anonymous)],
+        settle: [Function (anonymous)],
+        onPointerDownOutside: [Function (anonymous)],
+        initializeScrollListener: [Function (anonymous)],
+        exitInputMode: [Function (anonymous)],
+        findNextOption: [Function (anonymous)],
+        findPreviousOption: [Function (anonymous)],
+        onKeyDown: [Function (anonymous)],
+        getOptionValueText: [Function (anonymous)],
+        's-hn': 'ION-DATETIME',
+        __hasHostListenerAttached: true,
+        parentEl: HTMLElement {
+          's-p': [],
+          's-rc': undefined,
+          __stencil__getHostRef: [Function (anonymous)],
+          ionInputModeChange: { emit: [Function: emit] },
+          useInputMode: false,
+          isInHighlightBounds: [Function (anonymous)],
+          onFocusOut: [Function (anonymous)],
+          onFocusIn: [Function (anonymous)],
+          onClick: [Function (anonymous)],
+          onPointerDown: [Function (anonymous)],
+          enterInputMode: [Function (anonymous)],
+          onKeyPress: [Function (anonymous)],
+          selectSingleColumn: [Function (anonymous)],
+          searchColumn: [Function (anonymous)],
+          multiColumnSearch: [Function (anonymous)],
+          selectMultiColumn: [Function (anonymous)],
+          onInputChange: [Function (anonymous)],
+          emitInputModeChange: [Function (anonymous)],
+          's-hn': 'ION-DATETIME',
+          __hasHostListenerAttached: true,
+          inputEl: HTMLInputElement {
+            's-hn': 'ION-PICKER',
+            Symbol(SameObject caches): [Object: null prototype]
+          },
+          highlightEl: HTMLDivElement {
+            's-hn': 'ION-PICKER',
+            Symbol(SameObject caches): [Object: null prototype]
+          },
+          Symbol(SameObject caches): [Object: null prototype] {
+            classList: DOMTokenList {},
+            childNodes: NodeList {}
+          }
+        },
+        Symbol(SameObject caches): [Object: null prototype] {
+          classList: DOMTokenList {},
+          childNodes: NodeList {}
+        }
+      }
+
+      at x (node_modules/@ionic/core/components/p-D5PHz5l0.js:4:2390)
+      at qn (node_modules/@ionic/core/components/p-D5PHz5l0.js:4:31695)
+      at _n (node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30408)
+      at e (node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30008)
+      at node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30055
+      at invokeTheCallbackFunction (node_modules/jsdom/lib/jsdom/living/generated/Function.js:19:26)
+      at node_modules/jsdom/lib/jsdom/browser/Window.js:613:9
+
+    console.error
+      ReferenceError: IntersectionObserver is not defined
+          at u.color.componentWillLoad (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/ion-datetime-button.js:4:3018)
+          at qn (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:31682)
+          at _n (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30408)
+          at e (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30008)
+          at /Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30055
+          at invokeTheCallbackFunction (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/jsdom/lib/jsdom/living/generated/Function.js:19:26)
+          at /Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/jsdom/lib/jsdom/browser/Window.js:613:9
+          at node:internal/process/task_queues:151:7
+          at AsyncResource.runInAsyncScope (node:async_hooks:227:14)
+          at AsyncResource.runMicrotask (node:internal/process/task_queues:148:8)
+
+      at node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30586
+
+    console.error
+      ReferenceError: IntersectionObserver is not defined
+          at u.color.componentWillLoad (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/ion-datetime-button.js:4:3018)
+          at qn (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:31682)
+          at _n (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30408)
+          at e (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30008)
+          at /Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30055
+          at invokeTheCallbackFunction (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/jsdom/lib/jsdom/living/generated/Function.js:19:26)
+          at /Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/jsdom/lib/jsdom/browser/Window.js:613:9
+          at node:internal/process/task_queues:151:7
+          at AsyncResource.runInAsyncScope (node:async_hooks:227:14)
+          at AsyncResource.runMicrotask (node:internal/process/task_queues:148:8)
+
+      at node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30586
+
+    console.error
+      ReferenceError: IntersectionObserver is not defined
+          at m.disabled.componentWillLoad (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-CGap25pB.js:4:5632)
+          at qn (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:31682)
+          at _n (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30408)
+          at e (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30008)
+          at /Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30055
+          at invokeTheCallbackFunction (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/jsdom/lib/jsdom/living/generated/Function.js:19:26)
+          at /Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/jsdom/lib/jsdom/browser/Window.js:613:9
+          at node:internal/process/task_queues:151:7
+          at AsyncResource.runInAsyncScope (node:async_hooks:227:14)
+          at AsyncResource.runMicrotask (node:internal/process/task_queues:148:8) HTMLElement {
+        's-p': [
+          Promise { <pending> },
+          Promise { <pending> },
+          Promise { <pending> },
+          Promise { <pending> },
+          Promise { <pending> },
+          Promise { <pending> },
+          Promise { <pending> },
+          Promise { <pending> },
+          Promise { <pending> },
+          Promise { <pending> },
+          Promise { <pending> },
+          Promise { <pending> }
+        ],
+        's-rc': [
+          [Function: l], [Function: l],
+          [Function: l], [Function: l],
+          [Function: l], [Function: l],
+          [Function: l], [Function: l],
+          [Function: l], [Function: l],
+          [Function: l], [Function: l]
+        ],
+        __stencil__getHostRef: [Function (anonymous)],
+        ionChange: { emit: [Function: emit] },
+        isScrolling: false,
+        isColumnVisible: false,
+        canExitInputMode: true,
+        updateValueTextOnScroll: false,
+        isUserScroll: false,
+        enableHaptics: false,
+        centerPickerItemInView: [Function (anonymous)],
+        setPickerItemActiveState: [Function (anonymous)],
+        inputModeChange: [Function (anonymous)],
+        setInputModeActive: [Function (anonymous)],
+        clearScrollEndTimeout: [Function (anonymous)],
+        resetScrollEndTimeout: [Function (anonymous)],
+        watchForOutsidePress: [Function (anonymous)],
+        stopWatchingForOutsidePress: [Function (anonymous)],
+        discardScroll: [Function (anonymous)],
+        settle: [Function (anonymous)],
+        onPointerDownOutside: [Function (anonymous)],
+        initializeScrollListener: [Function (anonymous)],
+        exitInputMode: [Function (anonymous)],
+        findNextOption: [Function (anonymous)],
+        findPreviousOption: [Function (anonymous)],
+        onKeyDown: [Function (anonymous)],
+        getOptionValueText: [Function (anonymous)],
+        's-hn': 'ION-DATETIME',
+        __hasHostListenerAttached: true,
+        parentEl: HTMLElement {
+          's-p': [],
+          's-rc': undefined,
+          __stencil__getHostRef: [Function (anonymous)],
+          ionInputModeChange: { emit: [Function: emit] },
+          useInputMode: false,
+          isInHighlightBounds: [Function (anonymous)],
+          onFocusOut: [Function (anonymous)],
+          onFocusIn: [Function (anonymous)],
+          onClick: [Function (anonymous)],
+          onPointerDown: [Function (anonymous)],
+          enterInputMode: [Function (anonymous)],
+          onKeyPress: [Function (anonymous)],
+          selectSingleColumn: [Function (anonymous)],
+          searchColumn: [Function (anonymous)],
+          multiColumnSearch: [Function (anonymous)],
+          selectMultiColumn: [Function (anonymous)],
+          onInputChange: [Function (anonymous)],
+          emitInputModeChange: [Function (anonymous)],
+          's-hn': 'ION-DATETIME',
+          __hasHostListenerAttached: true,
+          inputEl: HTMLInputElement {
+            's-hn': 'ION-PICKER',
+            Symbol(SameObject caches): [Object: null prototype]
+          },
+          highlightEl: HTMLDivElement {
+            's-hn': 'ION-PICKER',
+            Symbol(SameObject caches): [Object: null prototype]
+          },
+          Symbol(SameObject caches): [Object: null prototype] {
+            classList: DOMTokenList {},
+            childNodes: NodeList {}
+          }
+        },
+        Symbol(SameObject caches): [Object: null prototype] { childNodes: NodeList {} }
+      }
+
+      at x (node_modules/@ionic/core/components/p-D5PHz5l0.js:4:2390)
+      at qn (node_modules/@ionic/core/components/p-D5PHz5l0.js:4:31695)
+      at _n (node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30408)
+      at e (node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30008)
+      at node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30055
+      at invokeTheCallbackFunction (node_modules/jsdom/lib/jsdom/living/generated/Function.js:19:26)
+      at node_modules/jsdom/lib/jsdom/browser/Window.js:613:9
+
+    console.error
+      ReferenceError: IntersectionObserver is not defined
+          at m.disabled.componentWillLoad (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-CGap25pB.js:4:5632)
+          at qn (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:31682)
+          at _n (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30408)
+          at e (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30008)
+          at /Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30055
+          at invokeTheCallbackFunction (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/jsdom/lib/jsdom/living/generated/Function.js:19:26)
+          at /Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/jsdom/lib/jsdom/browser/Window.js:613:9
+          at node:internal/process/task_queues:151:7
+          at AsyncResource.runInAsyncScope (node:async_hooks:227:14)
+          at AsyncResource.runMicrotask (node:internal/process/task_queues:148:8) HTMLElement {
+        's-p': [
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> }
+        ],
+        's-rc': [
+          [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l]
+        ],
+        __stencil__getHostRef: [Function (anonymous)],
+        ionChange: { emit: [Function: emit] },
+        isScrolling: false,
+        isColumnVisible: false,
+        canExitInputMode: true,
+        updateValueTextOnScroll: false,
+        isUserScroll: false,
+        enableHaptics: false,
+        centerPickerItemInView: [Function (anonymous)],
+        setPickerItemActiveState: [Function (anonymous)],
+        inputModeChange: [Function (anonymous)],
+        setInputModeActive: [Function (anonymous)],
+        clearScrollEndTimeout: [Function (anonymous)],
+        resetScrollEndTimeout: [Function (anonymous)],
+        watchForOutsidePress: [Function (anonymous)],
+        stopWatchingForOutsidePress: [Function (anonymous)],
+        discardScroll: [Function (anonymous)],
+        settle: [Function (anonymous)],
+        onPointerDownOutside: [Function (anonymous)],
+        initializeScrollListener: [Function (anonymous)],
+        exitInputMode: [Function (anonymous)],
+        findNextOption: [Function (anonymous)],
+        findPreviousOption: [Function (anonymous)],
+        onKeyDown: [Function (anonymous)],
+        getOptionValueText: [Function (anonymous)],
+        's-hn': 'ION-DATETIME',
+        __hasHostListenerAttached: true,
+        parentEl: HTMLElement {
+          's-p': [],
+          's-rc': undefined,
+          __stencil__getHostRef: [Function (anonymous)],
+          ionInputModeChange: { emit: [Function: emit] },
+          useInputMode: false,
+          isInHighlightBounds: [Function (anonymous)],
+          onFocusOut: [Function (anonymous)],
+          onFocusIn: [Function (anonymous)],
+          onClick: [Function (anonymous)],
+          onPointerDown: [Function (anonymous)],
+          enterInputMode: [Function (anonymous)],
+          onKeyPress: [Function (anonymous)],
+          selectSingleColumn: [Function (anonymous)],
+          searchColumn: [Function (anonymous)],
+          multiColumnSearch: [Function (anonymous)],
+          selectMultiColumn: [Function (anonymous)],
+          onInputChange: [Function (anonymous)],
+          emitInputModeChange: [Function (anonymous)],
+          's-hn': 'ION-DATETIME',
+          __hasHostListenerAttached: true,
+          inputEl: HTMLInputElement {
+            's-hn': 'ION-PICKER',
+            Symbol(SameObject caches): [Object: null prototype]
+          },
+          highlightEl: HTMLDivElement {
+            's-hn': 'ION-PICKER',
+            Symbol(SameObject caches): [Object: null prototype]
+          },
+          Symbol(SameObject caches): [Object: null prototype] {
+            classList: DOMTokenList {},
+            childNodes: NodeList {}
+          }
+        },
+        Symbol(SameObject caches): [Object: null prototype] { childNodes: NodeList {} }
+      }
+
+      at x (node_modules/@ionic/core/components/p-D5PHz5l0.js:4:2390)
+      at qn (node_modules/@ionic/core/components/p-D5PHz5l0.js:4:31695)
+      at _n (node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30408)
+      at e (node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30008)
+      at node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30055
+      at invokeTheCallbackFunction (node_modules/jsdom/lib/jsdom/living/generated/Function.js:19:26)
+      at node_modules/jsdom/lib/jsdom/browser/Window.js:613:9
+
+    console.error
+      ReferenceError: IntersectionObserver is not defined
+          at m.disabled.componentWillLoad (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-CGap25pB.js:4:5632)
+          at qn (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:31682)
+          at _n (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30408)
+          at e (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30008)
+          at /Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30055
+          at invokeTheCallbackFunction (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/jsdom/lib/jsdom/living/generated/Function.js:19:26)
+          at /Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/jsdom/lib/jsdom/browser/Window.js:613:9
+          at node:internal/process/task_queues:151:7
+          at AsyncResource.runInAsyncScope (node:async_hooks:227:14)
+          at AsyncResource.runMicrotask (node:internal/process/task_queues:148:8) HTMLElement {
+        's-p': [ Promise { <pending> }, Promise { <pending> } ],
+        's-rc': [ [Function: l], [Function: l] ],
+        __stencil__getHostRef: [Function (anonymous)],
+        ionChange: { emit: [Function: emit] },
+        isScrolling: false,
+        isColumnVisible: false,
+        canExitInputMode: true,
+        updateValueTextOnScroll: false,
+        isUserScroll: false,
+        enableHaptics: false,
+        centerPickerItemInView: [Function (anonymous)],
+        setPickerItemActiveState: [Function (anonymous)],
+        inputModeChange: [Function (anonymous)],
+        setInputModeActive: [Function (anonymous)],
+        clearScrollEndTimeout: [Function (anonymous)],
+        resetScrollEndTimeout: [Function (anonymous)],
+        watchForOutsidePress: [Function (anonymous)],
+        stopWatchingForOutsidePress: [Function (anonymous)],
+        discardScroll: [Function (anonymous)],
+        settle: [Function (anonymous)],
+        onPointerDownOutside: [Function (anonymous)],
+        initializeScrollListener: [Function (anonymous)],
+        exitInputMode: [Function (anonymous)],
+        findNextOption: [Function (anonymous)],
+        findPreviousOption: [Function (anonymous)],
+        onKeyDown: [Function (anonymous)],
+        getOptionValueText: [Function (anonymous)],
+        's-hn': 'ION-DATETIME',
+        __hasHostListenerAttached: true,
+        parentEl: HTMLElement {
+          's-p': [],
+          's-rc': undefined,
+          __stencil__getHostRef: [Function (anonymous)],
+          ionInputModeChange: { emit: [Function: emit] },
+          useInputMode: false,
+          isInHighlightBounds: [Function (anonymous)],
+          onFocusOut: [Function (anonymous)],
+          onFocusIn: [Function (anonymous)],
+          onClick: [Function (anonymous)],
+          onPointerDown: [Function (anonymous)],
+          enterInputMode: [Function (anonymous)],
+          onKeyPress: [Function (anonymous)],
+          selectSingleColumn: [Function (anonymous)],
+          searchColumn: [Function (anonymous)],
+          multiColumnSearch: [Function (anonymous)],
+          selectMultiColumn: [Function (anonymous)],
+          onInputChange: [Function (anonymous)],
+          emitInputModeChange: [Function (anonymous)],
+          's-hn': 'ION-DATETIME',
+          __hasHostListenerAttached: true,
+          inputEl: HTMLInputElement {
+            's-hn': 'ION-PICKER',
+            Symbol(SameObject caches): [Object: null prototype]
+          },
+          highlightEl: HTMLDivElement {
+            's-hn': 'ION-PICKER',
+            Symbol(SameObject caches): [Object: null prototype]
+          },
+          Symbol(SameObject caches): [Object: null prototype] {
+            classList: DOMTokenList {},
+            childNodes: NodeList {}
+          }
+        },
+        Symbol(SameObject caches): [Object: null prototype] { childNodes: NodeList {} }
+      }
+
+      at x (node_modules/@ionic/core/components/p-D5PHz5l0.js:4:2390)
+      at qn (node_modules/@ionic/core/components/p-D5PHz5l0.js:4:31695)
+      at _n (node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30408)
+      at e (node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30008)
+      at node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30055
+      at invokeTheCallbackFunction (node_modules/jsdom/lib/jsdom/living/generated/Function.js:19:26)
+      at node_modules/jsdom/lib/jsdom/browser/Window.js:613:9
+
+    console.error
+      ReferenceError: IntersectionObserver is not defined
+          at m.disabled.componentWillLoad (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-CGap25pB.js:4:5632)
+          at qn (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:31682)
+          at _n (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30408)
+          at e (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30008)
+          at /Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30055
+          at invokeTheCallbackFunction (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/jsdom/lib/jsdom/living/generated/Function.js:19:26)
+          at /Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/jsdom/lib/jsdom/browser/Window.js:613:9
+          at node:internal/process/task_queues:151:7
+          at AsyncResource.runInAsyncScope (node:async_hooks:227:14)
+          at AsyncResource.runMicrotask (node:internal/process/task_queues:148:8) HTMLElement {
+        's-p': [
+          Promise { <pending> },
+          Promise { <pending> },
+          Promise { <pending> },
+          Promise { <pending> },
+          Promise { <pending> },
+          Promise { <pending> },
+          Promise { <pending> },
+          Promise { <pending> },
+          Promise { <pending> },
+          Promise { <pending> },
+          Promise { <pending> },
+          Promise { <pending> }
+        ],
+        's-rc': [
+          [Function: l], [Function: l],
+          [Function: l], [Function: l],
+          [Function: l], [Function: l],
+          [Function: l], [Function: l],
+          [Function: l], [Function: l],
+          [Function: l], [Function: l]
+        ],
+        __stencil__getHostRef: [Function (anonymous)],
+        ionChange: { emit: [Function: emit] },
+        isScrolling: false,
+        isColumnVisible: false,
+        canExitInputMode: true,
+        updateValueTextOnScroll: false,
+        isUserScroll: false,
+        enableHaptics: false,
+        centerPickerItemInView: [Function (anonymous)],
+        setPickerItemActiveState: [Function (anonymous)],
+        inputModeChange: [Function (anonymous)],
+        setInputModeActive: [Function (anonymous)],
+        clearScrollEndTimeout: [Function (anonymous)],
+        resetScrollEndTimeout: [Function (anonymous)],
+        watchForOutsidePress: [Function (anonymous)],
+        stopWatchingForOutsidePress: [Function (anonymous)],
+        discardScroll: [Function (anonymous)],
+        settle: [Function (anonymous)],
+        onPointerDownOutside: [Function (anonymous)],
+        initializeScrollListener: [Function (anonymous)],
+        exitInputMode: [Function (anonymous)],
+        findNextOption: [Function (anonymous)],
+        findPreviousOption: [Function (anonymous)],
+        onKeyDown: [Function (anonymous)],
+        getOptionValueText: [Function (anonymous)],
+        's-hn': 'ION-DATETIME',
+        __hasHostListenerAttached: true,
+        parentEl: HTMLElement {
+          's-p': [],
+          's-rc': undefined,
+          __stencil__getHostRef: [Function (anonymous)],
+          ionInputModeChange: { emit: [Function: emit] },
+          useInputMode: false,
+          isInHighlightBounds: [Function (anonymous)],
+          onFocusOut: [Function (anonymous)],
+          onFocusIn: [Function (anonymous)],
+          onClick: [Function (anonymous)],
+          onPointerDown: [Function (anonymous)],
+          enterInputMode: [Function (anonymous)],
+          onKeyPress: [Function (anonymous)],
+          selectSingleColumn: [Function (anonymous)],
+          searchColumn: [Function (anonymous)],
+          multiColumnSearch: [Function (anonymous)],
+          selectMultiColumn: [Function (anonymous)],
+          onInputChange: [Function (anonymous)],
+          emitInputModeChange: [Function (anonymous)],
+          's-hn': 'ION-DATETIME',
+          __hasHostListenerAttached: true,
+          inputEl: HTMLInputElement {
+            's-hn': 'ION-PICKER',
+            Symbol(SameObject caches): [Object: null prototype]
+          },
+          highlightEl: HTMLDivElement {
+            's-hn': 'ION-PICKER',
+            Symbol(SameObject caches): [Object: null prototype]
+          },
+          Symbol(SameObject caches): [Object: null prototype] {
+            classList: DOMTokenList {},
+            childNodes: NodeList {}
+          }
+        },
+        Symbol(SameObject caches): [Object: null prototype] { childNodes: NodeList {} }
+      }
+
+      at x (node_modules/@ionic/core/components/p-D5PHz5l0.js:4:2390)
+      at qn (node_modules/@ionic/core/components/p-D5PHz5l0.js:4:31695)
+      at _n (node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30408)
+      at e (node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30008)
+      at node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30055
+      at invokeTheCallbackFunction (node_modules/jsdom/lib/jsdom/living/generated/Function.js:19:26)
+      at node_modules/jsdom/lib/jsdom/browser/Window.js:613:9
+
+    console.error
+      ReferenceError: IntersectionObserver is not defined
+          at m.disabled.componentWillLoad (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-CGap25pB.js:4:5632)
+          at qn (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:31682)
+          at _n (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30408)
+          at e (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30008)
+          at /Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30055
+          at invokeTheCallbackFunction (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/jsdom/lib/jsdom/living/generated/Function.js:19:26)
+          at /Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/jsdom/lib/jsdom/browser/Window.js:613:9
+          at node:internal/process/task_queues:151:7
+          at AsyncResource.runInAsyncScope (node:async_hooks:227:14)
+          at AsyncResource.runMicrotask (node:internal/process/task_queues:148:8) HTMLElement {
+        's-p': [
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> },
+          Promise { <pending> }, Promise { <pending> }, Promise { <pending> }
+        ],
+        's-rc': [
+          [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l],
+          [Function: l], [Function: l], [Function: l], [Function: l]
+        ],
+        __stencil__getHostRef: [Function (anonymous)],
+        ionChange: { emit: [Function: emit] },
+        isScrolling: false,
+        isColumnVisible: false,
+        canExitInputMode: true,
+        updateValueTextOnScroll: false,
+        isUserScroll: false,
+        enableHaptics: false,
+        centerPickerItemInView: [Function (anonymous)],
+        setPickerItemActiveState: [Function (anonymous)],
+        inputModeChange: [Function (anonymous)],
+        setInputModeActive: [Function (anonymous)],
+        clearScrollEndTimeout: [Function (anonymous)],
+        resetScrollEndTimeout: [Function (anonymous)],
+        watchForOutsidePress: [Function (anonymous)],
+        stopWatchingForOutsidePress: [Function (anonymous)],
+        discardScroll: [Function (anonymous)],
+        settle: [Function (anonymous)],
+        onPointerDownOutside: [Function (anonymous)],
+        initializeScrollListener: [Function (anonymous)],
+        exitInputMode: [Function (anonymous)],
+        findNextOption: [Function (anonymous)],
+        findPreviousOption: [Function (anonymous)],
+        onKeyDown: [Function (anonymous)],
+        getOptionValueText: [Function (anonymous)],
+        's-hn': 'ION-DATETIME',
+        __hasHostListenerAttached: true,
+        parentEl: HTMLElement {
+          's-p': [],
+          's-rc': undefined,
+          __stencil__getHostRef: [Function (anonymous)],
+          ionInputModeChange: { emit: [Function: emit] },
+          useInputMode: false,
+          isInHighlightBounds: [Function (anonymous)],
+          onFocusOut: [Function (anonymous)],
+          onFocusIn: [Function (anonymous)],
+          onClick: [Function (anonymous)],
+          onPointerDown: [Function (anonymous)],
+          enterInputMode: [Function (anonymous)],
+          onKeyPress: [Function (anonymous)],
+          selectSingleColumn: [Function (anonymous)],
+          searchColumn: [Function (anonymous)],
+          multiColumnSearch: [Function (anonymous)],
+          selectMultiColumn: [Function (anonymous)],
+          onInputChange: [Function (anonymous)],
+          emitInputModeChange: [Function (anonymous)],
+          's-hn': 'ION-DATETIME',
+          __hasHostListenerAttached: true,
+          inputEl: HTMLInputElement {
+            's-hn': 'ION-PICKER',
+            Symbol(SameObject caches): [Object: null prototype]
+          },
+          highlightEl: HTMLDivElement {
+            's-hn': 'ION-PICKER',
+            Symbol(SameObject caches): [Object: null prototype]
+          },
+          Symbol(SameObject caches): [Object: null prototype] {
+            classList: DOMTokenList {},
+            childNodes: NodeList {}
+          }
+        },
+        Symbol(SameObject caches): [Object: null prototype] { childNodes: NodeList {} }
+      }
+
+      at x (node_modules/@ionic/core/components/p-D5PHz5l0.js:4:2390)
+      at qn (node_modules/@ionic/core/components/p-D5PHz5l0.js:4:31695)
+      at _n (node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30408)
+      at e (node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30008)
+      at node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30055
+      at invokeTheCallbackFunction (node_modules/jsdom/lib/jsdom/living/generated/Function.js:19:26)
+      at node_modules/jsdom/lib/jsdom/browser/Window.js:613:9
+
+    console.error
+      ReferenceError: IntersectionObserver is not defined
+          at m.disabled.componentWillLoad (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-CGap25pB.js:4:5632)
+          at qn (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:31682)
+          at _n (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30408)
+          at e (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30008)
+          at /Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30055
+          at invokeTheCallbackFunction (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/jsdom/lib/jsdom/living/generated/Function.js:19:26)
+          at /Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/jsdom/lib/jsdom/browser/Window.js:613:9
+          at node:internal/process/task_queues:151:7
+          at AsyncResource.runInAsyncScope (node:async_hooks:227:14)
+          at AsyncResource.runMicrotask (node:internal/process/task_queues:148:8) HTMLElement {
+        's-p': [ Promise { <pending> }, Promise { <pending> } ],
+        's-rc': [ [Function: l], [Function: l] ],
+        __stencil__getHostRef: [Function (anonymous)],
+        ionChange: { emit: [Function: emit] },
+        isScrolling: false,
+        isColumnVisible: false,
+        canExitInputMode: true,
+        updateValueTextOnScroll: false,
+        isUserScroll: false,
+        enableHaptics: false,
+        centerPickerItemInView: [Function (anonymous)],
+        setPickerItemActiveState: [Function (anonymous)],
+        inputModeChange: [Function (anonymous)],
+        setInputModeActive: [Function (anonymous)],
+        clearScrollEndTimeout: [Function (anonymous)],
+        resetScrollEndTimeout: [Function (anonymous)],
+        watchForOutsidePress: [Function (anonymous)],
+        stopWatchingForOutsidePress: [Function (anonymous)],
+        discardScroll: [Function (anonymous)],
+        settle: [Function (anonymous)],
+        onPointerDownOutside: [Function (anonymous)],
+        initializeScrollListener: [Function (anonymous)],
+        exitInputMode: [Function (anonymous)],
+        findNextOption: [Function (anonymous)],
+        findPreviousOption: [Function (anonymous)],
+        onKeyDown: [Function (anonymous)],
+        getOptionValueText: [Function (anonymous)],
+        's-hn': 'ION-DATETIME',
+        __hasHostListenerAttached: true,
+        parentEl: HTMLElement {
+          's-p': [],
+          's-rc': undefined,
+          __stencil__getHostRef: [Function (anonymous)],
+          ionInputModeChange: { emit: [Function: emit] },
+          useInputMode: false,
+          isInHighlightBounds: [Function (anonymous)],
+          onFocusOut: [Function (anonymous)],
+          onFocusIn: [Function (anonymous)],
+          onClick: [Function (anonymous)],
+          onPointerDown: [Function (anonymous)],
+          enterInputMode: [Function (anonymous)],
+          onKeyPress: [Function (anonymous)],
+          selectSingleColumn: [Function (anonymous)],
+          searchColumn: [Function (anonymous)],
+          multiColumnSearch: [Function (anonymous)],
+          selectMultiColumn: [Function (anonymous)],
+          onInputChange: [Function (anonymous)],
+          emitInputModeChange: [Function (anonymous)],
+          's-hn': 'ION-DATETIME',
+          __hasHostListenerAttached: true,
+          inputEl: HTMLInputElement {
+            's-hn': 'ION-PICKER',
+            Symbol(SameObject caches): [Object: null prototype]
+          },
+          highlightEl: HTMLDivElement {
+            's-hn': 'ION-PICKER',
+            Symbol(SameObject caches): [Object: null prototype]
+          },
+          Symbol(SameObject caches): [Object: null prototype] {
+            classList: DOMTokenList {},
+            childNodes: NodeList {}
+          }
+        },
+        Symbol(SameObject caches): [Object: null prototype] { childNodes: NodeList {} }
+      }
+
+      at x (node_modules/@ionic/core/components/p-D5PHz5l0.js:4:2390)
+      at qn (node_modules/@ionic/core/components/p-D5PHz5l0.js:4:31695)
+      at _n (node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30408)
+      at e (node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30008)
+      at node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30055
+      at invokeTheCallbackFunction (node_modules/jsdom/lib/jsdom/living/generated/Function.js:19:26)
+      at node_modules/jsdom/lib/jsdom/browser/Window.js:613:9
+
+    console.error
+      ReferenceError: IntersectionObserver is not defined
+          at St.color.componentDidLoad (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/ion-datetime.js:4:13875)
+          at qn (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:31682)
+          at Wn (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:31290)
+          at e (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30967) <ref *1> HTMLElement {
+        's-p': [],
+        's-rc': undefined,
+        __stencil__getHostRef: [Function (anonymous)],
+        ionCancel: { emit: [Function: emit] },
+        ionChange: { emit: [Function: emit] },
+        ionValueChange: { emit: [Function: emit] },
+        ionFocus: { emit: [Function: emit] },
+        ionBlur: { emit: [Function: emit] },
+        ionStyle: { emit: [Function: emit] },
+        ionRender: { emit: [Function: emit] },
+        inputId: 'ion-dt-0',
+        hasUnconfirmedSelection: false,
+        prevPresentation: 'date-time',
+        warnIfIncorrectValueUsage: [Function (anonymous)],
+        setValue: [Function (anonymous)],
+        getActivePartsWithFallback: [Function (anonymous)],
+        getActivePart: [Function (anonymous)],
+        closeParentOverlay: [Function (anonymous)],
+        setWorkingParts: [Function (anonymous)],
+        setActiveParts: [Function (anonymous)],
+        initializeKeyboardListeners: [Function (anonymous)],
+        focusWorkingDay: [Function (anonymous)],
+        processMinParts: [Function (anonymous)],
+        processMaxParts: [Function (anonymous)],
+        initializeCalendarListener: [Function (anonymous)],
+        destroyInteractionListeners: [Function (anonymous)],
+        ensureReadyIfVisible: [Function (anonymous)],
+        hasLayoutBox: [Function (anonymous)],
+        markReady: [Function (anonymous)],
+        loadTimeoutCleanup: [Function (anonymous)],
+        processValue: [Function (anonymous)],
+        animateToDate: [AsyncFunction (anonymous)],
+        onFocus: [Function (anonymous)],
+        onBlur: [Function (anonymous)],
+        hasValue: [Function (anonymous)],
+        nextMonth: [Function (anonymous)],
+        prevMonth: [Function (anonymous)],
+        toggleMonthAndYearView: [Function (anonymous)],
+        '__reactFiber$vz5fsmv4tio': <ref *2> FiberNode {
+          tag: 5,
+          key: null,
+          elementType: 'ion-datetime',
+          type: 'ion-datetime',
+          stateNode: [Circular *1],
+          return: FiberNode {
+            tag: 11,
+            key: null,
+            elementType: [Object],
+            type: [Object],
+            stateNode: null,
+            return: [FiberNode],
+            child: [Circular *2],
+            sibling: null,
+            index: 0,
+            ref: [Function (anonymous)],
+            refCleanup: null,
+            pendingProps: [Object],
+            memoizedProps: [Object],
+            updateQueue: [Object],
+            memoizedState: [Object],
+            dependencies: null,
+            mode: 1,
+            flags: 4194309,
+            subtreeFlags: 2097664,
+            deletions: null,
+            lanes: 0,
+            childLanes: 0,
+            alternate: null,
+            actualDuration: -0,
+            actualStartTime: 1928.767642,
+            selfBaseDuration: -0,
+            treeBaseDuration: -0,
+            _debugInfo: null,
+            _debugOwner: [FiberNode],
+            _debugNeedsRemount: false,
+            _debugHookTypes: [Array]
+          },
+          child: null,
+          sibling: null,
+          index: 0,
+          ref: [Function (anonymous)],
+          refCleanup: undefined,
+          pendingProps: {
+            'data-testid': 'event-start',
+            suppressHydrationWarning: true,
+            ref: [Function (anonymous)]
+          },
+          memoizedProps: {
+            'data-testid': 'event-start',
+            suppressHydrationWarning: true,
+            ref: [Function (anonymous)]
+          },
+          updateQueue: null,
+          memoizedState: null,
+          dependencies: null,
+          mode: 1,
+          flags: 2097664,
+          subtreeFlags: 0,
+          deletions: null,
+          lanes: 0,
+          childLanes: 0,
+          alternate: null,
+          actualDuration: -0,
+          actualStartTime: 1928.281244,
+          selfBaseDuration: -0,
+          treeBaseDuration: -0,
+          _debugInfo: null,
+          _debugOwner: FiberNode {
+            tag: 11,
+            key: null,
+            elementType: [Object],
+            type: [Object],
+            stateNode: null,
+            return: [FiberNode],
+            child: [Circular *2],
+            sibling: null,
+            index: 0,
+            ref: [Function (anonymous)],
+            refCleanup: null,
+            pendingProps: [Object],
+            memoizedProps: [Object],
+            updateQueue: [Object],
+            memoizedState: [Object],
+            dependencies: null,
+            mode: 1,
+            flags: 4194309,
+            subtreeFlags: 2097664,
+            deletions: null,
+            lanes: 0,
+            childLanes: 0,
+            alternate: null,
+            actualDuration: -0,
+            actualStartTime: 1928.767642,
+            selfBaseDuration: -0,
+            treeBaseDuration: -0,
+            _debugInfo: null,
+            _debugOwner: [FiberNode],
+            _debugNeedsRemount: false,
+            _debugHookTypes: [Array]
+          },
+          _debugNeedsRemount: false,
+          _debugHookTypes: null
+        },
+        '__reactProps$vz5fsmv4tio': {
+          'data-testid': 'event-start',
+          suppressHydrationWarning: true,
+          ref: [Function (anonymous)]
+        },
+        __hasHostListenerAttached: true,
+        clearFocusVisible: [Function: destroy],
+        loadTimeout: 372,
+        destroyOverlayPresentListener: [Function (anonymous)],
+        parsedHourValues: undefined,
+        parsedMinuteValues: undefined,
+        parsedMonthValues: undefined,
+        parsedYearValues: undefined,
+        parsedDayValues: undefined,
+        todayParts: { year: 2026, month: 12, day: 22, hour: 22, minute: 16, ampm: 'pm' },
+        minParts: undefined,
+        maxParts: undefined,
+        defaultParts: {
+          year: 2026,
+          month: 12,
+          day: 22,
+          hour: 22,
+          minute: 16,
+          ampm: 'pm',
+          dayOfWeek: undefined
+        },
+        intersectionTrackerRef: HTMLDivElement {
+          's-hn': 'ION-DATETIME',
+          Symbol(SameObject caches): [Object: null prototype] {
+            classList: DOMTokenList {},
+            childNodes: NodeList {}
+          }
+        },
+        calendarBodyRef: HTMLDivElement {
+          's-hn': 'ION-DATETIME',
+          Symbol(SameObject caches): [Object: null prototype] {
+            classList: DOMTokenList {},
+            childNodes: NodeList {}
+          }
+        },
+        popoverRef: HTMLElement {
+          's-p': [],
+          's-rc': undefined,
+          __stencil__getHostRef: [Function (anonymous)],
+          didPresent: { emit: [Function: emit] },
+          willPresent: { emit: [Function: emit] },
+          willDismiss: { emit: [Function: emit] },
+          didDismiss: { emit: [Function: emit] },
+          didPresentShorthand: { emit: [Function: emit] },
+          willPresentShorthand: { emit: [Function: emit] },
+          willDismissShorthand: { emit: [Function: emit] },
+          didDismissShorthand: { emit: [Function: emit] },
+          ionMount: { emit: [Function: emit] },
+          parentPopover: null,
+          coreDelegate: {
+            attachViewToDom: [AsyncFunction: attachViewToDom],
+            removeViewFromDom: [Function: removeViewFromDom]
+          },
+          lockController: { lock: [AsyncFunction: lock] },
+          inline: false,
+          inheritedAttributes: {},
+          focusDescendantOnPresent: false,
+          dirSetOnPresent: false,
+          onBackdropTap: [Function (anonymous)],
+          onLifecycle: [Function (anonymous)],
+          configureTriggerInteraction: [Function (anonymous)],
+          configureKeyboardInteraction: [Function (anonymous)],
+          configureDismissInteraction: [Function (anonymous)],
+          's-hn': 'ION-DATETIME',
+          __hasHostListenerAttached: true,
+          cachedOriginalParent: HTMLDivElement {
+            's-hn': 'ION-DATETIME',
+            Symbol(SameObject caches): [Object: null prototype]
+          },
+          Symbol(SameObject caches): [Object: null prototype] {
+            style: [CSSStyleDeclaration],
+            childNodes: NodeList {},
+            classList: DOMTokenList {}
+          }
+        },
+        Symbol(SameObject caches): [Object: null prototype] { classList: DOMTokenList {} }
+      }
+
+      at x (node_modules/@ionic/core/components/p-D5PHz5l0.js:4:2390)
+      at qn (node_modules/@ionic/core/components/p-D5PHz5l0.js:4:31695)
+      at Wn (node_modules/@ionic/core/components/p-D5PHz5l0.js:4:31290)
+      at e (node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30967)
+
+    console.error
+      ReferenceError: IntersectionObserver is not defined
+          at St.color.componentDidLoad (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/ion-datetime.js:4:13875)
+          at qn (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:31682)
+          at Wn (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:31290)
+          at e (/Users/mariajosetolmo/Ipss/2026-3-trimestre/Desarrollo movil/examen/eventos-app/node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30967) <ref *1> HTMLElement {
+        's-p': [],
+        's-rc': undefined,
+        __stencil__getHostRef: [Function (anonymous)],
+        ionCancel: { emit: [Function: emit] },
+        ionChange: { emit: [Function: emit] },
+        ionValueChange: { emit: [Function: emit] },
+        ionFocus: { emit: [Function: emit] },
+        ionBlur: { emit: [Function: emit] },
+        ionStyle: { emit: [Function: emit] },
+        ionRender: { emit: [Function: emit] },
+        inputId: 'ion-dt-1',
+        hasUnconfirmedSelection: false,
+        prevPresentation: 'date-time',
+        warnIfIncorrectValueUsage: [Function (anonymous)],
+        setValue: [Function (anonymous)],
+        getActivePartsWithFallback: [Function (anonymous)],
+        getActivePart: [Function (anonymous)],
+        closeParentOverlay: [Function (anonymous)],
+        setWorkingParts: [Function (anonymous)],
+        setActiveParts: [Function (anonymous)],
+        initializeKeyboardListeners: [Function (anonymous)],
+        focusWorkingDay: [Function (anonymous)],
+        processMinParts: [Function (anonymous)],
+        processMaxParts: [Function (anonymous)],
+        initializeCalendarListener: [Function (anonymous)],
+        destroyInteractionListeners: [Function (anonymous)],
+        ensureReadyIfVisible: [Function (anonymous)],
+        hasLayoutBox: [Function (anonymous)],
+        markReady: [Function (anonymous)],
+        loadTimeoutCleanup: [Function (anonymous)],
+        processValue: [Function (anonymous)],
+        animateToDate: [AsyncFunction (anonymous)],
+        onFocus: [Function (anonymous)],
+        onBlur: [Function (anonymous)],
+        hasValue: [Function (anonymous)],
+        nextMonth: [Function (anonymous)],
+        prevMonth: [Function (anonymous)],
+        toggleMonthAndYearView: [Function (anonymous)],
+        '__reactFiber$vz5fsmv4tio': <ref *2> FiberNode {
+          tag: 5,
+          key: null,
+          elementType: 'ion-datetime',
+          type: 'ion-datetime',
+          stateNode: [Circular *1],
+          return: FiberNode {
+            tag: 11,
+            key: null,
+            elementType: [Object],
+            type: [Object],
+            stateNode: null,
+            return: [FiberNode],
+            child: [Circular *2],
+            sibling: null,
+            index: 0,
+            ref: [Function (anonymous)],
+            refCleanup: null,
+            pendingProps: [Object],
+            memoizedProps: [Object],
+            updateQueue: [Object],
+            memoizedState: [Object],
+            dependencies: null,
+            mode: 1,
+            flags: 4194309,
+            subtreeFlags: 2097664,
+            deletions: null,
+            lanes: 0,
+            childLanes: 0,
+            alternate: null,
+            actualDuration: -0,
+            actualStartTime: 1930.2546289999998,
+            selfBaseDuration: -0,
+            treeBaseDuration: -0,
+            _debugInfo: null,
+            _debugOwner: [FiberNode],
+            _debugNeedsRemount: false,
+            _debugHookTypes: [Array]
+          },
+          child: null,
+          sibling: null,
+          index: 0,
+          ref: [Function (anonymous)],
+          refCleanup: undefined,
+          pendingProps: {
+            'data-testid': 'event-end',
+            suppressHydrationWarning: true,
+            ref: [Function (anonymous)]
+          },
+          memoizedProps: {
+            'data-testid': 'event-end',
+            suppressHydrationWarning: true,
+            ref: [Function (anonymous)]
+          },
+          updateQueue: null,
+          memoizedState: null,
+          dependencies: null,
+          mode: 1,
+          flags: 2097664,
+          subtreeFlags: 0,
+          deletions: null,
+          lanes: 0,
+          childLanes: 0,
+          alternate: null,
+          actualDuration: -0,
+          actualStartTime: 1930.1323570000002,
+          selfBaseDuration: -0,
+          treeBaseDuration: -0,
+          _debugInfo: null,
+          _debugOwner: FiberNode {
+            tag: 11,
+            key: null,
+            elementType: [Object],
+            type: [Object],
+            stateNode: null,
+            return: [FiberNode],
+            child: [Circular *2],
+            sibling: null,
+            index: 0,
+            ref: [Function (anonymous)],
+            refCleanup: null,
+            pendingProps: [Object],
+            memoizedProps: [Object],
+            updateQueue: [Object],
+            memoizedState: [Object],
+            dependencies: null,
+            mode: 1,
+            flags: 4194309,
+            subtreeFlags: 2097664,
+            deletions: null,
+            lanes: 0,
+            childLanes: 0,
+            alternate: null,
+            actualDuration: -0,
+            actualStartTime: 1930.2546289999998,
+            selfBaseDuration: -0,
+            treeBaseDuration: -0,
+            _debugInfo: null,
+            _debugOwner: [FiberNode],
+            _debugNeedsRemount: false,
+            _debugHookTypes: [Array]
+          },
+          _debugNeedsRemount: false,
+          _debugHookTypes: null
+        },
+        '__reactProps$vz5fsmv4tio': {
+          'data-testid': 'event-end',
+          suppressHydrationWarning: true,
+          ref: [Function (anonymous)]
+        },
+        __hasHostListenerAttached: true,
+        clearFocusVisible: [Function: destroy],
+        loadTimeout: 373,
+        destroyOverlayPresentListener: [Function (anonymous)],
+        parsedHourValues: undefined,
+        parsedMinuteValues: undefined,
+        parsedMonthValues: undefined,
+        parsedYearValues: undefined,
+        parsedDayValues: undefined,
+        todayParts: { year: 2026, month: 12, day: 22, hour: 22, minute: 16, ampm: 'pm' },
+        minParts: undefined,
+        maxParts: undefined,
+        defaultParts: {
+          year: 2026,
+          month: 12,
+          day: 22,
+          hour: 22,
+          minute: 16,
+          ampm: 'pm',
+          dayOfWeek: undefined
+        },
+        intersectionTrackerRef: HTMLDivElement {
+          's-hn': 'ION-DATETIME',
+          Symbol(SameObject caches): [Object: null prototype] {
+            classList: DOMTokenList {},
+            childNodes: NodeList {}
+          }
+        },
+        calendarBodyRef: HTMLDivElement {
+          's-hn': 'ION-DATETIME',
+          Symbol(SameObject caches): [Object: null prototype] {
+            classList: DOMTokenList {},
+            childNodes: NodeList {}
+          }
+        },
+        popoverRef: HTMLElement {
+          's-p': [],
+          's-rc': undefined,
+          __stencil__getHostRef: [Function (anonymous)],
+          didPresent: { emit: [Function: emit] },
+          willPresent: { emit: [Function: emit] },
+          willDismiss: { emit: [Function: emit] },
+          didDismiss: { emit: [Function: emit] },
+          didPresentShorthand: { emit: [Function: emit] },
+          willPresentShorthand: { emit: [Function: emit] },
+          willDismissShorthand: { emit: [Function: emit] },
+          didDismissShorthand: { emit: [Function: emit] },
+          ionMount: { emit: [Function: emit] },
+          parentPopover: null,
+          coreDelegate: {
+            attachViewToDom: [AsyncFunction: attachViewToDom],
+            removeViewFromDom: [Function: removeViewFromDom]
+          },
+          lockController: { lock: [AsyncFunction: lock] },
+          inline: false,
+          inheritedAttributes: {},
+          focusDescendantOnPresent: false,
+          dirSetOnPresent: false,
+          onBackdropTap: [Function (anonymous)],
+          onLifecycle: [Function (anonymous)],
+          configureTriggerInteraction: [Function (anonymous)],
+          configureKeyboardInteraction: [Function (anonymous)],
+          configureDismissInteraction: [Function (anonymous)],
+          's-hn': 'ION-DATETIME',
+          __hasHostListenerAttached: true,
+          cachedOriginalParent: HTMLDivElement {
+            's-hn': 'ION-DATETIME',
+            Symbol(SameObject caches): [Object: null prototype]
+          },
+          Symbol(SameObject caches): [Object: null prototype] {
+            style: [CSSStyleDeclaration],
+            childNodes: NodeList {},
+            classList: DOMTokenList {}
+          }
+        },
+        Symbol(SameObject caches): [Object: null prototype] { classList: DOMTokenList {} }
+      }
+
+      at x (node_modules/@ionic/core/components/p-D5PHz5l0.js:4:2390)
+      at qn (node_modules/@ionic/core/components/p-D5PHz5l0.js:4:31695)
+      at Wn (node_modules/@ionic/core/components/p-D5PHz5l0.js:4:31290)
+      at e (node_modules/@ionic/core/components/p-D5PHz5l0.js:4:30967)
+
+
+=============================== Coverage summary ===============================
+Statements   : 82.58% ( 1285/1556 )
+Branches     : 69.83% ( 544/779 )
+Functions    : 77.1% ( 229/297 )
+Lines        : 84.98% ( 1160/1365 )
+================================================================================
+
+Test Suites: 21 passed, 21 total
+Tests:       237 passed, 237 total
+Snapshots:   0 total
+Time:        4.755 s
+Ran all test suites.
+
+> eventos-app@0.0.1 test:security
+> jest -c jest.security.config.cjs
+
+PASS test/security/rls.security.test.ts (13.687 s)
+  Row Level Security: events
+    ✓ the owner can read their own event (control) (322 ms)
+    ✓ user B cannot read user A's event by id (306 ms)
+    ✓ user B's full listing never contains user A rows (221 ms)
+    ✓ user B cannot update user A's event (0 rows affected, title unchanged) (400 ms)
+    ✓ user B cannot delete user A's event (812 ms)
+    ✓ user B cannot insert an event owned by user A (policy violation) (244 ms)
+    ✓ user B cannot hand over their event to user A by changing user_id (416 ms)
+    ✓ the anonymous key cannot read events (174 ms)
+    ✓ the anonymous key cannot insert events (231 ms)
+  Row Level Security: profiles
+    ✓ each user sees only their own profile (173 ms)
+    ✓ user B cannot read user A's profile by id (255 ms)
+    ✓ user B cannot update user A's profile (384 ms)
+    ✓ user B cannot delete user A's profile (355 ms)
+    ✓ the anonymous key cannot read profiles (181 ms)
+  Storage policies: event-images bucket
+    ✓ the owner can create a signed URL for their image (control) (464 ms)
+    ✓ user B cannot sign or download user A's image (592 ms)
+    ✓ user B cannot list user A's folder (817 ms)
+    ✓ user B cannot upload into user A's folder (187 ms)
+    ✓ user B cannot overwrite or delete user A's image (1697 ms)
+    ✓ the anonymous key cannot read or list the bucket, and the bucket is not public (1081 ms)
+  Session handling
+    ✓ a tampered access token is rejected (182 ms)
+    ✓ a wrong password does not authenticate and gives a generic error (547 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       22 passed, 22 total
+Snapshots:   0 total
+Time:        13.933 s
+Ran all test suites.
+
+> eventos-app@0.0.1 build
+> tsc && vite build
+
+vite v8.4.5 building client environment for production...
+transforming...
+✓ 318 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                              1.00 kB │ gzip:   0.48 kB
+dist/assets/index-MjqaQmTE.css              49.18 kB │ gzip:   7.85 kB
+dist/assets/web-COxqJyv6.js                  0.36 kB │ gzip:   0.24 kB
+dist/assets/p-DgfX_kGQ-B7sgcHtv.js           0.41 kB │ gzip:   0.29 kB
+dist/assets/p-DQIk47ka-D3urFE9L.js           0.57 kB │ gzip:   0.41 kB
+dist/assets/web-D205ygOd.js                  1.10 kB │ gzip:   0.54 kB
+dist/assets/web-BVF0xKCs.js                  1.19 kB │ gzip:   0.54 kB
+dist/assets/p-BnUNNOyH-BNRl4UJp.js           1.52 kB │ gzip:   0.77 kB
+dist/assets/web-qM035eCV.js                  2.22 kB │ gzip:   0.88 kB
+dist/assets/web-BH5a6Hiv.js                  4.52 kB │ gzip:   1.33 kB
+dist/assets/p-DiBxeQ_C-1NXBkFE0.js           4.64 kB │ gzip:   2.00 kB
+dist/assets/web-3vi3-koi.js                  8.47 kB │ gzip:   2.83 kB
+dist/assets/location-button-Ba6jAn27.js    230.68 kB │ gzip:  72.98 kB
+dist/assets/index-KYjaoZEh.js            1,724.32 kB │ gzip: 401.39 kB
+
+[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 364ms
