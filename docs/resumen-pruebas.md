@@ -46,4 +46,4 @@ Total: 54 pruebas E2E; 50 se ejecutan en WebView moderno y las 4 de compatibilid
 - Arranque limpio del AVD, espera del arranque, ejecución, JUnit por dispositivo, captura de pantalla con marca de tiempo ante cada fallo y apagado: `e2e/scripts/run-matrix.sh`.
 - Appium se levanta y se detiene solo (servicio de WebdriverIO) y reinstala el APK en cada ejecución.
 - Mediciones repetibles de rendimiento: `e2e/scripts/perf-startup.mjs` (arranque en frío por CDP), `scripts/perf-signed-urls.mjs` (viajes a Supabase) y los reportes de Lighthouse guardados.
-- CI sugerida en `.github/workflows/ci.yml` (lint, cobertura, build y auditoría; seguridad solo con secretos configurados). No se ejecutó en un servidor porque no hay repositorio remoto.
+- CI en `.github/workflows/ci.yml`, que corre en GitHub Actions en cada push (https://github.com/MariaJoseTolmo/eventos-app/actions). El job `quality` (lint, cobertura, build y auditoría) pasa en verde. El job `security` se omite mientras el repositorio no tenga configurados los secretos de Supabase.
